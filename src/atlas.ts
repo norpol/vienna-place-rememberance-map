@@ -71,6 +71,10 @@ export type Place = {
   aliases?: string[];
   people?: Person[];
   note: Record<Lang, string>;
+  postwar?: Record<Lang, string> & {
+    sources: Source[];
+    currentNameUnconfirmed?: boolean;
+  };
   sources: Source[];
   preIncorporation?: boolean;
   incorporationUnclear?: boolean;
@@ -120,7 +124,7 @@ export type Outcome =
 
 // Compare with the name directly before the first change, even if an older
 // name was brought back during Nazi rule. An undated return still counts.
-function outcome(p: Place): Outcome {
+export function outcome(p: Pick<Place, "history" | "former">): Outcome {
   const prior = p.history[0].name;
   const later = p.history.slice(2).filter((h) => !h.duringRule);
   if (later.some((h) => h.name === prior)) {

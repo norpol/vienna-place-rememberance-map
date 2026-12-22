@@ -102,6 +102,8 @@ def review():
     for f in records:
         place = f["properties"]
         names.update(titles(place))
+        if "postwar" in place:
+            names.update(titles(place["postwar"]))
         for person in place.get("people", []):
             names.update(titles(person))
     pages(names)

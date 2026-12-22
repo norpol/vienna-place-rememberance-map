@@ -1528,3 +1528,54 @@ article li {
 .profile:focus-visible {
   outline-offset: 3px;
 }
+
+.postwar > p {
+  margin-bottom: 12px;
+}
+.postwar-guide {
+  margin: 16px 0;
+  background: #f2efe7;
+  border-radius: 6px;
+  padding: 0 14px;
+  overflow-wrap: anywhere;
+}
+.results > .postwar-guide {
+  margin: 12px var(--gutter) 0;
+}
+.postwar-guide summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  padding-block: 9px;
+  color: var(--rust);
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  list-style: none;
+}
+.postwar-guide summary::-webkit-details-marker {
+  display: none;
+}
+.postwar-guide[open] summary svg {
+  transform: rotate(180deg);
+}
+.postwar-guide p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0;
+  padding-bottom: 12px;
+}
+.postwar-guide div {
+  padding-bottom: 14px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--rust);
+}
+.postwar-guide a svg {
+  width: 13px;
+  height: 13px;
+  margin-left: 4px;
+  vertical-align: middle;
+}

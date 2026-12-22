@@ -41,7 +41,7 @@ import {
   type Person,
   normalize,
 } from "./atlas";
-import { About, Dialog, Share, Sources } from "./Overlays";
+import { About, Dialog, PostwarGuide, Share, Sources } from "./Overlays";
 import { FilterPanel } from "./Filters";
 import MapView from "./MapView";
 import "./style.css";
@@ -267,6 +267,9 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
           );
         })}
       </ol>
+      {p.postwar && (
+        <h3>{de ? "Woher der Name stammt" : "Origin of the name"}</h3>
+      )}
       <p>{p.note[de ? "de" : "en"]}</p>
       {p.aliases && (
         <p className="aliases">
@@ -284,6 +287,14 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
               ? "Die Gemeinde kam am 15. Oktober 1938 zu Wien. Der genaue Tag der Umbenennung ist unklar."
               : "The municipality joined Vienna on 15 October 1938. The exact date of the renaming is unclear."}
         </p>
+      )}
+      {p.postwar && (
+        <section className="postwar">
+          <h3>{de ? "Nach 1945" : "After 1945"}</h3>
+          <p>{p.postwar[de ? "de" : "en"]}</p>
+          <References sources={p.postwar.sources} de={de} />
+          <PostwarGuide key={p.id} de={de} />
+        </section>
       )}
       {p.people && (
         <>
@@ -595,6 +606,9 @@ function App({ all }: { all: Place[] }) {
               </label>
             </div>
             <div ref={results} className="results">
+              {restoration === "retained" && !!ordered.length && (
+                <PostwarGuide de={de} />
+              )}
               {ordered.map((p) => {
                 const change =
                   p.history.find((h) => h.duringRule && h.year === year) ??
@@ -647,7 +661,13 @@ function App({ all }: { all: Place[] }) {
                       </span>
                       {restoration && p.outcome === "retained" && (
                         <span className="outcome-note">
-                          {de ? "Bis heute beibehalten" : "Still in use today"}
+                          {p.postwar?.currentNameUnconfirmed
+                            ? de
+                              ? "Heutiger Wortlaut ungeklärt"
+                              : "Current wording unverified"
+                            : de
+                              ? "Heute noch in Gebrauch"
+                              : "Still in use today"}
                         </span>
                       )}
                       {restoration && p.outcome === "changed-again" && (

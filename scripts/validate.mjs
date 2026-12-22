@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import assert from "node:assert/strict";
+import { outcome } from "../src/atlas.ts";
 
 const data = JSON.parse(readFileSync("public/places.geojson", "utf8"));
 assert.equal(data.type, "FeatureCollection");
@@ -61,6 +62,10 @@ for (const { type, geometry, properties: p } of data.features) {
   );
   check(bilingual(p.note), "missing translation");
   check(cited(p.sources), "missing citation");
+  if (outcome(p) === "retained" || p.postwar) {
+    check(p.postwar && bilingual(p.postwar), "missing postwar research");
+    check(cited(p.postwar.sources), "missing source for postwar research");
+  }
   const timeline = [...(p.earlier ?? []), ...p.history];
   let prior = 0;
   for (const [i, h] of timeline.entries()) {
@@ -96,9 +101,12 @@ for (const { type, geometry, properties: p } of data.features) {
       timeline.some((h) => person.forName.split(" · ")[0] === h.name),
       "unlinked dedication",
     );
-    const [birth, death] = person.years.split("–").map(Number);
+    const [birth, death] = person.years
+      .replace(/^ca\. /, "")
+      .split("–")
+      .map(Number);
     check(
-      /^\d{4}–\d{4}$/.test(person.years) && birth < death,
+      /^(?:ca\. )?\d{4}–\d{4}$/.test(person.years) && birth < death,
       "invalid lifespan",
     );
     people.add(person.name);

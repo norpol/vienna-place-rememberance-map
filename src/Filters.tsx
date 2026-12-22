@@ -146,8 +146,8 @@ export function FilterPanel({
                 ? "Danach erneut umbenannt"
                 : "Renamed again after restoration"
               : de
-                ? "Name seit der NS-Zeit unverändert"
-                : "Name unchanged since Nazi rule"}
+                ? "Keine spätere Umbenennung belegt"
+                : "No later name change recorded"}
           </label>
         </div>
       )}

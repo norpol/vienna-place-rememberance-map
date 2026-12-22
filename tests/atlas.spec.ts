@@ -257,7 +257,7 @@ test("restoration compares exact prior names and keeps later renamings separate"
   await expect(result("rooseveltplatz")).toHaveCount(1);
   await expect(result("rilkeplatz")).toHaveCount(0);
   await expect(result("friedplatz")).toHaveCount(1);
-  await page.getByLabel("Name unchanged since Nazi rule").check();
+  await page.getByLabel("No later name change recorded").check();
   await expect(result("philharmonikerstrasse")).toHaveCount(1);
   await expect(result("rooseveltplatz")).toHaveCount(0);
   await expect(result("friedplatz")).toHaveCount(0);
@@ -328,4 +328,56 @@ test("mobile inline filters update map and list and persist in links", async ({
   await expect(page.locator(".mobile-count")).toHaveText("1 Ort");
   await expect(page).toHaveURL(/q=Reichshochschule/);
   await expect(page).not.toHaveURL(/restoration=/);
+});
+
+test("retained names distinguish current usage, the 1938 list and postwar interpretations", async ({
+  page,
+}) => {
+  await page.getByRole("button", { name: "Not restored" }).click();
+  await page.getByLabel("No later name change recorded").check();
+  await expect(page.locator(".result")).toHaveCount(36);
+  const status = page.locator(".outcome-note");
+  await expect(status.filter({ hasText: "Still in use today" })).toHaveCount(
+    35,
+  );
+  await expect(
+    status.filter({ hasText: "Current wording unverified" }),
+  ).toHaveCount(1);
+  const guide = page.locator(".results .postwar-guide");
+  await guide.locator("summary").click();
+  await expect(guide).toContainText("absolutely necessary");
+  await expect(guide.locator('a[href$="/3182898"]')).toBeVisible();
+  await page.locator('[data-id="jurekgasse"]').click();
+  const after = page.locator(".postwar");
+  await expect(after.locator("h3")).toHaveText("After 1945");
+  await expect(after.locator('a.ref[href*="bm15blog"]')).toBeVisible();
+  await expect(page.locator('.detail a[href$="/3313752"]')).toBeVisible();
+  await expect(page.locator(".profile h4")).toHaveText([
+    "Henriette von Arnstein",
+    "Wilhelm August Jurek",
+  ]);
+  await page.getByText("DE", { exact: true }).click();
+  await expect(after.locator("h3")).toHaveText("Nach 1945");
+  await expect(after.locator("p").first()).toContainText("Bezirksmuseum");
+  await after.locator("summary").click();
+  await expect(after).toContainText("Rückbenennungen");
+});
+
+test("mobile search links biographical evidence to the postwar review", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.locator(".search-field input").fill("Julius von Schlosser");
+  await page.locator('[data-id="schlossergasse"]').click();
+  await expect(page.locator('.postwar a[href$="#page=306"]')).toBeVisible();
+  await expect(page.locator(".postwar p").first()).toContainText(
+    "did not establish membership",
+  );
+  await page.locator(".detail .postwar-guide summary").click();
+  await expect(page.locator(".detail .postwar-guide a").first()).toBeVisible();
+  expect(
+    await page
+      .locator(".detail")
+      .evaluate((e) => e.scrollWidth - e.clientWidth),
+  ).toBeLessThanOrEqual(1);
 });
