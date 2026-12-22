@@ -72,16 +72,16 @@ const descriptions: Record<CampaignId, [string, string]> = {
     "Widmungen an Horst Wessel, einen von der NS-Propaganda verherrlichten SA-Mann.",
   ],
   wildlife: [
-    "Eight streets and paths in Schwarzlackenau received animal names in early 1942. This group describes the theme of the new names.",
-    "Acht Straßen und Wege in der Schwarzlackenau erhielten Anfang 1942 Tiernamen. Die Gruppe beschreibt das gemeinsame Thema der Benennungen.",
+    "The map shows eight streets and paths in Schwarzlackenau that received animal names in early 1942. A ninth, Igelsteig, appears in the research notes. Its exact route remains unclear.",
+    "Die Karte zeigt acht Straßen und Wege in der Schwarzlackenau, die Anfang 1942 Tiernamen erhielten. Ein neunter Weg, der Igelsteig, steht in den Forschungshinweisen. Sein genauer Verlauf ist noch offen.",
   ],
   "may-1942": [
     "The municipal bulletin of 16 May 1942 announced both a change to an existing name and a first official street name.",
     "Die Rathaus-Nachrichten vom 16. Mai 1942 meldeten sowohl eine Umbenennung als auch eine Erstbenennung.",
   ],
   "first-names": [
-    "These streets received their first official names under Nazi rule. The year filter uses that first date. The arrow points to the replacement announced on 15 February 1949. The city described its broader review as denazification.",
-    "Diese Straßen erhielten unter NS-Herrschaft ihren ersten amtlichen Namen. Für den Jahresfilter zählt das Jahr dieser Erstbenennung. Der Pfeil führt zum neuen Namen, den die Stadt am 15. Februar 1949 bekannt gab. Die Stadt bezeichnete die Überprüfung der Straßennamen als Entnazifizierung.",
+    "These streets received their first recorded official names under Nazi rule. The year filter uses that first date. The arrow points to the replacement announced on 15 February 1949. The bulletin gives no individual reason for some changes.",
+    "Diese Straßen erhielten unter NS-Herrschaft ihren ersten belegten amtlichen Namen. Für den Jahresfilter zählt das Jahr dieser Erstbenennung. Der Pfeil führt zum neuen Namen, den die Stadt am 15. Februar 1949 bekannt gab. Für manche Änderungen nennt die Mitteilung keinen konkreten Grund.",
   ],
   "april-1945": [
     "The mayor ordered these reversals on 27 April 1945. A municipal circular dated 8 June records the decision.",
@@ -207,6 +207,84 @@ const notes = [
       [
         "Rathaus-Korrespondenz · 15.2.1949",
         "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153433",
+      ],
+    ],
+  },
+  {
+    title: "Adolf-Hitler-Platz · Inzersdorf Kirchenplatz",
+    terms: [
+      "Inzersdorf Kirchenplatz",
+      "Adolf-Hitler-Platz",
+      "Inzersdorf Adolf-Hitler-Platz",
+      "Adolf-Hitler-Platz Inzersdorf",
+      "St. Nikolaus",
+    ],
+    en: "Inzersdorf belonged to district 25 of Greater Vienna. The municipal lexicon dates Adolf-Hitler-Platz to 1938. One entry gives Kirchenplatz from 1945. Another dates the committee decision to 6 May 1947. On 14 May the city announced the change to Inzersdorf-Kirchenplatz. The name before 1938 remains unknown.",
+    de: "Inzersdorf gehörte zum 25. Bezirk von Groß-Wien. Das Stadtlexikon datiert den Namen Adolf-Hitler-Platz auf 1938. Ein Eintrag nennt ab 1945 den Namen Kirchenplatz. Ein anderer datiert den Ausschussbeschluss auf den 6. Mai 1947. Am 14. Mai meldete die Stadt die Umbenennung in Inzersdorf-Kirchenplatz. Wie der Platz vor 1938 hieß, bleibt offen.",
+    links: [
+      [
+        "Wien Geschichte Wiki · Adolf-Hitler-Platz (Inzersdorf)",
+        "https://www.geschichtewiki.wien.gv.at/Adolf-Hitler-Platz_(23,_Inzersdorf)",
+      ],
+      [
+        "Wien Geschichte Wiki · Inzersdorf Kirchenplatz",
+        "https://www.geschichtewiki.wien.gv.at/Inzersdorf_Kirchenplatz",
+      ],
+      [
+        "Handbuch der Stadt Wien 1944, S. 117",
+        "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/1493367",
+      ],
+      [
+        "Stadt Wien · Rathaus-Korrespondenz · 14.5.1947",
+        "https://presse.wien.gv.at/historische-rk/1947/-/asset_publisher/wlyuW1CMwd9x/content/mai-1947?inheritRedirect=true&redirect=%2Fweb%2Fpresse%2Fhistorische-rk%2F1947",
+      ],
+    ],
+  },
+  {
+    title: "Lindenheimweg · Igelsteig",
+    terms: ["Lindenheimweg", "Igelsteig", "Schwarzlackenau", "Jedlesee"],
+    en: "On 2 February 1942 Vienna renamed Lindenheimweg in Schwarzlackenau after the hedgehog. The 1950 street directory still lists Igelsteig between Hubertusdamm and Adolf-Uthmann-Gasse. Several paths ran between those streets. We have yet to establish which one was Igelsteig or what became of it.",
+    de: "Am 2. Februar 1942 benannte die Stadt den Lindenheimweg in der Schwarzlackenau nach dem Igel. Das Straßenverzeichnis von 1950 führt den Igelsteig noch zwischen Hubertusdamm und Adolf-Uthmann-Gasse. Dort verliefen mehrere Wege. Welcher davon der Igelsteig war und was aus ihm wurde, bleibt offen.",
+    links: [
+      [
+        "Wien Geschichte Wiki · Lindenheimweg",
+        "https://www.geschichtewiki.wien.gv.at/Lindenheimweg_(21)",
+      ],
+      [
+        "Wien Geschichte Wiki · Igelsteig",
+        "https://www.geschichtewiki.wien.gv.at/Igelsteig_(21)",
+      ],
+      [
+        "Straßen, Gassen und Plätze von Wien 1950 · Findbuch",
+        "https://www.findbuch.at/files/content/adressbuecher/1950_repoe_ksk/12__Strassen%2C_Gassen_und_Plaetze_von_Wien.pdf#page=18",
+      ],
+    ],
+  },
+  {
+    title: "Maria-Theresien-Kaserne · Am Fasangarten 2",
+    terms: [
+      "Adolf-Hitler-Kaserne",
+      "Kaserne Wien-Schönbrunn",
+      "Schönbrunn-Kaserne",
+      "Schönbrunn Barracks",
+      "Fasangartenkaserne",
+      "Maria-Theresien-Kaserne",
+      "Am Fasangarten 2",
+    ],
+    en: "The SS built barracks in Hietzing on the site of a planned leadership school for the Fatherland Front. Vienna’s municipal lexicon calls them Adolf-Hitler-Kaserne. The Austrian military’s site history lists this variant and identifies Kaserne Wien-Schönbrunn as the official name. It records Schönbrunn Barracks from 1945, Fasangarten-Kaserne from 1955 and the present name from 13 May 1967. We lack a wartime document establishing the status of the Hitler name.",
+    de: "Die SS errichtete in Hietzing eine Kaserne auf dem Gelände einer geplanten Führerschule der Vaterländischen Front. Das Stadtlexikon nennt sie Adolf-Hitler-Kaserne. Die Militärhistorische Denkmalkommission führt diese Variante an und nennt Kaserne Wien-Schönbrunn als amtliche Bezeichnung. Sie verzeichnet ab 1945 Schönbrunn Barracks, ab 1955 Fasangarten-Kaserne und ab 13. Mai 1967 den heutigen Namen. Ein zeitgenössischer Beleg für den Status der Benennung nach Hitler fehlt.",
+    links: [
+      [
+        "Wien Geschichte Wiki · Maria-Theresien-Kaserne",
+        "https://www.geschichtewiki.wien.gv.at/Maria-Theresien-Kaserne",
+      ],
+      [
+        "Denkmal Heer · Maria-Theresien-Kaserne",
+        "https://www.denkmal-heer.at/wissenswertes/maria-theresien-kaserne",
+      ],
+      [
+        "Wikipedia · Maria-Theresien-Kaserne",
+        "https://de.wikipedia.org/wiki/Maria-Theresien-Kaserne",
       ],
     ],
   },

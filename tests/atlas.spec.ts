@@ -412,12 +412,19 @@ test("first official dedications are dated separately and excluded from restorat
   page,
 }) => {
   await page.getByRole("button", { name: "Not restored" }).click();
-  await expect(page.locator(".result")).toHaveCount(61);
+  await expect(page.locator(".result")).toHaveCount(62);
+  await expect(page.locator('[data-id="danilovatzgasse"]')).toHaveCount(1);
+  await expect(
+    page.locator('[data-id="kuhngasse"], [data-id="pleischlgasse"]'),
+  ).toHaveCount(0);
   await page.locator('select[name="campaign"]').selectOption("first-names");
-  await expect(page.locator(".result")).toHaveCount(5);
+  await expect(page.locator(".result")).toHaveCount(7);
   await expect(page.locator(".outcomes button").last()).toBeDisabled();
   await page.locator(".ticks button").filter({ hasText: "1940" }).click();
-  await expect(page.locator(".result")).toHaveCount(2);
+  await expect(page.locator(".result")).toHaveCount(3);
+  await expect(page.locator('[data-id="pleischlgasse"]')).toContainText(
+    "Julius-Eckel-Gasse",
+  );
   const reinhardt = page.locator('[data-id="max-reinhardt-gasse"]');
   await expect(reinhardt).toContainText("Max-Reinhardt-Gasse · 1949");
   await expect(page.locator('[data-id="moerthgasse"]')).toContainText(
@@ -443,6 +450,8 @@ test("first names link to the 1949 bulletin and show both dates on the map", asy
   const campaign = page.locator('select[name="campaign"]');
   const q = page.locator(".search-field input");
   for (const [term, year, first, replacement, sheet] of [
+    ["Pöstiongasse", "1938", "Poestiongasse", "Kuhngasse", "3153432"],
+    ["Julius Eckel", "1940", "Julius-Eckel-Gasse", "Pleischlgasse", "3153430"],
     ["Jihlava", "1939", "Iglauer Straße", "Werfelstraße", "3153432"],
     [
       "Camillo Andreas Horn",
@@ -475,6 +484,86 @@ test("first names link to the 1949 bulletin and show both dates on the map", asy
   await page.getByText("DE", { exact: true }).click();
   await expect(page.locator(".detail")).toContainText("1901–1943");
   await expect(page.locator(".detail")).toContainText("1911");
+});
+
+test("the two Pleischlgasse histories stay separate and link across districts", async ({
+  page,
+}) => {
+  await page.locator(".search-field input").fill("Pleischlgasse");
+  await expect(page.locator(".result")).toHaveCount(2);
+  await page.locator('[data-id="klabundgasse"]').click();
+  await page.getByText("DE", { exact: true }).click();
+  await expect(page.locator(".detail ol li")).toHaveText([
+    "1933Klabundgasse",
+    "1938Pleischlgasse",
+    "1947Klabundgasse",
+  ]);
+  await page
+    .getByRole("link", { name: /Siehe auch · Pleischlgasse · 11/ })
+    .click();
+  await expect(page.locator(".detail ol li")).toHaveText([
+    "1940Julius-Eckel-Gasse",
+    "1949Pleischlgasse",
+  ]);
+  await expect(page.locator(".detail")).toContainText(
+    "Verband der Köche Österreichs",
+  );
+  await page
+    .getByRole("link", { name: /Siehe auch · Klabundgasse · 19/ })
+    .click();
+  await expect(page.locator(".detail h2")).toHaveText("Klabundgasse");
+});
+
+test("an uncertain earlier name and alternate spellings retain the sourced timeline", async ({
+  page,
+}) => {
+  const q = page.locator(".search-field input");
+  await q.fill("Josef Danilowatz");
+  await page.locator(".ticks button").filter({ hasText: "1942" }).click();
+  await page.locator(".result").click();
+  await expect(page.locator(".detail ol li")).toHaveText([
+    "BeforeWintergasse",
+    "1942Josef-Winter-Gasse",
+    "1955Danilovatzgasse",
+  ]);
+  await expect(page.locator(".detail ol a")).toHaveCount(3);
+  await expect(page.locator(".detail")).toContainText(
+    "official remains unclear",
+  );
+  await page.locator(".back").click();
+  await page.locator(".all-years").click();
+  await q.fill("Herbert-Rüdiger-Platz");
+  await page.locator(".result").click();
+  await expect(page.locator(".detail ol .rename")).toHaveText(
+    "1938Herbert-Rudiger-Platz",
+  );
+  await expect(page.locator(".aliases")).toContainText("Herbert-Rüdiger-Platz");
+  await expect(page.locator('.detail a[href*="mai-1947"]')).toBeVisible();
+});
+
+test("unresolved names are searchable in both languages and excluded from map counts", async ({
+  page,
+}) => {
+  const q = page.locator(".search-field input");
+  const note = page.locator(".results .research-note");
+  for (const [term, title, source] of [
+    ["Inzersdorf Kirchenplatz", "Adolf-Hitler-Platz", "mai-1947"],
+    ["Lindenheimweg", "Igelsteig", "findbuch.at"],
+    ["Adolf-Hitler-Kaserne", "Maria-Theresien-Kaserne", "denkmal-heer.at"],
+  ]) {
+    await q.fill(term);
+    await expect(page.locator(".result")).toHaveCount(0);
+    await expect(page.locator(".place-pin")).toHaveCount(0);
+    await expect(note.locator("h3")).toContainText(title);
+    await expect(note.locator("small")).toContainText("outside the count");
+    await expect(note.locator(`a[href*="${source}"]`)).toBeVisible();
+    await page.getByText("DE", { exact: true }).click();
+    await expect(note.locator("small")).toContainText("nicht mitgezählt");
+    await page.getByText("EN", { exact: true }).click();
+  }
+  await q.fill("");
+  await page.locator('select[name="campaign"]').selectOption("wildlife");
+  await expect(page.locator(".result")).toHaveCount(8);
 });
 
 test("memorials have separate map points, shareable URLs and source links", async ({

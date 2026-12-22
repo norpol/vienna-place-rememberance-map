@@ -107,6 +107,7 @@ export type Place = {
   history: NameEntry[];
   former?: boolean;
   aliases?: string[];
+  relatedPlaces?: string[];
   people?: Person[];
   note: Record<Lang, string>;
   campaigns?: { id: CampaignId; source: string }[];

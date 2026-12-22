@@ -6701,8 +6701,8 @@
           }
         ],
         "note": {
-          "en": "The square in Süßenbrunn took the name of Herbert Rudiger. Little is known about the namesake. The current name dates to 1959.",
-          "de": "Der Platz in Süßenbrunn erhielt den Namen Herbert Rudigers. Über den Namensgeber ist wenig bekannt. Der aktuelle Name stammt von 1959."
+          "en": "Vienna’s municipal lexicon gives the name as Herbert-Rudiger-Platz. Little is known about Herbert Rudiger. On 14 May 1947 the city announced the change from Herbert-Rüdiger-Platz to Süßenbrunn-Hauptplatz. The lexicon records the latter as Süßenbrunner Hauptplatz. The shorter name dates to 1959.",
+          "de": "Das Wiener Stadtlexikon verzeichnet den Platz als Herbert-Rudiger-Platz. Über Herbert Rudiger ist wenig bekannt. Am 14. Mai 1947 meldete die Stadt die Umbenennung von Herbert-Rüdiger-Platz in Süßenbrunn-Hauptplatz. Das Stadtlexikon führt den neuen Namen als Süßenbrunner Hauptplatz. Die kürzere Form stammt von 1959."
         },
         "sources": [
           {
@@ -6716,9 +6716,17 @@
           {
             "title": "Hauptplatz (22)",
             "url": "https://www.geschichtewiki.wien.gv.at/Hauptplatz_(22)"
+          },
+          {
+            "title": "Stadt Wien · Rathaus-Korrespondenz · 14.5.1947",
+            "url": "https://presse.wien.gv.at/historische-rk/1947/-/asset_publisher/wlyuW1CMwd9x/content/mai-1947?inheritRedirect=true&redirect=%2Fweb%2Fpresse%2Fhistorische-rk%2F1947"
           }
         ],
-        "incorporationUnclear": true
+        "incorporationUnclear": true,
+        "aliases": [
+          "Herbert-Rüdiger-Platz",
+          "Süßenbrunn-Hauptplatz"
+        ]
       }
     },
     {
@@ -10630,8 +10638,8 @@
           }
         ],
         "note": {
-          "en": "The street had commemorated Klabund. In 1938, the city chose Adolf Martin Pleischl as its new namesake.",
-          "de": "Die Gasse erinnerte zuvor an Klabund. Im Jahr 1938 wurde sie nach Adolf Martin Pleischl benannt."
+          "en": "On 27 December 1938 Vienna replaced the dedication to the writer Klabund with one to the chemist Adolf Martin Pleischl. On 15 April 1947 it restored the name Klabundgasse in Döbling. In 1949 a different street in Simmering became Pleischlgasse.",
+          "de": "Am 27. Dezember 1938 ersetzte die Stadt die Widmung an den Schriftsteller Klabund durch eine an den Chemiker Adolf Martin Pleischl. Am 15. April 1947 erhielt die Gasse in Döbling den Namen Klabundgasse zurück. 1949 erhielt eine andere Gasse in Simmering den Namen Pleischlgasse."
         },
         "sources": [
           {
@@ -10649,6 +10657,10 @@
           {
             "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+          },
+          {
+            "title": "Pleischlgasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Pleischlgasse"
           }
         ],
         "campaigns": [
@@ -10656,6 +10668,9 @@
             "id": "april-1947",
             "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
+        ],
+        "relatedPlaces": [
+          "pleischlgasse"
         ]
       }
     },
@@ -16811,6 +16826,348 @@
               }
             ]
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.321233,
+          48.157389
+        ]
+      },
+      "properties": {
+        "id": "danilovatzgasse",
+        "municipality": "Wien",
+        "districts": [
+          12
+        ],
+        "kind": "street",
+        "history": [
+          {
+            "name": "Wintergasse",
+            "year": null,
+            "source": "https://www.geschichtewiki.wien.gv.at/Wintergasse_(12)"
+          },
+          {
+            "name": "Josef-Winter-Gasse",
+            "year": 1942,
+            "source": "https://www.geschichtewiki.wien.gv.at/Josef-Winter-Gasse_(12)"
+          },
+          {
+            "name": "Danilovatzgasse",
+            "year": 1955,
+            "source": "https://www.geschichtewiki.wien.gv.at/Danilovatzgasse"
+          }
+        ],
+        "note": {
+          "en": "On 2 September 1942 the street in Altmannsdorf became Josef-Winter-Gasse. The municipal lexicon records Wintergasse as its earlier name. Whether the shorter name was official remains unclear. On 8 June 1955 Vienna named the street after Josef Danilowatz. The street name uses a v where the artist wrote a w. The city closed the northern section on 10 December 1973. Today the street spans districts 12 and 23.",
+          "de": "Am 2. September 1942 erhielt die Gasse in Altmannsdorf den Namen Josef-Winter-Gasse. Das Stadtlexikon nennt als früheren Namen Wintergasse. Ob diese Kurzform amtlich war, bleibt offen. Am 8. Juni 1955 benannte die Stadt die Gasse nach Josef Danilowatz. Im Straßennamen steht ein v, im Familiennamen ein w. Am 10. Dezember 1973 ließ die Stadt den nördlichen Abschnitt auf. Heute verläuft die Gasse im 12. und 23. Bezirk."
+        },
+        "sources": [
+          {
+            "title": "Wintergasse (12)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Wintergasse_(12)"
+          },
+          {
+            "title": "Josef-Winter-Gasse (12)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Josef-Winter-Gasse_(12)"
+          },
+          {
+            "title": "Danilovatzgasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Danilovatzgasse"
+          },
+          {
+            "title": "Straßen, Gassen und Plätze von Wien 1950 · Findbuch",
+            "url": "https://www.findbuch.at/files/content/adressbuecher/1950_repoe_ksk/12__Strassen%2C_Gassen_und_Plaetze_von_Wien.pdf#page=19"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Meidling",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Meidling"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Liesing",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Liesing"
+          }
+        ],
+        "aliases": [
+          "Altmannsdorf",
+          "Danilowatzgasse"
+        ],
+        "people": [
+          {
+            "name": "Josef Winter",
+            "years": "1812–1894",
+            "forName": "Josef-Winter-Gasse",
+            "bio": {
+              "en": "Winter served as mayor of Altmannsdorf from 1864 to 1889. The 1942 street name included his first name.",
+              "de": "Winter war von 1864 bis 1889 Bürgermeister von Altmannsdorf. Der Straßenname von 1942 enthielt auch seinen Vornamen."
+            },
+            "sources": [
+              {
+                "title": "Wintergasse (12)",
+                "url": "https://www.geschichtewiki.wien.gv.at/Wintergasse_(12)"
+              }
+            ]
+          },
+          {
+            "name": "Josef Danilowatz",
+            "years": "1877–1945",
+            "forName": "Danilovatzgasse",
+            "bio": {
+              "en": "The Viennese painter drew caricatures for the weekly Die Muskete. He grew up near Franz-Josefs-Bahnhof and later illustrated Märklin catalogues with images of locomotives.",
+              "de": "Der Wiener Maler zeichnete Karikaturen für die Wochenzeitschrift „Die Muskete“. Er wuchs nahe dem Franz-Josefs-Bahnhof auf und illustrierte später Märklin-Kataloge mit Lokomotiven."
+            },
+            "sources": [
+              {
+                "title": "Josef Danilowatz",
+                "url": "https://www.geschichtewiki.wien.gv.at/Josef_Danilowatz"
+              },
+              {
+                "title": "Danilovatzgasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Danilovatzgasse"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.347392,
+          48.241669
+        ]
+      },
+      "properties": {
+        "id": "kuhngasse",
+        "municipality": "Wien",
+        "districts": [
+          19
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Poestiongasse",
+            "year": 1938,
+            "source": "https://www.geschichtewiki.wien.gv.at/Poestiongasse_(19)"
+          },
+          {
+            "name": "Kuhngasse",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/Kuhngasse"
+          }
+        ],
+        "note": {
+          "en": "Vienna dates Poestiongasse in Oberdöbling to 4 September 1938. The Döbling directory gives conflicting accounts, including a return to Kuhngasse in 1947. We follow the municipal history and the announcement of 15 February 1949. It spells the old name “Pöstiongasse” and gives no reason for the change to Kuhngasse. On 23 September 1953 Vienna gave the name Poestiongasse to a different street in Rothneusiedl, district 10.",
+          "de": "Die Stadt datiert die Benennung der Poestiongasse in Oberdöbling auf den 4. September 1938. Das Döblinger Straßenverzeichnis macht widersprüchliche Angaben und nennt an einer Stelle eine Rückbenennung in Kuhngasse 1947. Wir folgen dem Stadtlexikon und der Mitteilung vom 15. Februar 1949. Sie schreibt den früheren Namen „Pöstiongasse“ und nennt keinen Grund für die Umbenennung in Kuhngasse. Am 23. September 1953 erhielt eine andere Gasse in Rothneusiedl im 10. Bezirk den Namen Poestiongasse."
+        },
+        "sources": [
+          {
+            "title": "Poestiongasse (19)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Poestiongasse_(19)"
+          },
+          {
+            "title": "Kuhngasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Kuhngasse"
+          },
+          {
+            "title": "Poestiongasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Poestiongasse"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Döbling",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/D%C3%B6bling"
+          },
+          {
+            "title": "Straßen, Gassen und Plätze von Wien 1950 · Findbuch",
+            "url": "https://www.findbuch.at/files/content/adressbuecher/1950_repoe_ksk/12__Strassen%2C_Gassen_und_Plaetze_von_Wien.pdf#page=23"
+          },
+          {
+            "title": "Döblinger Straßenverzeichnis · Kuhngasse, S. 58",
+            "url": "https://www.wien-doebling.at/data/documents/Strassenverzeichnis-ab-Juni-2014-NEU_3.pdf#page=58"
+          },
+          {
+            "title": "Döblinger Straßenverzeichnis · Poestiongasse, S. 74",
+            "url": "https://www.wien-doebling.at/data/documents/Strassenverzeichnis-ab-Juni-2014-NEU_3.pdf#page=74"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 152",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Poestiongasse_(19)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+          }
+        ],
+        "aliases": [
+          "Oberdöbling",
+          "Pöstiongasse"
+        ],
+        "people": [
+          {
+            "name": "Josef Calasanz Poestion",
+            "years": "1853–1922",
+            "forName": "Poestiongasse",
+            "bio": {
+              "en": "Poestion directed the library of the Austrian Interior Ministry. He translated Old Norse sagas and works of Icelandic, Danish and Norwegian literature into German.",
+              "de": "Poestion leitete die Bibliothek des österreichischen Innenministeriums. Er übersetzte altnordische Sagas und Werke der isländischen, dänischen und norwegischen Literatur ins Deutsche."
+            },
+            "sources": [
+              {
+                "title": "Österreichisches Biographisches Lexikon · Josef Calasanz Poestion",
+                "url": "https://www.biographien.ac.at/oebl/oebl_P/Poestion_Josef-Calasanz_1853_1922.xml"
+              },
+              {
+                "title": "Poestiongasse (19)",
+                "url": "https://www.geschichtewiki.wien.gv.at/Poestiongasse_(19)"
+              }
+            ]
+          },
+          {
+            "name": "Wenzel Kuhn",
+            "years": "1854–1933",
+            "forName": "Kuhngasse",
+            "bio": {
+              "en": "Kuhn was an innkeeper and head of Döbling’s district administration. He served on Vienna’s municipal council and represented the Christian Social Party in the Imperial Council.",
+              "de": "Der Gastwirt Wenzel Kuhn war Bezirksvorsteher von Döbling. Er gehörte dem Wiener Gemeinderat an und vertrat die Christlichsoziale Partei im Reichsrat."
+            },
+            "sources": [
+              {
+                "title": "Parlament Österreich · Wenzel Kuhn",
+                "url": "https://www.parlament.gv.at/person/997"
+              },
+              {
+                "title": "Kuhngasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Kuhngasse"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.421314,
+          48.167361
+        ]
+      },
+      "properties": {
+        "id": "pleischlgasse",
+        "municipality": "Wien",
+        "districts": [
+          11
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Julius-Eckel-Gasse",
+            "year": 1940,
+            "source": "https://www.geschichtewiki.wien.gv.at/Julius-Eckel-Gasse_(11)"
+          },
+          {
+            "name": "Pleischlgasse",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/Pleischlgasse"
+          }
+        ],
+        "note": {
+          "en": "Vienna named this street in Simmering in 1940. The Austrian chefs’ association identifies its former president Julius Eckel as the namesake. The municipal street entry gives only his name. On 15 February 1949 the city announced the new name Pleischlgasse. This transferred the dedication to the chemist Adolf Martin Pleischl from Döbling, where Klabundgasse had regained its name in 1947.",
+          "de": "Die Gasse in Simmering erhielt 1940 den Namen Julius-Eckel-Gasse. Der Verband der Köche Österreichs nennt seinen früheren Präsidenten als Namensgeber. Der Straßeneintrag der Stadt gibt nur den Namen Julius Eckel an. Am 15. Februar 1949 meldete die Stadt die Umbenennung in Pleischlgasse. Damit ehrte sie erneut den Chemiker Adolf Martin Pleischl. Die frühere Pleischlgasse in Döbling hieß seit 1947 wieder Klabundgasse."
+        },
+        "sources": [
+          {
+            "title": "Julius-Eckel-Gasse (11)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Julius-Eckel-Gasse_(11)"
+          },
+          {
+            "title": "Pleischlgasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Pleischlgasse"
+          },
+          {
+            "title": "Pleischlgasse (19)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Pleischlgasse_(19)"
+          },
+          {
+            "title": "Klabundgasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Klabundgasse"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Simmering",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Simmering"
+          },
+          {
+            "title": "Straßen, Gassen und Plätze von Wien 1950 · Findbuch",
+            "url": "https://www.findbuch.at/files/content/adressbuecher/1950_repoe_ksk/12__Strassen%2C_Gassen_und_Plaetze_von_Wien.pdf#page=32"
+          },
+          {
+            "title": "Verband der Köche Österreichs · Julius Eckel",
+            "url": "https://vko.at/praesidenten-des-vkoe/"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Julius-Eckel-Gasse_(11)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          }
+        ],
+        "aliases": [
+          "Julius Eckel-Gasse"
+        ],
+        "people": [
+          {
+            "name": "Adolf Martin Pleischl",
+            "years": "1787–1867",
+            "forName": "Pleischlgasse",
+            "bio": {
+              "en": "Pleischl taught chemistry in Prague and Vienna. He developed a lead-free enamel and in 1846 set up a factory in Vienna’s Zieglergasse to make enamelled metalware.",
+              "de": "Pleischl lehrte Chemie in Prag und Wien. Er entwickelte ein bleifreies Email und gründete 1846 in der Wiener Zieglergasse eine Fabrik für emaillierte Blechwaren."
+            },
+            "sources": [
+              {
+                "title": "Adolf Martin Pleischl",
+                "url": "https://www.geschichtewiki.wien.gv.at/Adolf_Martin_Pleischl"
+              },
+              {
+                "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+                "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+              }
+            ]
+          }
+        ],
+        "relatedPlaces": [
+          "klabundgasse"
         ]
       }
     }

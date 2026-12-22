@@ -154,12 +154,16 @@ function Profile({
 
 function Detail({
   p,
+  related,
+  aerial,
   de,
   back,
   poi,
   focus,
 }: {
   p: Place;
+  related: Place[];
+  aerial: boolean;
   de: boolean;
   back: () => void;
   poi: string;
@@ -314,6 +318,16 @@ function Detail({
         <h3>{de ? "Woher der Name stammt" : "Origin of the name"}</h3>
       )}
       <p>{p.note[de ? "de" : "en"]}</p>
+      {related.map((other) => (
+        <a
+          key={other.id}
+          className="ref"
+          href={`?place=${other.id}${de ? "&lang=de" : ""}${aerial ? "&map=1938" : ""}`}
+        >
+          {de ? "Siehe auch" : "See also"} · {markerName(other, de)} ·{" "}
+          {area(other)}
+        </a>
+      ))}
       {p.campaigns && (
         <div className="campaign-links">
           <h3>{de ? "Kampagnen und Themen" : "Campaigns and themes"}</h3>
@@ -868,6 +882,10 @@ function App({ all }: { all: Place[] }) {
           {selected && (
             <Detail
               p={selected}
+              related={all.filter((p) =>
+                selected.relatedPlaces?.includes(p.id),
+              )}
+              aerial={aerial}
               de={de}
               back={back}
               poi={poi}

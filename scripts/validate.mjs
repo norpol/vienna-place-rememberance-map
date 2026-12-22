@@ -193,6 +193,16 @@ for (const { type, geometry, properties: p } of data.features) {
       "incomplete image credit",
     );
 }
+for (const { properties: p } of data.features) {
+  const related = new Set();
+  for (const id of p.relatedPlaces ?? []) {
+    assert(
+      id !== p.id && ids.has(id) && !related.has(id),
+      p.id + " — invalid or duplicate related place: " + id,
+    );
+    related.add(id);
+  }
+}
 assert.equal(types.size, 8);
 assert(
   ids.has("elisabethstrasse") &&
