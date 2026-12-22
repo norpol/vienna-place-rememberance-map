@@ -81,6 +81,7 @@ function fit(map: L.Map, list: Place[]) {
 }
 type Props = {
   places: Place[];
+  year: number;
   selected?: Place;
   de: boolean;
   aerial: boolean;
@@ -91,6 +92,7 @@ type Props = {
 };
 export default function MapView({
   places,
+  year,
   selected,
   de,
   aerial,
@@ -219,7 +221,12 @@ export default function MapView({
         marker.getElement()?.setAttribute("aria-label", p.name),
       );
       const label = document.createElement("div");
-      label.textContent = p.name + " · " + date(p);
+      label.textContent =
+        p.name +
+        " · " +
+        (p.history.some((h) => h.duringRule && h.year === year)
+          ? year
+          : date(p, de));
       marker.bindTooltip(label, {
         direction: "top",
         className: "place-tip",
@@ -244,7 +251,7 @@ export default function MapView({
       group.remove();
       if (selected) all.get(selected.id)?.remove();
     };
-  }, [places, selected, de]);
+  }, [places, selected, de, year]);
   useEffect(() => {
     const map = instance.current!;
     if (selected) {

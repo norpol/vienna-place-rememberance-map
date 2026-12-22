@@ -208,7 +208,80 @@ export function About({ de, sources }: { de: boolean; sources: () => void }) {
     </article>
   );
 }
-export function Sources({ de, all }: { de: boolean; all: Place[] }) {
+const book =
+  "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/";
+function ResearchLeads({ de }: { de: boolean }) {
+  return (
+    <>
+      <p>
+        {de
+          ? "Die Wiener Handbücher belegen diese Adressen. Welche Namen sie ablösten und wann, ist noch offen. Bis zur Klärung bleiben sie außerhalb der Karte und der Ortszählung."
+          : "Vienna’s municipal handbooks record the following addresses. We still need evidence for the names they replaced and when. These leads are excluded from the map and its count."}
+      </p>
+      <ul>
+        <li>
+          <Link href={book + "1493366"}>
+            Handbuch der Stadt Wien 1944, S. 116
+          </Link>
+          {" · "}Adolf-Hitler-Platz in Purkersdorf, Langenzersdorf,
+          Fischamend-Markt, Himberg, Mannswörth, Brunn am Gebirge, Guntramsdorf{" "}
+          {de ? "und" : "and"} Stammersdorf.
+        </li>
+        <li>
+          <Link href={book + "1493367"}>1944, S. 117</Link>
+          {" · "}Adolf-Hitler-Platz in Mödling, Münchendorf, Wiener Neudorf,
+          Kaltenleutgeben, Perchtoldsdorf, Klosterneuburg {de ? "und" : "and"}{" "}
+          Inzersdorf. Adolf-Hitler-Straße in Kritzendorf {de ? "und" : "and"}{" "}
+          Laxenburg. Adolf-Hitler-Gasse in Gießhübl.
+        </li>
+        <li>
+          <Link href={book + "1492524"}>1941, S. 1549</Link>
+          {" · "}Planettagasse {de ? "und" : "and"} Holzwebergasse in
+          Hinterbrühl. Horst-Wessel-Platz in Himberg.
+        </li>
+        <li>
+          <Link href={book + "1492527"}>1941, S. 1552</Link>
+          {" · "}
+          {de
+            ? "Für Perchtoldsdorf nennt das Verzeichnis Adolf-Hitler-Platz und Marktplatz nebeneinander. Auch Herbert-Norkus-Platz, Horst-Wessel-Gasse und Otto-Planetta-Gasse kommen darin vor."
+            : "The Perchtoldsdorf directory lists both Adolf-Hitler-Platz and Marktplatz. It also names Herbert-Norkus-Platz, Horst-Wessel-Gasse and Otto-Planetta-Gasse."}
+        </li>
+      </ul>
+      <p>
+        {de
+          ? "Weitere Hinweise auf die Lage geben die Adressen der damaligen NSDAP-Ortsgruppen in "
+          : "The addresses of local Nazi Party offices provide further clues to locations in "}
+        <Link href="https://www.geschichtewiki.wien.gv.at/NSDAP-Ortsgruppe_Klosterneuburg-Nord">
+          Klosterneuburg
+        </Link>
+        ,{" "}
+        <Link href="https://www.geschichtewiki.wien.gv.at/NSDAP-Ortsgruppe_Purkersdorf">
+          Purkersdorf
+        </Link>{" "}
+        {de ? "und" : "and"}{" "}
+        <Link href="https://www.geschichtewiki.wien.gv.at/NSDAP-Ortsgruppe_Perchtoldsdorf">
+          Perchtoldsdorf
+        </Link>
+        .
+      </p>
+    </>
+  );
+}
+export function Sources({
+  de,
+  all,
+  leadsOnly,
+}: {
+  de: boolean;
+  all: Place[];
+  leadsOnly: boolean;
+}) {
+  if (leadsOnly)
+    return (
+      <article>
+        <ResearchLeads de={de} />
+      </article>
+    );
   return (
     <article>
       <p>
@@ -220,16 +293,29 @@ export function Sources({ de, all }: { de: boolean; all: Place[] }) {
             all.length +
             " places renamed between March 1938 and April 1945. Coverage is incomplete, especially in former outer municipalities. A gap on the map does not establish that no renamings took place."}
       </p>
+      <details className="leads">
+        <summary>
+          {de
+            ? "Weitere Hinweise zu den Randgemeinden"
+            : "Research in the outer districts"}
+        </summary>
+        <ResearchLeads de={de} />
+      </details>
       <h3>{de ? "Namen und Datierung" : "Names and dates"}</h3>
       <p>
         {de
-          ? "Grundlage sind frühere und spätere Bezeichnungen und die Artikeltexte im Wien Geschichte Wiki. Neu angelegte Straßen ohne Vorgängernamen sind ausgeschlossen. Die Liste zeigt den heutigen Namen und darunter die Bezeichnung aus der NS-Zeit. Auch administrative Änderungen sind erfasst. Ein politisches Motiv wird nur bei ausdrücklichem Beleg angegeben."
-          : "We compared former and later names with the individual histories in Wien Geschichte Wiki. Newly named places without an earlier name are excluded. The list shows today’s name above the name used under Nazi rule. Administrative changes are included. Political motives are identified only where documented."}
+          ? "Die Liste zeigt den Namen vor der Umbenennung und nach dem Pfeil den neuen Namen aus der NS-Zeit. Auch Verwaltungsänderungen sind erfasst. Für jeden Ort ist eine frühere Bezeichnung belegt. Ein politisches Motiv wird nur bei ausdrücklichem Beleg angegeben."
+          : "The list shows the previous name followed by the name introduced under Nazi rule. Each mapped place has a documented earlier name. Administrative changes are included. Political motives are identified only where documented."}
       </p>
       <p>
         {de
-          ? "Die Zeitleiste filtert nach dem Jahr der Umbenennung. Bei abweichenden Jahresangaben bevorzugen wir datierte Beschlüsse. Die Tempelgasse erscheint in beiden belegten Jahren. Jede Ortsansicht verlinkt ihre Quellen."
-          : "The timeline filters by the year a name changed. When dates differ, dated decisions take priority. Tempelgasse appears under both reported years. Open a place to see its references."}
+          ? "Im Ortseintrag führt jeder Name zu einem Beleg. Die Jahreszahlen beziehen sich auf die Benennung. Bei abweichenden Angaben zeigen wir beide Jahre im Filter, etwa bei der Tempelgasse und zwei Krankenhäusern. Ohne genaues Jahr erscheint ein Ort nur unter „Alle Jahre“. Historische Standorte zeigen den damaligen Ort, auch wenn Gebäude oder Plätze verschwunden sind."
+          : "Open a place and follow any name to its source. Dates refer to the naming of the place. Where sources disagree, both years appear in the filter, as for Tempelgasse and two hospitals. Undated changes appear under All years. Former sites mark the historical location, including buildings and squares that no longer exist."}
+      </p>
+      <p>
+        {de
+          ? "Die Kurzbiografien nennen die jeweilige Widmung. Sie verlinken unter anderem auf das Wien Geschichte Wiki, das Wien Museum und die Wienbibliothek. Bildnachweis und Lizenz stehen direkt beim Porträt."
+          : "Each biography identifies the dedication it relates to. Follow its references to collections including Wien Geschichte Wiki, Wien Museum and Wienbibliothek. Portraits have individual credits and reuse terms."}
       </p>
       <ul>
         <li>
@@ -248,9 +334,15 @@ export function Sources({ de, all }: { de: boolean; all: Place[] }) {
         </li>
         <li>
           <Link href="https://www.digital.wienbibliothek.at/wbrobv/periodical/titleinfo/5311">
-            {de ? "Zum Nachschlagen" : "Further reading"} · Lehmann, Wiener
-            Adressbücher
+            Lehmann, Wiener Adressbücher
           </Link>
+        </li>
+        <li>
+          {de
+            ? "Straßenumbenennungen im Lehmann"
+            : "Street renamings in Lehmann"}{" "}
+          · <Link href={book + "262801"}>1939</Link> ·{" "}
+          <Link href={book + "256406"}>1940</Link>
         </li>
       </ul>
       <h3>{de ? "Karten und Bilder" : "Maps and imagery"}</h3>
@@ -264,7 +356,7 @@ export function Sources({ de, all }: { de: boolean; all: Place[] }) {
           <Link href="https://digitales.wien.gv.at/ogd-nutzungsbedingungen/">
             Datenquelle: Stadt Wien – data.wien.gv.at
           </Link>{" "}
-          · Geschichte Wiki, Straßengraph, Luftbildplan 1938
+          · Geschichte Wiki, Adressen, Straßengraph, Luftbildplan 1938
         </li>
         <li>
           <Link href="https://basemap.at/">basemap.at</Link> · bmapgrau ·{" "}

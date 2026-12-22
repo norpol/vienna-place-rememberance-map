@@ -34,19 +34,42 @@ def dump(path, data):
 
 def candidates():
     result = {}
-    for prop in ["Datum von", "Datum bis", "Name seit"]:
-        offset = 0
-        while True:
-            q = (f"[[{prop}::>1938-01-01]][[{prop}::<1945-12-31]]"
-                 "[[Art des Objekts::Verkehrsfläche]]|?Datum von|?Datum bis|"
-                 f"?Frühere Bezeichnung|?Spätere Bezeichnung|limit=500|offset={offset}")
-            batch = api(action="ask", query=q)
-            result.update(batch["query"]["results"])
-            if "query-continue-offset" not in batch:
-                break
-            offset = batch["query-continue-offset"]
+    for constraint in ("Art des Objekts::Verkehrsfläche", "Frühere Bezeichnung::+"):
+        for prop in ("Datum von", "Datum bis", "Name seit"):
+            offset = 0
+            while True:
+                q = (f"[[{prop}::>1938-01-01]][[{prop}::<1945-12-31]]"
+                     f"[[{constraint}]]|?Datum von|?Datum bis|"
+                     f"?Frühere Bezeichnung|?Spätere Bezeichnung|limit=500|offset={offset}")
+                batch = api(action="ask", query=q)
+                result.update(batch["query"]["results"])
+                if "query-continue-offset" not in batch:
+                    break
+                offset = batch["query-continue-offset"]
     dump(CACHE / "candidates.json", result)
-    return list(result)
+    # Settlements and other objects may have no street record at all.
+    leads = set(result)
+    for feature in json.loads((CACHE / "geo.json").read_text()):
+        p = feature["properties"]
+        if p.get("FRUEHERE_BEZEICHNUNG") and re.search(
+                r"\b(193[89]|194[0-5])\b", p.get("NAME_SEIT") or ""):
+            leads.add(p["SEITENNAME"])
+
+    # Building and institution names often appear only in the article text.
+    for phrase in ['"umbenannt" "NS-Zeit"', '"9. Dezember 1938"',
+                   '"1938-1945" "benannt"', '"1938-1945" "hieß"',
+                   *(f'"umbenannt" "{year}"' for year in range(1938, 1946))]:
+        more = {}
+        while True:
+            batch = api(action="query", list="search", srwhat="text",
+                        srsearch=phrase, srlimit=500, **more)
+            leads.update(row["title"] for row in batch["query"]["search"])
+            more = batch.get("continue")
+            if not more:
+                break
+        time.sleep(.4)
+    dump(CACHE / "leads.json", sorted(leads))
+    return sorted(leads)
 
 
 def pages(titles):
@@ -75,7 +98,12 @@ def review():
         return [unquote(s["url"].split("/")[-1]).replace("_", " ")
                 for s in place["sources"] if "geschichtewiki.wien.gv.at/" in s["url"]]
 
-    names = {t for f in records for t in titles(f["properties"])}
+    names = set()
+    for f in records:
+        place = f["properties"]
+        names.update(titles(place))
+        for person in place.get("people", []):
+            names.update(titles(person))
     pages(names)
     cache = json.loads((CACHE / "pages.json").read_text())
     missing = names - set(cache)
@@ -84,8 +112,12 @@ def review():
     print(f"Found all {len(names)} linked municipal articles.")
     for f in records:
         place = f["properties"]
-        text = clean(" ".join(t + " " + cache[t] for t in titles(place)))
-        for h in place["history"]:
+        for h in place.get("earlier", []) + place["history"]:
+            if "geschichtewiki.wien.gv.at/" not in h["source"]:
+                print("Check external source:", place["id"], h)
+                continue
+            title = unquote(h["source"].split("/")[-1]).replace("_", " ")
+            text = clean(title + " " + cache[title])
             if clean(h["name"]) not in text or (h["year"] and str(h["year"]) not in text):
                 print("Check additional sources:", place["id"], h)
 

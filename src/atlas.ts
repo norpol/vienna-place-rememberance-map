@@ -36,23 +36,51 @@ export const types = {
   building: ["Public building", "Öffentliches Gebäude"],
   bridge: ["Bridge", "Brücke"],
   station: ["Station", "Station"],
+  settlement: ["Settlement", "Siedlung"],
+  viewpoint: ["Viewpoint", "Aussichtspunkt"],
+};
+type NameEntry = {
+  name: string;
+  year: number | null;
+  source: string;
+  duringRule?: boolean;
+};
+export type Source = { title: string; url: string; portraitLink?: boolean };
+export type Person = {
+  name: string;
+  years: string;
+  forName: string;
+  bio: Record<Lang, string>;
+  sources: Source[];
+  portrait?: {
+    file: string;
+    credit: string;
+    url: string;
+    license: string;
+    licenseUrl?: string;
+  };
 };
 export type Place = {
   id: string;
   kind: keyof typeof types;
   districts: number[];
   municipality: string;
-  history: { name: string; year: number | null }[];
+  earlier?: NameEntry[];
+  history: NameEntry[];
+  former?: boolean;
+  aliases?: string[];
+  people?: Person[];
   note: Record<Lang, string>;
-  sources: { title: string; url: string }[];
+  sources: Source[];
   preIncorporation?: boolean;
   incorporationUnclear?: boolean;
   approximateYear?: boolean;
+  yearUnknown?: boolean;
   alternateYear?: number;
   photo?: { credit: string; url: string; license: string };
   coords: [number, number];
   name: string;
-  year: number;
+  year: number | null;
   search: string;
 };
 
@@ -61,8 +89,18 @@ export const area = (p: Place) =>
   p.municipality === "Wien"
     ? p.districts.map(districtName).join(" / ")
     : p.municipality + " · " + districtName(p.districts[0]);
-export const date = (p: Place) =>
-  (p.approximateYear ? "ca. " : "") + p.year + (p.alternateYear ? "/39" : "");
+export const date = (p: Place, de: boolean) =>
+  p.year === null
+    ? de
+      ? "Jahr offen"
+      : "Undated"
+    : (p.approximateYear ? "ca. " : "") +
+      (p.alternateYear
+        ? [p.year, p.alternateYear]
+            .sort()
+            .map((y, i) => (i ? String(y).slice(2) : y))
+            .join("/")
+        : p.year);
 
 export function normalize(value: string) {
   return value
@@ -91,9 +129,16 @@ export async function getPlaces(): Promise<Place[]> {
       return {
         ...p,
         coords: [lat, lon],
-        name: p.history.at(-1)!.name,
+        name: p.former ? p.history[0].name : p.history.at(-1)!.name,
         year: p.history[1].year,
-        search: [...p.history.map((h) => h.name), area(p), p.municipality]
+        search: [
+          ...p.history.map((h) => h.name),
+          ...(p.earlier ?? []).map((h) => h.name),
+          ...(p.people ?? []).map((b) => b.name),
+          ...(p.aliases ?? []),
+          area(p),
+          p.municipality,
+        ]
           .map(normalize)
           .join(" "),
       };
@@ -108,7 +153,10 @@ export const municipalities = (list: Place[]) =>
   );
 export function matches(p: Place, f: Filters, q: string, year: number) {
   return (
-    (!year || p.year === year || p.alternateYear === year) &&
+    (!year ||
+      p.year === year ||
+      p.alternateYear === year ||
+      p.history.some((h) => h.duringRule && h.year === year)) &&
     (!f.district || p.districts.includes(+f.district)) &&
     (!f.town || p.municipality === f.town) &&
     (!f.kind || f.kind === p.kind) &&

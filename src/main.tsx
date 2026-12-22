@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
   ArrowDownWideNarrow,
+  ArrowDown,
   ArrowLeft,
   ArrowRight,
   BookOpen,
@@ -36,6 +37,9 @@ import {
   years,
   type Place,
   type State,
+  type Source,
+  type Person,
+  normalize,
 } from "./atlas";
 import { About, Dialog, FilterForm, Share, Sources } from "./Overlays";
 import MapView from "./MapView";
@@ -66,6 +70,83 @@ function Thumbnail({ place: p }: { place: Place }) {
     </div>
   );
 }
+function References({ sources, de }: { sources: Source[]; de: boolean }) {
+  return (
+    <>
+      {sources.map((s) => (
+        <a
+          className={"ref" + (s.portraitLink ? " portrait-link" : "")}
+          key={s.url}
+          href={s.url}
+          target="_blank"
+          rel="noreferrer"
+        >
+          {s.portraitLink && !de
+            ? "Portrait and biography · Austrian Parliament"
+            : s.title}
+          <ExternalLink />
+        </a>
+      ))}
+    </>
+  );
+}
+
+function Profile({
+  person,
+  de,
+  id,
+}: {
+  person: Person;
+  de: boolean;
+  id: string;
+}) {
+  const { portrait, name, years, forName, bio, sources } = person;
+  return (
+    <section tabIndex={-1} id={id} className="profile" aria-label={name}>
+      <div className="identity">
+        {portrait && (
+          <a
+            className="portrait"
+            target="_blank"
+            rel="noreferrer"
+            href={portrait.url}
+          >
+            <img
+              loading="lazy"
+              src={"./" + portrait.file}
+              alt={(de ? "Porträt von " : "Portrait of ") + name}
+            />
+          </a>
+        )}
+        <div>
+          <div className="dedication">{forName}</div>
+          <h4>{name}</h4>
+          <div className="life">{years}</div>
+        </div>
+      </div>
+      <p>{bio[de ? "de" : "en"]}</p>
+      <References sources={sources} de={de} />
+      {portrait && (
+        <div className="portrait-credit">
+          <a target="_blank" rel="noreferrer" href={portrait.url}>
+            {de ? "Bild" : "Image"} · {portrait.credit}
+          </a>
+          {" · "}
+          {portrait.licenseUrl ? (
+            <a target="_blank" rel="noreferrer" href={portrait.licenseUrl}>
+              {portrait.license}
+            </a>
+          ) : de && portrait.license === "Public domain" ? (
+            "Gemeinfrei"
+          ) : (
+            portrait.license
+          )}
+        </div>
+      )}
+    </section>
+  );
+}
+
 function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
   const [copied, setCopied] = useState(false);
   const ref = useRef<HTMLElement>(null);
@@ -106,36 +187,87 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
           </figcaption>
         </figure>
       )}
-      <div className="eyebrow">{types[p.kind][de ? 1 : 0]}</div>
+      <div className="eyebrow">
+        {types[p.kind][de ? 1 : 0]}
+        {p.former && (de ? " · Historischer Standort" : " · Former site")}
+      </div>
       <h2>{p.name}</h2>
       <p className="muted">
         <MapPin />
         {area(p)}
       </p>
-      <ol>
-        {p.history.map((item, i) => (
-          <li key={i} className={i === 1 ? "rename" : ""}>
-            <span>
-              {i === 0
-                ? de
-                  ? "Zuvor"
-                  : "Before"
-                : i === 1
-                  ? date(p)
-                  : item.year ||
-                    (i === p.history.length - 1
+      {p.people && (
+        <div className="bio-links">
+          {p.people.map((person, i) => (
+            <button
+              className="text-button"
+              key={person.name}
+              aria-controls={"bio-" + i}
+              onClick={() => {
+                const target = document.getElementById("bio-" + i)!;
+                target.focus({ preventScroll: true });
+                target.scrollIntoView({ block: "start" });
+              }}
+            >
+              {person.portrait && (
+                <img alt="" src={"./" + person.portrait.file} />
+              )}
+              {de ? "Zur Biografie von " : "About "}
+              {person.name} <ArrowDown />
+            </button>
+          ))}
+        </div>
+      )}
+      <ol aria-label={de ? "Namensgeschichte" : "Name history"}>
+        {[...(p.earlier ?? []), ...p.history].map((item, index) => {
+          const i = index - (p.earlier?.length ?? 0);
+          const label =
+            i === 1
+              ? date(p, de)
+              : (item.year ??
+                (i < 0
+                  ? de
+                    ? "Früher"
+                    : "Earlier"
+                  : i === 0
+                    ? de
+                      ? "Zuvor"
+                      : "Before"
+                    : i === p.history.length - 1 && !p.former
                       ? de
                         ? "Heute"
                         : "Today"
                       : de
                         ? "Später"
-                        : "Later")}
-            </span>
-            <strong>{item.name}</strong>
-          </li>
-        ))}
+                        : "Later"));
+          return (
+            <li
+              key={index}
+              className={i === 1 || item.duringRule ? "rename" : ""}
+            >
+              <span>{label}</span>
+              <strong>
+                <a
+                  href={item.source}
+                  rel="noreferrer"
+                  target="_blank"
+                  title={(de ? "Quelle für " : "Source for ") + item.name}
+                >
+                  {item.name}
+                  <ExternalLink />
+                </a>
+              </strong>
+            </li>
+          );
+        })}
       </ol>
       <p>{p.note[de ? "de" : "en"]}</p>
+      {p.aliases && (
+        <p className="aliases">
+          {de ? "Auch verzeichnet als " : "Also indexed as "}
+          {p.aliases.join(" · ")}
+        </p>
+      )}
       {(p.preIncorporation || p.incorporationUnclear) && (
         <p className="notice">
           {p.preIncorporation
@@ -147,19 +279,23 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
               : "The municipality joined Vienna on 15 October 1938. The exact date of the renaming is unclear."}
         </p>
       )}
-      <h3>{de ? "Quellen" : "Sources"}</h3>
-      {p.sources.map((s) => (
-        <a
-          className="ref"
-          href={s.url}
-          target="_blank"
-          rel="noreferrer"
-          key={s.url}
-        >
-          {s.title}
-          <ExternalLink />
-        </a>
-      ))}
+      {p.people && (
+        <>
+          <h3>
+            {de ? "Menschen hinter den Namen" : "People behind the names"}
+          </h3>
+          {p.people.map((person, i) => (
+            <Profile
+              id={"bio-" + i}
+              key={person.name}
+              person={person}
+              de={de}
+            />
+          ))}
+        </>
+      )}
+      <h3>{de ? "Quellen zum Ort" : "Place sources"}</h3>
+      <References sources={p.sources} de={de} />
     </section>
   );
 }
@@ -193,8 +329,8 @@ function App({ all }: { all: Place[] }) {
     if (!sort) return found;
     return [...found].sort(
       (a, b) =>
-        (sort === "year" ? a.year - b.year : 0) ||
-        a.name.localeCompare(b.name, "de"),
+        (sort === "year" ? (a.year ?? Infinity) - (b.year ?? Infinity) : 0) ||
+        a.history[0].name.localeCompare(b.history[0].name, "de"),
     );
   }, [found, sort]);
   const selected = found.find((p) => p.id === place);
@@ -256,6 +392,7 @@ function App({ all }: { all: Place[] }) {
   const titles: Record<string, string> = {
     filters: de ? "Orte filtern" : "Filter places",
     share: de ? "Karte teilen" : "Share map",
+    leads: de ? "Weitere Hinweise" : "Research leads",
     sources: de ? "Quellen und Methode" : "Sources and methodology",
     about: de ? "Über den Atlas" : "About the atlas",
   };
@@ -367,11 +504,11 @@ function App({ all }: { all: Place[] }) {
                   }}
                   onChange={(e) => filter({ q: e.target.value })}
                   placeholder={
-                    de
-                      ? "Heutige oder frühere Namen"
-                      : "Search current or former names"
+                    de ? "Orte oder Personen suchen" : "Search places or people"
                   }
-                  aria-label={de ? "Orte suchen" : "Search places"}
+                  aria-label={
+                    de ? "Orte oder Personen suchen" : "Search places or people"
+                  }
                 />
                 {q && (
                   <button
@@ -439,40 +576,67 @@ function App({ all }: { all: Place[] }) {
               </label>
             </div>
             <div ref={results} className="results">
-              {ordered.map((p) => (
-                <button
-                  key={p.id}
-                  data-id={p.id}
-                  className="result"
-                  onClick={() => select(p)}
-                  onMouseEnter={() => setHover(p.id)}
-                  onMouseLeave={() => setHover("")}
-                  onFocus={() => setHover(p.id)}
-                  onBlur={() => setHover("")}
-                >
-                  <Thumbnail place={p} />
-                  <span className="result-text">
-                    <strong>{p.name}</strong>
-                    <span
-                      className="changed"
-                      title={
-                        de ? "Name in der NS-Zeit" : "Name during Nazi rule"
-                      }
-                    >
-                      <ArrowRight
-                        aria-label={
+              {ordered.map((p) => {
+                const change =
+                  p.history.find((h) => h.duringRule && h.year === year) ??
+                  p.history[1];
+                const before = p.history[p.history.indexOf(change) - 1].name;
+                const current =
+                  !p.former && p.name !== before && p.name !== change.name;
+                const matched =
+                  q &&
+                  ![p.name, before, change.name].some((n) =>
+                    normalize(n).includes(normalize(q)),
+                  ) &&
+                  [
+                    ...p.history.map((h) => h.name),
+                    ...(p.earlier ?? []).map((h) => h.name),
+                    ...(p.people ?? []).map((b) => b.name),
+                    ...(p.aliases ?? []),
+                  ].find((n) => normalize(n).includes(normalize(q)));
+                return (
+                  <button
+                    key={p.id}
+                    data-id={p.id}
+                    className="result"
+                    onClick={() => select(p)}
+                    onMouseEnter={() => setHover(p.id)}
+                    onMouseLeave={() => setHover("")}
+                    onFocus={() => setHover(p.id)}
+                    onBlur={() => setHover("")}
+                  >
+                    <Thumbnail place={p} />
+                    <span className="result-text">
+                      <strong>{before}</strong>
+                      <span
+                        className="changed"
+                        title={
                           de ? "Name in der NS-Zeit" : "Name during Nazi rule"
                         }
-                      />
-                      {p.history[1].name}
+                      >
+                        <ArrowRight
+                          aria-label={
+                            de ? "Name in der NS-Zeit" : "Name during Nazi rule"
+                          }
+                        />
+                        {change.name}
+                      </span>
+                      {current && (
+                        <span className="match">
+                          {de ? "Heute" : "Today"} · {p.name}
+                        </span>
+                      )}
+                      {matched && <span className="match">{matched}</span>}
+                      <span className="meta">
+                        {area(p)} <i />{" "}
+                        {change.duringRule ? change.year : date(p, de)}
+                        {p.former && (de ? " · ehem." : " · former")}
+                      </span>
                     </span>
-                    <span className="meta">
-                      {area(p)} <i /> {date(p)}
-                    </span>
-                  </span>
-                  <ChevronRight className="next" />
-                </button>
-              ))}
+                    <ChevronRight className="next" />
+                  </button>
+                );
+              })}
               {!found.length && (
                 <div className="empty">
                   <h3>{de ? "Keine Orte gefunden" : "No matching places"}</h3>
@@ -483,6 +647,14 @@ function App({ all }: { all: Place[] }) {
                   </p>
                   <button onClick={clear} className="text-button">
                     {de ? "Alle Orte anzeigen" : "Show all places"}
+                  </button>
+                  <button
+                    className="text-button"
+                    onClick={() => setDialog("leads")}
+                  >
+                    {de
+                      ? "Hinweise zu Randgemeinden"
+                      : "Research in outer districts"}
                   </button>
                 </div>
               )}
@@ -496,6 +668,7 @@ function App({ all }: { all: Place[] }) {
         >
           <MapView
             places={found}
+            year={year}
             selected={selected}
             de={de}
             aerial={aerial}
@@ -573,7 +746,7 @@ function App({ all }: { all: Place[] }) {
           ) : dialog === "about" ? (
             <About de={de} sources={() => setDialog("sources")} />
           ) : (
-            <Sources all={all} de={de} />
+            <Sources all={all} de={de} leadsOnly={dialog === "leads"} />
           )}
         </Dialog>
       )}

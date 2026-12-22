@@ -444,7 +444,7 @@ input::placeholder {
   margin: 12px 0;
 }
 .empty button {
-  margin: auto;
+  margin: 12px auto;
 }
 .detail {
   height: 100%;
@@ -1225,4 +1225,139 @@ form .text-button {
 
 .result[data-id="tempelgasse"] .thumb img {
   filter: grayscale(1) sepia(0.17) contrast(1.3) brightness(1.25);
+}
+
+.detail li a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 3px;
+}
+.detail li a:hover,
+.profile a:hover {
+  color: var(--rust);
+  text-decoration-color: currentColor;
+}
+.detail li a svg {
+  width: 13px;
+  height: 13px;
+  vertical-align: baseline;
+  margin-left: 5px;
+  opacity: 0.63;
+}
+.detail .aliases,
+.result-text .match {
+  font-size: 14px;
+  color: var(--muted);
+  font-style: italic;
+}
+.aliases {
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+}
+.profile {
+  padding: 18px 0 12px;
+  border-top: 1px solid var(--rule);
+}
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 13px;
+  overflow-wrap: anywhere;
+}
+.identity h4 {
+  font: 550 23px/1.14 var(--serif);
+  letter-spacing: -0.03em;
+  margin: 4px 0;
+}
+.portrait {
+  flex: 0 0 86px;
+}
+.portrait img {
+  display: block;
+  width: 100%;
+  height: 110px;
+  object-fit: contain;
+  background: #edeae2;
+  border-radius: 4px;
+}
+.dedication {
+  font-size: 14px;
+  color: var(--rust);
+  font-weight: 600;
+}
+.life {
+  font-size: 15px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.portrait-credit {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.portrait-credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.portrait-link {
+  font-weight: 650;
+}
+.leads {
+  margin: 18px 0;
+  padding: 12px 0;
+  border-block: 1px solid var(--rule);
+}
+.leads summary {
+  color: var(--rust);
+  cursor: pointer;
+  font-weight: 600;
+}
+.leads li {
+  margin-bottom: 10px;
+}
+.place-tip.leaflet-tooltip {
+  max-width: min(310px, 72vw);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.result-text .match {
+  display: block;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  margin-top: 3px;
+}
+.meta,
+.detail .muted,
+.portrait-credit {
+  overflow-wrap: anywhere;
+}
+.bio-links {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  column-gap: 16px;
+  margin-top: 10px;
+}
+.bio-links button {
+  text-align: left;
+  min-height: 36px;
+  font-size: 15px;
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+.bio-links img {
+  width: 24px;
+  height: 29px;
+  object-fit: contain;
+}
+.bio-links svg {
+  width: 15px;
+  height: 15px;
+}
+.profile:focus-visible {
+  outline-offset: 3px;
 }
