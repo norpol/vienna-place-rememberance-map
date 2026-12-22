@@ -27,6 +27,9 @@ import "@fontsource-variable/source-serif-4";
 import "@fontsource-variable/source-sans-3";
 import {
   area,
+  category,
+  cityGeometry,
+  mapKey,
   campaigns,
   eventIndex,
   date,
@@ -152,6 +155,61 @@ function Profile({
   );
 }
 
+function ShapeInfo({ p, de }: { p: Place; de: boolean }) {
+  const f = p.footprint,
+    key = category(p);
+  const label = !f
+    ? de
+      ? "Ungefährer Standort"
+      : "Approximate location"
+    : f.properties.section
+      ? de
+        ? "Teilstück mit ungefähren Endpunkten"
+        : "Section with approximate endpoints"
+      : f.geometry.type.endsWith("Polygon")
+        ? de
+          ? "Heutiger Umriss am Standort"
+          : "Present-day site outline"
+        : de
+          ? "Heutiger Straßenverlauf"
+          : "Present-day road layout";
+  return (
+    <div className="outline-info">
+      <span className={"swatch " + key} />
+      <b>{mapKey[key][de ? 1 : 0]}</b> · {label}
+      {f && (
+        <span className="geometry-source">
+          {" "}
+          ·{" "}
+          {f.properties.source === "osm" ? (
+            f.properties.objects?.map((id, i) => (
+              <a
+                key={id}
+                href={
+                  "https://www.openstreetmap.org/" +
+                  (id[0] === "w" ? "way/" : "relation/") +
+                  id.slice(1)
+                }
+                target="_blank"
+                rel="noreferrer"
+              >
+                {i === 0 ? "OpenStreetMap" : " " + (i + 1)}
+              </a>
+            ))
+          ) : (
+            <a
+              href={cityGeometry(f.properties.source)}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {de ? "Stadt Wien" : "City of Vienna"} (GeoJSON)
+            </a>
+          )}
+        </span>
+      )}
+    </div>
+  );
+}
 function Detail({
   p,
   related,
@@ -235,6 +293,7 @@ function Detail({
         <MapPin />
         {area(p)}
       </p>
+      <ShapeInfo p={p} de={de} />
       {(p.people || p.landmarks) && (
         <div className="bio-links">
           {p.landmarks && (
@@ -672,8 +731,8 @@ function App({ all }: { all: Place[] }) {
                 <h2>{de ? "Umbenannte Orte" : "Renamed places"}</h2>
                 <p>
                   {de
-                    ? "Welche Namen vergab das NS-Regime zwischen 1938 und 1945 in Groß-Wien?"
-                    : "Explore names given to public places under Nazi rule in Greater Vienna, 1938–1945."}
+                    ? "Welche Orte benannte das NS-Regime in Groß-Wien um? Die Farben zeigen, welche Namen nach 1945 zurückkehrten."
+                    : "Explore places renamed under Nazi rule in Greater Vienna. Colors show which names returned after the war."}
                 </p>
               </div>
               <div className="search-bar">
@@ -846,6 +905,10 @@ function App({ all }: { all: Place[] }) {
                       )}
                       {matched && <span className="match">{matched}</span>}
                       <span className="meta">
+                        <span
+                          className={"swatch " + category(p)}
+                          title={mapKey[category(p)][de ? 1 : 0]}
+                        />
                         {area(p)} <i />{" "}
                         {change.duringRule ? change.year : date(p, de)}
                         {p.former && (de ? " · ehem." : " · former")}
@@ -908,6 +971,26 @@ function App({ all }: { all: Place[] }) {
             onSelect={select}
             onLayer={(v) => apply({ aerial: v })}
             highlight={hover}
+            activeKey={
+              campaign === "first-names"
+                ? "first"
+                : restoration === "changed-again"
+                  ? "restored"
+                  : restoration === "retained"
+                    ? "not-restored"
+                    : restoration
+            }
+            onKey={(id) =>
+              filter({
+                campaign:
+                  id === "first"
+                    ? "first-names"
+                    : campaign === "first-names"
+                      ? ""
+                      : campaign,
+                restoration: id === "first" ? "" : id,
+              })
+            }
           />
           <button
             className="mobile-count floating"

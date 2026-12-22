@@ -45,10 +45,13 @@ test("filters, year, outer municipality and attribution", async ({ page }) => {
   await page.getByRole("button", { name: "Reset filters" }).click();
   await expect(page.locator(".applied")).toHaveCount(0);
   await page.getByTitle("Sources", { exact: true }).click();
-  await expect(page.locator("a[download]")).toHaveAttribute(
+  await expect(page.locator("a[download]").first()).toHaveAttribute(
     "href",
     "./places.geojson",
   );
+  await expect(
+    page.locator('a[download][href="./footprints.geojson"]'),
+  ).toBeVisible();
   await page.keyboard.press("Escape");
   await page.getByTitle("Share map").click();
   await expect(page.locator("dialog input")).toHaveValue(page.url());
@@ -64,20 +67,19 @@ test("change basemap, select from map, play timeline and sort", async ({
     page.locator(".archive img.leaflet-tile-loaded").first(),
   ).toBeVisible();
   await page.getByText("Modern map", { exact: true }).click();
-  for (const selector of [".cluster", ".place-pin"]) {
-    const marker = page.locator(selector).filter({ visible: true });
-    const index = await marker.evaluateAll((nodes) =>
-      nodes.findIndex((n) => {
-        const r = n.getBoundingClientRect();
-        return n.contains(
-          document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2),
-        );
-      }),
-    );
-    expect(index).toBeGreaterThanOrEqual(0);
-    await marker.nth(index).click();
-    await page.waitForTimeout(600);
-  }
+  await expect(page.locator(".cluster, .place-pin")).toHaveCount(0);
+  const square = page.locator('.trace-target[aria-label="Rathausplatz"]');
+  await square.hover();
+  await expect(page.locator(".history-tip")).toContainText(
+    "Adolf-Hitler-Platz",
+  );
+  await square.click();
+  await expect(page.locator(".outline-info")).toContainText(
+    "Present-day site outline",
+  );
+  await expect(page.locator(".trace-target.selected")).toBeInViewport({
+    ratio: 1,
+  });
   await expect(page.locator(".detail")).toBeVisible();
   await page.locator(".back").click();
   await page.locator(".play").click();
@@ -184,7 +186,10 @@ test("settlement records, former sites and research leads", async ({
   await expect(tip).toBeInViewport({ ratio: 1 });
   const box = await tip.boundingBox();
   expect(box!.width).toBeGreaterThan(150);
-  expect(box!.height).toBeLessThan(45);
+  expect(box!.height).toBeLessThan(80);
+  await expect(page.locator(".outline-info")).toContainText(
+    "Approximate location",
+  );
   await expect(page.locator(".detail")).toContainText("14 January 1944");
   await expect(page.locator(".detail ol a")).toHaveCount(2);
   await page.locator(".back").click();
@@ -226,14 +231,18 @@ test("bridge and station have distinct results and readable map labels", async (
   await expect(page.locator(".result-kind")).toHaveText(["Bridge", "Station"]);
   await page.locator('[data-id="friedensbruecke"]').click();
   const tip = page.locator(".place-tip:visible");
-  await expect(tip).toHaveText("Friedensbrücke · Bridge · 1941");
+  await expect(tip).toHaveText(
+    "Friedensbrücke · Bridge 1941 · Brigittenauer Brücke",
+  );
   await expect(page.locator(".detail ol")).toContainText("1946Friedensbrücke");
   const station = page.getByRole("button", {
     name: "Friedensbrücke · Station",
     exact: true,
   });
   await station.hover();
-  await expect(tip).toHaveText("Friedensbrücke · Station · 1941");
+  await expect(tip).toHaveText(
+    "Friedensbrücke · Station 1941 · Brigittenauer Brücke",
+  );
   await station.click();
   await expect(page.locator(".detail ol")).toContainText("1945Friedensbrücke");
   await page.mouse.move(1, 1);
@@ -250,7 +259,7 @@ test("restoration compares exact prior names and keeps later renamings separate"
   page,
 }) => {
   const outcome = (name: string) =>
-    page.getByRole("button", { name, exact: true });
+    page.locator(".outcomes").getByRole("button", { name, exact: true });
   const result = (id: string) => page.locator('[data-id="' + id + '"]');
   await outcome("Not restored").click();
   await expect(page).toHaveURL(/restoration=not-restored/);
@@ -281,14 +290,17 @@ test("mobile inline filters update map and list and persist in links", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 375, height: 812 });
-  await page.getByRole("button", { name: "Not restored" }).click();
+  await page
+    .locator(".outcomes")
+    .getByRole("button", { name: "Not restored" })
+    .click();
   await page.locator(".filter").click();
   await page.locator('select[name="year"]').selectOption("1938");
   await page.locator('select[name="site"]').selectOption("former");
   await page.locator('select[name="profile"]').selectOption("portrait");
   await expect(page.locator(".mobile-count")).toHaveText("1 place");
   await expect(page.locator("dialog")).toHaveCount(0);
-  const marker = page.locator(".place-pin");
+  const marker = page.locator(".trace-target");
   await expect(marker).toBeInViewport({ ratio: 1 });
   const markerAboveTimeline = async () => {
     const pin = await marker.boundingBox();
@@ -316,11 +328,16 @@ test("mobile inline filters update map and list and persist in links", async ({
   await expect(page).toHaveURL(/\?lang=de$/);
   await page.locator(".search-field input").fill("Reichshochschule");
   await page.locator('[data-id="angewandte"]').click();
-  const tip = page.locator(".place-tip");
-  await expect(tip).toBeInViewport({ ratio: 1 });
-  const box = await tip.boundingBox();
-  expect(box!.width).toBeLessThanOrEqual(310);
-  expect(box!.height).toBeLessThan(90);
+  await expect(page.locator(".trace-target.selected")).toBeInViewport({
+    ratio: 1,
+  });
+  await expect(page.locator(".detail .outline-info")).toContainText(
+    "Heutiger Umriss",
+  );
+  await expect(page.locator(".place-tip")).toHaveCount(0);
+  await expect(
+    page.locator(".detail").evaluate((el) => el.scrollWidth - el.clientWidth),
+  ).resolves.toBe(0);
   await page.locator(".back").click();
   await page.locator(".show-map").click();
   await page.locator(".outcomes button").last().click();
@@ -333,7 +350,10 @@ test("mobile inline filters update map and list and persist in links", async ({
 test("retained names distinguish current usage, the 1938 list and postwar interpretations", async ({
   page,
 }) => {
-  await page.getByRole("button", { name: "Not restored" }).click();
+  await page
+    .locator(".outcomes")
+    .getByRole("button", { name: "Not restored" })
+    .click();
   await page.getByLabel("No later name change recorded").check();
   await expect(page.locator(".result")).toHaveCount(36);
   const status = page.locator(".outcome-note");
@@ -390,7 +410,10 @@ test("Jewish heritage has independent evidence and intersects the campaign list"
   const heritage = page.locator(".heritage-toggle");
   await campaign.selectOption("antisemitic-1938");
   await expect(results).toHaveCount(84);
-  await page.getByRole("button", { name: "Not restored" }).click();
+  await page
+    .locator(".outcomes")
+    .getByRole("button", { name: "Not restored" })
+    .click();
   await page.locator(".refine input").check();
   await expect(results).toHaveCount(8);
   await page.locator(".outcomes button").first().click();
@@ -411,7 +434,10 @@ test("Jewish heritage has independent evidence and intersects the campaign list"
 test("first official dedications are dated separately and excluded from restoration groups", async ({
   page,
 }) => {
-  await page.getByRole("button", { name: "Not restored" }).click();
+  await page
+    .locator(".outcomes")
+    .getByRole("button", { name: "Not restored" })
+    .click();
   await expect(page.locator(".result")).toHaveCount(62);
   await expect(page.locator('[data-id="danilovatzgasse"]')).toHaveCount(1);
   await expect(
@@ -553,7 +579,7 @@ test("unresolved names are searchable in both languages and excluded from map co
   ]) {
     await q.fill(term);
     await expect(page.locator(".result")).toHaveCount(0);
-    await expect(page.locator(".place-pin")).toHaveCount(0);
+    await expect(page.locator(".trace-target")).toHaveCount(0);
     await expect(note.locator("h3")).toContainText(title);
     await expect(note.locator("small")).toContainText("outside the count");
     await expect(note.locator(`a[href*="${source}"]`)).toBeVisible();
@@ -598,7 +624,13 @@ test("memorials have separate map points, shareable URLs and source links", asyn
   await expect(card).toContainText("1. Juli 1948");
   await card.locator("button").click();
   await expect(page.locator(".monument-pin")).toHaveCount(0);
-  await expect(page.locator(".place-tip")).toContainText("Marcusgasse");
+  await expect(page.locator(".trace-target.selected")).toHaveAttribute(
+    "aria-label",
+    "Marcusgasse",
+  );
+  await expect(page.locator(".trace-target.selected")).toBeInViewport({
+    ratio: 1,
+  });
   await expect(page).not.toHaveURL(/poi=/);
 });
 
@@ -617,4 +649,39 @@ test("research leads stay outside the map and settlement sources are accessible"
     7,
   );
   await expect(page.locator(".heritage-block")).toHaveCount(0);
+});
+
+test("map legend filters the network and keyboard selection fits the entire street", async ({
+  page,
+}) => {
+  const legend = page.locator(".map-key");
+  const targets = page.locator(".trace-target");
+  await expect(targets).toHaveCount(186);
+  for (const [label, total] of [
+    ["Restored", 117],
+    ["Not restored", 62],
+    ["First named", 7],
+  ] as const) {
+    const button = legend.getByRole("button", { name: label, exact: true });
+    await button.click();
+    await expect(button).toHaveAttribute("aria-pressed", "true");
+    await expect(targets).toHaveCount(total);
+    await expect(page.locator(".result")).toHaveCount(total);
+  }
+  await legend.getByText("First named").click();
+  await expect(targets).toHaveCount(186);
+  await page.locator(".search-field input").fill("Berliner Straße");
+  const road = page.locator(
+    '.trace-target[aria-label="Heiligenstädter Straße"]',
+  );
+  await road.press("Enter");
+  await expect(road).toHaveAttribute("aria-pressed", "true");
+  await expect(road).toBeInViewport({ ratio: 1 });
+  await expect(page.locator(".outline-info")).toContainText(
+    "Section with approximate endpoints",
+  );
+  const trace = await road.boundingBox();
+  expect(trace!.height).toBeGreaterThan(150);
+  await page.getByText("1938 aerial", { exact: true }).click();
+  await expect(road).toBeInViewport({ ratio: 1 });
 });

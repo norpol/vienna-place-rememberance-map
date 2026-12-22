@@ -8,7 +8,7 @@ import {
   X,
 } from "lucide-react";
 import { ResearchNotes } from "./Research";
-import type { Place } from "./atlas";
+import { cityGeometry, type Place } from "./atlas";
 
 export function Dialog({
   title,
@@ -196,6 +196,17 @@ export function About({ de, sources }: { de: boolean; sources: () => void }) {
         {de
           ? "Die Heinestraße etwa trug den Namen des Dichters Heinrich Heine. 1938 ersetzte die Stadt ihn durch den des Antisemiten Georg von Schönerer. Nach der Befreiung Wiens im April 1945 erhielt die Straße ihren Namen zurück. Andernorts dauerte es Jahre, manche Namen kehrten nie zurück."
           : "Heinestraße, for example, was named for the poet Heinrich Heine. In 1938 the city replaced his name with that of the antisemite Georg von Schönerer. The street regained its name in April 1945, after Vienna’s liberation. Elsewhere, restorations took years. Some names never returned."}
+      </p>
+      <h3>{de ? "Die Karte lesen" : "Reading the map"}</h3>
+      <p>
+        {de
+          ? "Die Beschriftung zeigt den Namen vor der Umbenennung oder den ersten amtlichen Namen. Wählen Sie eine Linie oder Fläche, um die Namensfolge zu sehen. Die Konturen entsprechen dem heutigen Stadtbild. Kleine Orte erscheinen zunächst als gefüllte Punkte. Offene Kreise markieren ungefähre Standorte."
+          : "Labels show the name before the change or the first official name. Select a street or area to read its name history. Outlines follow today’s map. Small features appear as solid dots until you zoom in. Hollow circles mark approximate locations."}
+      </p>
+      <p>
+        {de
+          ? "Die Farben zeigen, ob der frühere Name nach der NS-Zeit zurückkehrte. Dazu zählen auch spätere erneute Umbenennungen. Wählen Sie eine Farbe, um die Karte zu filtern."
+          : "The colors show whether the earlier name returned after Nazi rule. A name counts as restored even if it changed again. Select a color to filter the map."}
       </p>
       <h3>
         {de ? "Die Grenzen von Groß-Wien" : "The boundaries of Greater Vienna"}
@@ -414,15 +425,17 @@ export function Sources({
       <h3>{de ? "Karten und Bilder" : "Maps and imagery"}</h3>
       <p>
         {de
-          ? "Die Punkte zeigen ungefähre Standorte, keine historischen Straßenverläufe. Das Luftbild stammt vom Herbst 1938 und bleibt unabhängig vom Jahresfilter gleich. Fehlende Kacheln zeigen die heutige Karte. Weiße Flächen sind Lücken im Bildmaterial. Die ersten sechs Orte zeigen historische Ansichten, die übrigen Vorschaubilder Ausschnitte des Luftbildplans."
-          : "Points represent approximate locations, including on streets that later changed extent. The aerial survey shows autumn 1938 for every year filter. Modern streets remain visible where tiles are missing. White patches are gaps in the imagery. The first six featured places use earlier archival views. Other previews show aerial map tiles."}
+          ? "Linien und Flächen zeigen heutige Straßen und Umrisse, auch auf dem Luftbild. Die Ausdehnung zur NS-Zeit kann abweichen. Bei einigen Plätzen zeigen wir den zentralen Teil oder die zugehörigen Straßen. Offene Kreise stehen für ungefähre Standorte. Kleine Flächen werden beim Vergrößern sichtbar. Das Luftbild stammt vom Herbst 1938 und bleibt unabhängig vom Jahresfilter gleich. Fehlende Kacheln zeigen die heutige Karte. Weiße Flächen sind Lücken im Bildmaterial. Die ersten sechs Orte zeigen historische Ansichten, die übrigen Vorschaubilder Ausschnitte des Luftbildplans."
+          : "Lines and outlines use present-day geography on both maps. The historical extent may have differed. Some squares are represented by their central space or the streets bearing their name. Hollow circles mark approximate sites. Zoom in to see small outlines. The aerial survey shows autumn 1938 for every year filter. Modern streets remain visible where tiles are missing. White patches are gaps in the imagery. The first six featured places use earlier archival views. Other previews show aerial map tiles."}
       </p>
       <ul>
         <li>
           <Link href="https://digitales.wien.gv.at/ogd-nutzungsbedingungen/">
             Datenquelle: Stadt Wien – data.wien.gv.at
           </Link>{" "}
-          · Geschichte Wiki, Adressen, Straßengraph, Luftbildplan 1938
+          · Geschichte Wiki, Adressen,{" "}
+          <Link href={cityGeometry("street")}>Straßengraph</Link>,{" "}
+          <Link href={cityGeometry("square")}>Plätze</Link>, Luftbildplan 1938
         </li>
         <li>
           <Link href="https://basemap.at/">basemap.at</Link> · bmapgrau ·{" "}
@@ -431,9 +444,9 @@ export function Sources({
           </Link>
         </li>
         <li>
-          Elisabethstraße ·{" "}
+          {de ? "Umrisse und Straßen" : "Site outlines and streets"} ·{" "}
           <Link href="https://www.openstreetmap.org/copyright">
-            © OpenStreetMap contributors
+            © OpenStreetMap contributors · ODbL
           </Link>
         </li>
         {all
@@ -451,7 +464,15 @@ export function Sources({
         download="vienna-renamed.geojson"
       >
         <Download />
-        {de ? "GeoJSON herunterladen" : "Download GeoJSON"}
+        {de ? "Orte · GeoJSON" : "Places · GeoJSON"}
+      </a>{" "}
+      <a
+        className="action"
+        href="./footprints.geojson"
+        download="vienna-outlines.geojson"
+      >
+        <Download />
+        {de ? "Umrisse · GeoJSON" : "Outlines · GeoJSON"}
       </a>
     </article>
   );

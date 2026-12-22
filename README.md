@@ -4,6 +4,12 @@
 
 Explore public places named or renamed during Nazi rule from March 1938 to April 1945. Search for a person, a historic name or a current name. Filter by year and switch between modern streets and the City of Vienna’s 1938 aerial survey. Each name in a place history links to evidence. Press / to search and Escape to leave the current view.
 
+## Reading the map
+
+Select a street or area to see the full mapped section and its name history. The colour key also filters the map. Teal shows places whose earlier name returned, including those renamed again later. Rust shows places with no documented restoration. Purple shows first official names. A hollow circle marks an approximate location. Zoom in on solid dots to see smaller features.
+
+The [map outlines](public/footprints.geojson) cover 144 street and square routes and 35 areas. Seven places use their [reference points](public/places.geojson). Both map layers use present-day geography. Streets may have changed length or alignment, and a square may be represented by its central space or the streets bearing its name. Where only a section is shown, its endpoints are approximate.
+
 ## Campaigns and Jewish heritage
 
 The [municipal bulletin of 10 December 1938](https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750) announced 86 removals on antisemitic grounds. We matched [84 places on the first list](https://norpol.github.io/vienna-place-rememberance-map/?campaign=antisemitic-1938). The announced changes from Holzknechtgasse to Puschmanngasse and from Heinrich-Heine-Gasse to Matthias-Claudius-Gasse still need confirmation. The [second list](https://norpol.github.io/vienna-place-rememberance-map/?campaign=second-list) covers 14 other political changes. The press office described its own intentions. Its announcements sometimes differ from the final names or dates.
@@ -138,11 +144,13 @@ Edit the reviewed GeoJSON directly. Coordinates use WGS84 longitude then latitud
 - `postwar` gives the bilingual account of later use and any evidence for retention, with its own `sources`. It is required for places with no recorded later change that are still in existence. Set `currentNameUnconfirmed` inside it when the exact wording remains uncertain.
 - `aliases` are additional search terms and spelling variants. Use `relatedPlaces` to link distinct histories by permanent ID. Each entry in `people` gives the relevant name in `forName`, life dates, English and German biographies and citations. A portrait needs a local file, source page, credit and licence. Link to the holding institution’s image page where redistribution rights are unclear.
 
+Add a matching feature to `public/footprints.geojson` for each street and other places with a known outline. Join on `properties.id`. Use `source` to identify the Vienna street network (`street`), municipal square data (`square`) or OpenStreetMap (`osm`). For OSM features, record the way or relation IDs in `objects` with a `w` or `r` prefix. Mark partial streets with `section: true`.
+
 ## Map and image credits
 
-- Datenquelle: Stadt Wien – [data.wien.gv.at](https://data.wien.gv.at/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The atlas selects and rounds representative points from KULTURWIKIOGD, uses STRASSENGRAPHOGD for selected street segments and ADRESSENOGD to locate historical addresses, and references the historic [Luftbildplan 1938](https://maps.wien.gv.at/wmts/1.0.0/WMTSCapabilities.xml). Points do not reconstruct historic lines or property boundaries.
+- Datenquelle: Stadt Wien – [data.wien.gv.at](https://data.wien.gv.at/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The atlas selects and rounds representative points from KULTURWIKIOGD, uses STRASSENGRAPHOGD for road alignments and some square perimeters, STRUKPLATZOGD for square outlines and ADRESSENOGD to locate historical addresses, and references the historic [Luftbildplan 1938](https://maps.wien.gv.at/wmts/1.0.0/WMTSCapabilities.xml). Points do not reconstruct historic lines or property boundaries.
 - Modern street tiles from [basemap.at](https://basemap.at/) under CC BY 4.0, styled with a warm colour filter. Run `python3 scripts/overview.py` to populate missing overview tiles. Detailed views use the providers’ live services. Aerial coverage is incomplete. White patches in the source material remain visible.
-- Landmark coordinates and object references © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+- Site outlines, selected street geometry, landmark coordinates and object references © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 - Elisabethstraße coordinates from [© OpenStreetMap contributors](https://www.openstreetmap.org/way/291296541) under [ODbL](https://www.openstreetmap.org/copyright). Station coordinates and bibliography appear in the linked German Wikipedia entry.
 - Six historical views from Wikimedia Commons are public domain or CC0. Their source URLs, dates and credits appear in the GeoJSON and in the bilingual sources panel. The page renders these in monochrome. They illustrate the locations at their respective dates.
 - Portraits come from Wikimedia Commons. The individual file pages and credits are in the profiles and the GeoJSON. Sixty are marked public domain. The [Franziska von Wertheimstein](https://norpol.github.io/vienna-place-rememberance-map/?place=wertheimsteinpark) portrait by Emil Orlík is reproduced under [CC BY 3.0 AT](https://creativecommons.org/licenses/by/3.0/at/). Josef Palme’s [parliamentary portrait](https://www.parlament.gv.at/person/1149) is linked externally because its rights status is unresolved.

@@ -98,7 +98,20 @@ export type Person = {
     licenseUrl?: string;
   };
 };
+export type Footprint = GeoJSON.Feature<
+  | GeoJSON.Polygon
+  | GeoJSON.MultiPolygon
+  | GeoJSON.LineString
+  | GeoJSON.MultiLineString,
+  {
+    id: string;
+    source: "street" | "square" | "osm";
+    objects?: string[];
+    section?: boolean;
+  }
+>;
 export type Place = {
+  footprint?: Footprint;
   id: string;
   kind: keyof typeof types;
   districts: number[];
@@ -186,9 +199,16 @@ export function markerName(p: Place, de: boolean) {
 }
 
 export async function getPlaces(): Promise<Place[]> {
-  const res = await fetch("./places.geojson");
-  if (!res.ok) throw new Error("Missing GeoJSON");
-  const data = await res.json();
+  const [data, shapes] = await Promise.all(
+    ["places", "footprints"].map(async (file) => {
+      const res = await fetch("./" + file + ".geojson");
+      if (!res.ok) throw new Error("Missing " + file);
+      return res.json();
+    }),
+  );
+  const footprints = new Map<string, Footprint>(
+    shapes.features.map((f: Footprint) => [f.properties.id, f]),
+  );
   const names = new Set<string>();
   const repeated = new Set<string>();
   const places: Place[] = data.features.map(
@@ -206,6 +226,7 @@ export async function getPlaces(): Promise<Place[]> {
       return {
         ...p,
         coords: [lat, lon],
+        footprint: footprints.get(p.id),
         name,
         outcome: outcome(p),
         year: p.history[eventIndex(p)].year,
@@ -347,3 +368,20 @@ export function writeURL(state: State) {
   document.title =
     (lang === "de" ? "Wien umbenannt" : "Vienna Renamed") + " · 1938–1945";
 }
+
+export const mapKey = {
+  restored: ["Restored", "Rückbenannt"],
+  "not-restored": ["Not restored", "Nicht rückbenannt"],
+  first: ["First named", "Erstbenannt"],
+} as const;
+export type MapKey = keyof typeof mapKey;
+export function category(p: Place): MapKey {
+  if (p.firstNaming) return "first";
+  return p.outcome === "restored" || p.outcome === "changed-again"
+    ? "restored"
+    : "not-restored";
+}
+export const cityGeometry = (kind: "street" | "square") =>
+  "https://data.wien.gv.at/daten/geo?service=WFS&request=GetFeature&version=1.1.0&typeName=ogdwien:" +
+  (kind === "street" ? "STRASSENGRAPHOGD" : "STRUKPLATZOGD") +
+  "&srsName=EPSG:4326&outputFormat=json";

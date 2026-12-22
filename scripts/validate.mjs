@@ -219,3 +219,37 @@ console.log(
     portraits.size +
     " portraits validated.",
 );
+
+const shapes = JSON.parse(readFileSync("public/footprints.geojson", "utf8"));
+const drawn = new Set();
+assert.equal(shapes.type, "FeatureCollection");
+for (const {
+  properties: { id, source },
+  geometry: { type, coordinates },
+} of shapes.features) {
+  assert(ids.has(id) && !drawn.has(id), "Invalid shape reference " + id);
+  assert(["street", "square", "osm"].includes(source));
+  assert(
+    ["LineString", "MultiLineString", "Polygon", "MultiPolygon"].includes(type),
+  );
+  const flat = coordinates.flat(Infinity);
+  assert(flat.length >= 4 && flat.length % 2 === 0);
+  for (let i = 0; i < flat.length; i += 2) {
+    assert(
+      flat[i] > 16.05 &&
+        flat[i] < 16.8 &&
+        flat[i + 1] > 47.95 &&
+        flat[i + 1] < 48.43,
+      id,
+    );
+  }
+  drawn.add(id);
+}
+for (const { properties: p } of data.features)
+  if (p.kind === "street") assert(drawn.has(p.id), "Missing street " + p.id);
+console.log(
+  drawn.size +
+    " mapped features, " +
+    (ids.size - drawn.size) +
+    " approximate locations.",
+);

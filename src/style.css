@@ -4,6 +4,9 @@
   --muted: #6b6a62;
   --rule: #dedcd3;
   --rust: #a43b2c;
+  --restored: #007773;
+  --not-restored: #c44329;
+  --first: #75489d;
   --serif: "Source Serif 4 Variable", Georgia, serif;
   --sans: "Source Sans 3 Variable", Arial, sans-serif;
   font: 16px/1.45 var(--sans);
@@ -23,7 +26,7 @@ figure,
 ol {
   margin: 0;
 }
-svg {
+svg:where(:not(.leaflet-zoom-animated)) {
   width: 19px;
   height: 19px;
   flex-shrink: 0;
@@ -691,41 +694,6 @@ article h3 {
 }
 .archive {
   filter: sepia(0.18) contrast(0.88);
-}
-.place-pin {
-  fill: #ac3e2e;
-  filter: drop-shadow(0 1px 2px #33271766);
-}
-.place-pin svg {
-  width: 100%;
-  height: 100%;
-  transition: transform 0.16s;
-  transform-origin: 50% 95%;
-}
-.place-pin:is(:hover, .selected, .emphasis) svg {
-  transform: scale(1.25);
-  fill: #792517;
-}
-.place-pin.selected svg {
-  fill: #84271b;
-  filter: drop-shadow(0 2px 4px #36140977);
-}
-.cluster {
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: #a93e2e;
-  color: white;
-  font: 650 16px var(--sans);
-  border: 2px solid #fff9eb;
-  box-shadow:
-    0 0 0 5px #a93e2e36,
-    0 1px 5px #4e291c55;
-}
-.cluster:hover,
-.cluster.emphasis {
-  background: #77281e;
-  box-shadow: 0 0 0 7px #a93e2e55;
 }
 .place-tip.leaflet-tooltip {
   /* Leaflet positions these in a zero-width pane. Size to the text first. */
@@ -1745,5 +1713,146 @@ article li {
   .heritage-toggle {
     font-size: 13px;
     padding-inline: 5px;
+  }
+}
+.restored {
+  --category: var(--restored);
+}
+.not-restored {
+  --category: var(--not-restored);
+}
+.first {
+  --category: var(--first);
+}
+.swatch {
+  display: inline-block;
+  flex: none;
+  width: 18px;
+  height: 5px;
+  border-radius: 4px;
+  background: var(--category);
+}
+.map-key {
+  position: absolute;
+  left: 50%;
+  bottom: 124px;
+  transform: translateX(-50%);
+  padding: 4px;
+  display: flex;
+  gap: 3px;
+  max-width: calc(100% - 24px);
+}
+.map-key button {
+  font-size: 14px;
+  font-weight: 600;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.map-key button:hover {
+  background: #eae8df;
+}
+.map-key button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.map-key button[aria-pressed="true"] .swatch {
+  box-shadow: 0 0 0 1px #fff8;
+}
+.outline-info {
+  font-size: 14px;
+  margin-top: 8px;
+  line-height: 1.55;
+  color: #55554d;
+}
+.outline-info .swatch,
+.meta .swatch {
+  margin-right: 6px;
+  vertical-align: 3px;
+  width: 13px;
+}
+.outline-info b {
+  font-weight: 600;
+  color: var(--ink);
+}
+.history-tip strong,
+.history-tip span {
+  display: block;
+}
+.history-tip strong {
+  font: 600 16px/1.25 var(--serif);
+}
+.history-tip span {
+  font-size: 13px;
+  color: #5a554a;
+  margin: 2px 0;
+}
+.atlas-label {
+  font: 690 13.5px/20px var(--sans);
+  white-space: nowrap;
+  color: color-mix(in srgb, var(--category) 72%, black);
+  text-shadow:
+    -2px 0 1px #fffdf6,
+    2px 0 1px #fffdf6,
+    0 2px 1px #fffdf6,
+    0 -2px 1px #fffdf6,
+    0 0 5px white;
+  text-align: center;
+  pointer-events: none;
+}
+.cartography:has(.history-tip) .atlas-label {
+  visibility: hidden;
+}
+.trace-target:focus-visible {
+  outline: none;
+}
+@media (min-width: 761px) and (max-width: 1090px) {
+  .map-key {
+    bottom: 115px;
+  }
+  .map-key button {
+    font-size: 13px;
+    padding: 7px 6px;
+    gap: 4px;
+  }
+  .map-key .swatch {
+    width: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .map-key {
+    bottom: 134px;
+    max-width: calc(100% - 14px);
+    gap: 0;
+  }
+  .map-key button {
+    font-size: clamp(11px, 3.35vw, 14px);
+    padding: 7px clamp(4px, 1.8vw, 10px);
+    gap: 4px;
+  }
+  .map-key .swatch {
+    width: 11px;
+    height: 4px;
+  }
+  .atlas-label {
+    font-size: 12px;
+  }
+  .credit {
+    padding-inline: 3px;
+  }
+}
+@media (max-height: 520px) {
+  .map-key {
+    left: 12px;
+    top: 66px;
+    bottom: auto;
+    transform: none;
+  }
+  .coverage {
+    top: auto;
+    bottom: 17px;
+    left: 3px;
+    font-size: 10px;
   }
 }
