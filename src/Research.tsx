@@ -80,8 +80,8 @@ const descriptions: Record<CampaignId, [string, string]> = {
     "Die Rathaus-Nachrichten vom 16. Mai 1942 meldeten sowohl eine Umbenennung als auch eine Erstbenennung.",
   ],
   "first-names": [
-    "Two streets received their first official names under Nazi rule. The arrow shows the name chosen in 1949. The city described its review as denazification but gave no individual reasons for these two changes.",
-    "Zwei Straßen erhielten unter NS-Herrschaft erstmals amtliche Namen. Der Pfeil führt zum Namen von 1949. Die Stadt sprach von Entnazifizierung, gab für diese beiden Änderungen aber keine Einzelbegründung.",
+    "These streets received their first official names under Nazi rule. The year filter uses that first date. The arrow points to the replacement announced on 15 February 1949. The city described its broader review as denazification.",
+    "Diese Straßen erhielten unter NS-Herrschaft ihren ersten amtlichen Namen. Für den Jahresfilter zählt das Jahr dieser Erstbenennung. Der Pfeil führt zum neuen Namen, den die Stadt am 15. Februar 1949 bekannt gab. Die Stadt bezeichnete die Überprüfung der Straßennamen als Entnazifizierung.",
   ],
   "april-1945": [
     "The mayor ordered these reversals on 27 April 1945. A municipal circular dated 8 June records the decision.",

@@ -414,13 +414,16 @@ test("first official dedications are dated separately and excluded from restorat
   await page.getByRole("button", { name: "Not restored" }).click();
   await expect(page.locator(".result")).toHaveCount(61);
   await page.locator('select[name="campaign"]').selectOption("first-names");
-  await expect(page.locator(".result")).toHaveCount(2);
+  await expect(page.locator(".result")).toHaveCount(5);
   await expect(page.locator(".outcomes button").last()).toBeDisabled();
   await page.locator(".ticks button").filter({ hasText: "1940" }).click();
-  await expect(page.locator(".result")).toContainText(
-    "Max-Reinhardt-Gasse · 1949",
+  await expect(page.locator(".result")).toHaveCount(2);
+  const reinhardt = page.locator('[data-id="max-reinhardt-gasse"]');
+  await expect(reinhardt).toContainText("Max-Reinhardt-Gasse · 1949");
+  await expect(page.locator('[data-id="moerthgasse"]')).toContainText(
+    "Mörthgasse · 1949",
   );
-  await page.locator(".result").click();
+  await reinhardt.click();
   await expect(page.locator(".detail ol .rename")).toHaveText(
     "1940Josef-Reiter-Gasse",
   );
@@ -432,6 +435,46 @@ test("first official dedications are dated separately and excluded from restorat
     "1949Himmelmutterweg",
   ]);
   await expect(page.locator(".detail")).toContainText("racist theory");
+});
+
+test("first names link to the 1949 bulletin and show both dates on the map", async ({
+  page,
+}) => {
+  const campaign = page.locator('select[name="campaign"]');
+  const q = page.locator(".search-field input");
+  for (const [term, year, first, replacement, sheet] of [
+    ["Jihlava", "1939", "Iglauer Straße", "Werfelstraße", "3153432"],
+    [
+      "Camillo Andreas Horn",
+      "1943",
+      "Horngasse",
+      "Käthe-Leichter-Gasse",
+      "3153430",
+    ],
+    ["Johann Moerth", "1940", "Kroygasse", "Mörthgasse", "3153434"],
+  ]) {
+    await campaign.selectOption("first-names");
+    await q.fill(term);
+    await expect(page.locator(".result")).toContainText(replacement);
+    await campaign.selectOption("february-1949");
+    await page.locator(".result").click();
+    await expect(page.locator(".detail ol li")).toHaveText([
+      year + first,
+      "1949" + replacement,
+    ]);
+    await expect(page.locator(".place-tip:visible")).toHaveText(
+      `${first} (${year}) → ${replacement} (1949)`,
+    );
+    await expect(
+      page.locator(`.campaign-links a[href$="/${sheet}"]`),
+    ).toBeVisible();
+    await page.locator(".back").click();
+  }
+  await q.fill("Kroygasse");
+  await page.locator(".result").click();
+  await page.getByText("DE", { exact: true }).click();
+  await expect(page.locator(".detail")).toContainText("1901–1943");
+  await expect(page.locator(".detail")).toContainText("1911");
 });
 
 test("memorials have separate map points, shareable URLs and source links", async ({

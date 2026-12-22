@@ -16489,6 +16489,330 @@
           "Karl Penka"
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.299197,
+          48.234749
+        ]
+      },
+      "properties": {
+        "id": "werfelstrasse",
+        "municipality": "Wien",
+        "districts": [
+          17
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Iglauer Straße",
+            "year": 1939,
+            "source": "https://www.geschichtewiki.wien.gv.at/Iglauer_Stra%C3%9Fe_(17)"
+          },
+          {
+            "name": "Werfelstraße",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/Werfelstra%C3%9Fe"
+          }
+        ],
+        "note": {
+          "en": "In 1939 Vienna named this street in Dornbach after Iglau, the German name for Jihlava in Moravia. The town was the centre of a German-speaking enclave. On 15 February 1949 the city announced the change to Werfelstraße. The proposed street sign honoured Franz Werfel as a pioneer of Expressionist poetry.",
+          "de": "1939 erhielt diese Straße in Dornbach den Namen Iglauer Straße. Iglau, auf Tschechisch Jihlava, war das Zentrum einer deutschen Sprachinsel in Mähren. Am 15. Februar 1949 gab die Stadt die Umbenennung in Werfelstraße bekannt. Die vorgesehene Erläuterungstafel würdigte Franz Werfel als Wegbereiter der expressionistischen Lyrik."
+        },
+        "sources": [
+          {
+            "title": "Iglauer Straße (17)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Iglauer_Stra%C3%9Fe_(17)"
+          },
+          {
+            "title": "Werfelstraße",
+            "url": "https://www.geschichtewiki.wien.gv.at/Werfelstra%C3%9Fe"
+          },
+          {
+            "title": "Österreichisches Musiklexikon · Iglau",
+            "url": "https://musiklexikon.ac.at/ml/musik_I/Iglau.xml"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Hernals",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Hernals"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 152",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Iglauer_Stra%C3%9Fe_(17)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+          }
+        ],
+        "aliases": [
+          "Dornbach",
+          "Jihlava"
+        ],
+        "people": [
+          {
+            "name": "Franz Werfel",
+            "years": "1890–1945",
+            "forName": "Werfelstraße",
+            "bio": {
+              "en": "Born in Prague, Werfel lived in Vienna and wrote poetry, plays and novels. He was on Capri when German troops entered Austria in March 1938. He went into exile in France and reached the United States in 1940. There he wrote the novel “The Song of Bernadette”.",
+              "de": "Der in Prag geborene Lyriker, Dramatiker und Romancier lebte viele Jahre in Wien. Als deutsche Truppen im März 1938 in Österreich einmarschierten, war er auf Capri. Über Frankreich gelangte er 1940 ins amerikanische Exil. Dort schrieb er den Roman „Das Lied der Bernadette“."
+            },
+            "sources": [
+              {
+                "title": "Franz Werfel",
+                "url": "https://www.geschichtewiki.wien.gv.at/Franz_Werfel"
+              },
+              {
+                "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 152",
+                "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.279778,
+          48.182969
+        ]
+      },
+      "properties": {
+        "id": "kaethe-leichter-gasse",
+        "municipality": "Wien",
+        "districts": [
+          13
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Horngasse",
+            "year": 1943,
+            "source": "https://www.geschichtewiki.wien.gv.at/Horngasse_(13)"
+          },
+          {
+            "name": "Käthe-Leichter-Gasse",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/K%C3%A4the-Leichter-Gasse"
+          }
+        ],
+        "note": {
+          "en": "On 3 December 1943 Vienna named this street in Ober-St.-Veit after the composer Kamillo Horn. On 15 February 1949 the city’s culture committee renamed it for Käthe Leichter. The proposed street sign recalled her work for the Social Democratic Party and the Vienna Chamber of Labour.",
+          "de": "Am 3. Dezember 1943 benannte Wien diese Gasse in Ober-St.-Veit nach dem Komponisten Kamillo Horn. Am 15. Februar 1949 gab ihr der Gemeinderatsausschuss für Kultur den Namen Käthe-Leichter-Gasse. Die vorgesehene Erläuterungstafel erinnerte an Leichters Arbeit für die Sozialdemokratische Partei und die Wiener Arbeiterkammer."
+        },
+        "sources": [
+          {
+            "title": "Horngasse (13)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Horngasse_(13)"
+          },
+          {
+            "title": "Käthe-Leichter-Gasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/K%C3%A4the-Leichter-Gasse"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Hietzing",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Hietzing"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Horngasse_(13)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          }
+        ],
+        "aliases": [
+          "Ober-St.-Veit",
+          "Camillo Andreas Horn",
+          "Camillo Horn",
+          "Käthe Pick"
+        ],
+        "people": [
+          {
+            "name": "Kamillo Horn",
+            "years": "1860–1941",
+            "forName": "Horngasse",
+            "bio": {
+              "en": "Horn, also known as Camillo Andreas Horn, studied with Anton Bruckner and taught music theory in Vienna. A German nationalist, he never joined the Nazi Party. On 28 December 1940 the city awarded him its ring of honour.",
+              "de": "Kamillo Horn, auch Camillo Andreas Horn, war Schüler Anton Bruckners und lehrte in Wien Musiktheorie. Er war deutschnational gesinnt und gehörte der NSDAP nie an. Am 28. Dezember 1940 erhielt er den Ehrenring der Stadt Wien."
+            },
+            "sources": [
+              {
+                "title": "Kamillo Horn",
+                "url": "https://www.geschichtewiki.wien.gv.at/Kamillo_Horn"
+              },
+              {
+                "title": "Österreichisches Musiklexikon · Camillo Horn",
+                "url": "https://musiklexikon.ac.at/ml/musik_H/Horn_Camillo.xml"
+              }
+            ]
+          },
+          {
+            "name": "Käthe Leichter",
+            "years": "1895–1942",
+            "forName": "Käthe-Leichter-Gasse",
+            "bio": {
+              "en": "In 1925 social scientist and trade unionist Käthe Leichter set up the women’s department of the Vienna Chamber of Labour. Her study “So leben wir …” documented the lives of 1,320 women factory workers. The Gestapo arrested her in 1938. The Nazis deported her to Ravensbrück concentration camp in 1940 and murdered her at Bernburg in March 1942.",
+              "de": "Die Sozialwissenschaftlerin und Gewerkschafterin Käthe Leichter baute ab 1925 das Frauenreferat der Wiener Arbeiterkammer auf. Für ihre Studie „So leben wir …“ berichteten 1.320 Industriearbeiterinnen aus ihrem Alltag. Die Gestapo verhaftete Leichter 1938. Die Nationalsozialisten deportierten sie 1940 ins KZ Ravensbrück und ermordeten sie im März 1942 in Bernburg an der Saale."
+            },
+            "sources": [
+              {
+                "title": "Käthe Leichter",
+                "url": "https://www.geschichtewiki.wien.gv.at/K%C3%A4the_Leichter"
+              },
+              {
+                "title": "DÖW · Käthe Leichter",
+                "url": "https://www.doew.at/erinnern/biographien/spurensuche/kaethe-leichter-1895-1942"
+              },
+              {
+                "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+                "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.378331,
+          48.275876
+        ]
+      },
+      "properties": {
+        "id": "moerthgasse",
+        "municipality": "Wien",
+        "districts": [
+          21
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Kroygasse",
+            "year": 1940,
+            "source": "https://www.geschichtewiki.wien.gv.at/Kroygasse_(21)"
+          },
+          {
+            "name": "Mörthgasse",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/M%C3%B6rthgasse"
+          }
+        ],
+        "note": {
+          "en": "This street in Schwarzlackenau received the name Kroygasse on 27 July 1940. The municipal lexicon suggests Friedrich Kroy, a member of the Nazi German Labour Front, as a possible namesake. Its Kroygasse infobox reverses the sequence. The article text and the announcement of 15 February 1949 agree that Kroygasse came first. The bulletin spells the new name “Mörtgasse”.",
+          "de": "Am 27. Juli 1940 erhielt diese Gasse in der Schwarzlackenau den Namen Kroygasse. Das Stadtlexikon nennt Friedrich Kroy, Mitglied der nationalsozialistischen Deutschen Arbeitsfront, als möglichen Namensgeber. Die Infobox zur Kroygasse kehrt die Reihenfolge um. Der Artikeltext und die Mitteilung vom 15. Februar 1949 belegen, dass die Gasse zuerst Kroygasse hieß. Die Mitteilung schreibt den neuen Namen „Mörtgasse“."
+        },
+        "sources": [
+          {
+            "title": "Kroygasse (21)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Kroygasse_(21)"
+          },
+          {
+            "title": "Mörthgasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/M%C3%B6rthgasse"
+          },
+          {
+            "title": "Straßen, Gassen und Plätze von Wien · 1950, Kroygasse",
+            "url": "https://www.findbuch.at/files/content/adressbuecher/1950_repoe_ksk/12__Strassen%2C_Gassen_und_Plaetze_von_Wien.pdf#page=22"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Floridsdorf",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Floridsdorf"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 154",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153434"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Kroygasse_(21)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153434"
+          }
+        ],
+        "aliases": [
+          "Schwarzlackenau",
+          "Friedrich Kroy",
+          "Mörtgasse",
+          "Johann Mört",
+          "Austro-Fiat"
+        ],
+        "people": [
+          {
+            "name": "Johann Mörth",
+            "years": "1901–1943",
+            "forName": "Mörthgasse",
+            "bio": {
+              "en": "The mechanic Johann Mörth joined the Social Democratic Workers’ Party in 1918 and later took part in the resistance group at Austro-Fiat. The Nazis executed him at Vienna’s Regional Court on 13 April 1943. The bulletin lists “Johann Mört” with the dates 1911–1945. The city’s street entry gives 1911–1943. The city biography and the Documentation Centre of Austrian Resistance both record 1901–1943.",
+              "de": "Der Autoschlosser Johann Mörth trat 1918 der Sozialdemokratischen Arbeiterpartei bei und gehörte später der Widerstandsgruppe im Werk Austro-Fiat an. Die Nationalsozialisten richteten ihn am 13. April 1943 im Wiener Landesgericht hin. Die Mitteilung von 1949 nennt „Johann Mört“ mit den Lebensdaten 1911–1945. Im Straßenartikel des Stadtlexikons steht 1911–1943. Die städtische Biografie und das Dokumentationsarchiv des österreichischen Widerstandes belegen 1901–1943."
+            },
+            "sources": [
+              {
+                "title": "Johann Mörth (Widerstandskämpfer)",
+                "url": "https://www.geschichtewiki.wien.gv.at/Johann_M%C3%B6rth_(Widerstandsk%C3%A4mpfer)"
+              },
+              {
+                "title": "DÖW · Johann Mörth",
+                "url": "https://www.doew.at/cms/download/cnioj/4761_M_030_moerth_johann.pdf"
+              },
+              {
+                "title": "Das Rote Wien · Johann Mörth",
+                "url": "https://dasrotewien.at/seite/moerth-johann"
+              },
+              {
+                "title": "Mörthgasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/M%C3%B6rthgasse"
+              },
+              {
+                "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 154",
+                "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153434"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

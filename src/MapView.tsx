@@ -224,12 +224,12 @@ export default function MapView({
         marker.getElement()?.setAttribute("aria-label", name),
       );
       const label = document.createElement("div");
-      label.textContent =
-        name +
-        " · " +
-        (p.history.some((h) => h.duringRule && h.year === year)
-          ? year
-          : date(p, de));
+      const eventDate = p.history.some((h) => h.duringRule && h.year === year)
+        ? year
+        : date(p, de);
+      label.textContent = p.firstNaming
+        ? `${p.history[0].name} (${eventDate}) → ${name} (${p.history.at(-1)!.year})`
+        : `${name} · ${eventDate}`;
       marker.bindTooltip(label, {
         direction: "top",
         className: "place-tip",
