@@ -1,6 +1,8 @@
 import { useMemo } from "react";
 import { ChevronDown, SlidersHorizontal, X } from "lucide-react";
 import {
+  campaigns,
+  type CampaignId,
   districtName,
   empty,
   municipalities,
@@ -11,7 +13,10 @@ import {
 } from "./atlas";
 
 type Field = {
-  key: Exclude<keyof Filters, "restoration">;
+  key: Exclude<
+    keyof Filters,
+    "restoration" | "campaign" | "heritage" | "landmark"
+  >;
   label: string;
   all: string;
   options: [string, string][];
@@ -42,7 +47,7 @@ function fields(all: Place[], de: boolean): Field[] {
     },
     {
       key: "year",
-      label: de ? "Umbenennung" : "Year of change",
+      label: de ? "Jahr" : "Year of change",
       all: de ? "Alle Jahre" : "All years",
       options: years.map((y) => [String(y), String(y)]),
     },
@@ -82,7 +87,14 @@ export function FilterPanel({
   toggle: () => void;
   change: (f: Partial<Filters>) => void;
 }) {
-  const { restoration } = value;
+  const { restoration, campaign, heritage, landmark } = value;
+  const counts = useMemo(() => {
+    const totals = new Map<CampaignId, number>();
+    for (const place of all)
+      for (const { id } of place.campaigns ?? [])
+        totals.set(id, (totals.get(id) ?? 0) + 1);
+    return totals;
+  }, [all]);
   const restored =
     restoration === "restored" || restoration === "changed-again";
   const group = !restoration ? "" : restored ? "restored" : "not-restored";
@@ -91,6 +103,55 @@ export function FilterPanel({
   const applied = options.filter((field) => value[field.key]);
   return (
     <div className="filter-panel">
+      <div className="topics">
+        <select
+          name="campaign"
+          aria-label={de ? "Kampagne oder Thema" : "Campaign or theme"}
+          value={campaign}
+          onChange={(e) => {
+            const id = e.target.value as Filters["campaign"];
+            change({
+              campaign: id,
+              restoration: id === "first-names" ? "" : restoration,
+            });
+          }}
+        >
+          <option value="">
+            {de ? "Alle Kampagnen und Themen" : "All campaigns and themes"}
+          </option>
+          {(Object.keys(campaigns) as CampaignId[]).map((id) => (
+            <option value={id} key={id}>
+              {campaigns[id][de ? 1 : 0]} ({counts.get(id)})
+            </option>
+          ))}
+        </select>
+        <button
+          className="heritage-toggle"
+          aria-pressed={!!heritage}
+          onClick={() => change({ heritage: heritage ? "" : "jewish" })}
+        >
+          <span aria-hidden="true">{heritage ? "✓" : ""}</span>
+          {de ? "Jüdisches Erbe" : "Jewish heritage"}
+        </button>
+        <select
+          name="landmark"
+          aria-label={de ? "Denkmäler und Gebäude" : "Monuments and buildings"}
+          value={landmark}
+          onChange={(e) =>
+            change({ landmark: e.target.value as Filters["landmark"] })
+          }
+        >
+          <option value="">{de ? "Denkmalfilter" : "Monument filter"}</option>
+          <option value="any">
+            {de ? "Mit Denkmal oder Bauwerk" : "Memorial or building"}
+          </option>
+          <option value="memorial">{de ? "Gedenkzeichen" : "Memorials"}</option>
+          <option value="building">
+            {de ? "Geschützte Bauten" : "Listed buildings"}
+          </option>
+          <option value="wlm">Wiki Loves Monuments</option>
+        </select>
+      </div>
       <div className="row">
         <span id="previous-name">{de ? "Früherer Name" : "Previous name"}</span>
         <button
@@ -109,6 +170,7 @@ export function FilterPanel({
         {(["", "restored", "not-restored"] as const).map((id, i) => (
           <button
             key={id}
+            disabled={!!id && campaign === "first-names"}
             aria-pressed={group === id}
             onClick={() => {
               if (group !== id) change({ restoration: id });
@@ -122,6 +184,15 @@ export function FilterPanel({
           </button>
         ))}
       </div>
+      {campaign === "first-names" && (
+        <div className="refine">
+          <p>
+            {de
+              ? "Bei Erstbenennungen entfällt die Frage der Rückbenennung."
+              : "Restoration filters do not apply to first official names."}
+          </p>
+        </div>
+      )}
       {group && (
         <div className="refine">
           <p>

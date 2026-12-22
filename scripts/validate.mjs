@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import assert from "node:assert/strict";
-import { outcome } from "../src/atlas.ts";
+import { campaigns, eventIndex, outcome } from "../src/atlas.ts";
 
 const data = JSON.parse(readFileSync("public/places.geojson", "utf8"));
 assert.equal(data.type, "FeatureCollection");
@@ -45,7 +45,64 @@ for (const { type, geometry, properties: p } of data.features) {
   );
   types.add(p.kind);
   check(p.history.length >= 2, "missing earlier name");
-  const year = p.history[1].year;
+  const year = p.history[eventIndex(p)].year;
+  const groups = new Set();
+  for (const { id, source } of p.campaigns ?? []) {
+    check(
+      Object.hasOwn(campaigns, id) && !groups.has(id),
+      "invalid or repeated campaign",
+    );
+    check(
+      p.sources.some((s) => s.url === source),
+      "uncited campaign",
+    );
+    groups.add(id);
+  }
+  check(
+    (p.firstNaming ?? false) === groups.has("first-names"),
+    "inconsistent first naming",
+  );
+  if (p.firstNaming)
+    check(
+      !p.earlier && inPeriod(year) && p.history[1].year > 1945,
+      "invalid first naming history",
+    );
+  if (p.heritage)
+    check(
+      bilingual(p.heritage) && cited(p.heritage.sources),
+      "missing heritage evidence",
+    );
+  for (const l of p.landmarks ?? []) {
+    const [lon, lat] = l.coordinates;
+    const listed = l.sources.find((s) =>
+      s.title.startsWith("Wiki Loves Monuments"),
+    );
+    if (listed || l.bda || l.kind === "building") {
+      check(
+        Number.isInteger(l.bda) &&
+          listed?.title.endsWith("BDA " + l.bda) &&
+          /^#Q[0-9]+$/.test(new URL(listed.url).hash),
+        "invalid monument inventory reference",
+      );
+    }
+    check(
+      l.title.trim() &&
+        ["memorial", "building"].includes(l.kind) &&
+        bilingual(l) &&
+        cited(l.sources),
+      "invalid landmark",
+    );
+    check(
+      lon > 16.05 && lon < 16.8 && lat > 47.95 && lat < 48.43,
+      "invalid landmark coordinates",
+    );
+    check(
+      l.sources.some(
+        (s) => new URL(s.url).hostname === "www.openstreetmap.org",
+      ),
+      "missing map reference",
+    );
+  }
   check(
     p.yearUnknown ? year === null && !p.approximateYear : inPeriod(year),
     "out-of-period change",

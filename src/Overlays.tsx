@@ -7,6 +7,7 @@ import {
   ExternalLink,
   X,
 } from "lucide-react";
+import { ResearchNotes } from "./Research";
 import type { Place } from "./atlas";
 
 export function Dialog({
@@ -293,7 +294,7 @@ export function Sources({
             " belegte Orte zwischen März 1938 und April 1945. Sie ist unvollständig, besonders für die ehemaligen Randgemeinden. Fehlende Einträge bedeuten nicht, dass es keine Umbenennungen gab."
           : "This collection documents " +
             all.length +
-            " places renamed between March 1938 and April 1945. Coverage is incomplete, especially in former outer municipalities. A gap on the map does not establish that no renamings took place."}
+            " places named or renamed between March 1938 and April 1945. Coverage is incomplete, especially in former outer municipalities. A gap on the map does not establish that no renamings took place."}
       </p>
       <details className="leads">
         <summary>
@@ -306,14 +307,65 @@ export function Sources({
       <h3>{de ? "Namen und Datierung" : "Names and dates"}</h3>
       <p>
         {de
-          ? "Die Liste zeigt den Namen vor der Umbenennung und nach dem Pfeil den neuen Namen aus der NS-Zeit. Auch Verwaltungsänderungen sind erfasst. Für jeden Ort ist eine frühere Bezeichnung belegt. Ein politisches Motiv wird nur bei ausdrücklichem Beleg angegeben."
-          : "The list shows the previous name followed by the name introduced under Nazi rule. Each mapped place has a documented earlier name. Administrative changes are included. Political motives are identified only where documented."}
+          ? "Bei Umbenennungen führt der Pfeil vom alten Namen zum Namen aus der NS-Zeit. Bei den gesondert markierten Erstbenennungen führt er vom ersten amtlichen Namen zum Nachkriegsnamen. Diese Fälle zählen bei Rückbenennungen nicht mit. Auch Verwaltungsänderungen sind erfasst. Politische Motive nennen wir nur mit Beleg."
+          : "For renamings, the arrow leads from the previous name to the Nazi-era name. For first official names, the arrow leads from the Nazi-era dedication to its postwar replacement. We exclude these cases from restoration counts. Administrative changes are included. We give political motives only where documented."}
       </p>
       <p>
         {de
           ? "Im Ortseintrag führt jeder Name zu einem Beleg. Die Jahreszahlen beziehen sich auf die Benennung. Bei abweichenden Angaben zeigen wir beide Jahre im Filter, etwa bei der Tempelgasse und zwei Krankenhäusern. Ohne genaues Jahr erscheint ein Ort nur unter „Alle Jahre“. Historische Standorte zeigen den damaligen Ort, auch wenn Gebäude oder Plätze verschwunden sind."
           : "Open a place and follow any name to its source. Dates refer to the naming of the place. Where sources disagree, both years appear in the filter, as for Tempelgasse and two hospitals. Undated changes appear under All years. Former sites mark the historical location, including buildings and squares that no longer exist."}
       </p>
+      <h3>
+        {de
+          ? "Antisemitische Verfolgung und jüdisches Erbe"
+          : "Antisemitic persecution and Jewish heritage"}
+      </h3>
+      <p>
+        {de
+          ? "Die erste Liste der Pressestelle vom 10. Dezember 1938 belegt die antisemitische Auswahl der Behörden. Die zweite betrifft weitere politische Umbenennungen. Historische Meldungen können von späteren Beschlüssen abweichen. Die Filter zeigen die zugeordneten Orte. Gruppen nach Widmung oder Thema können sich überschneiden."
+          : "The first municipal list of 10 December 1938 documents the authorities’ antisemitic targeting. The second covers other political removals. Announcements can differ from later decisions. Filters show matched places. Groups based on dedications or themes may overlap."}
+      </p>
+      <p>
+        <Link href={bulletin + "3313750"}>
+          Pressestelle der Stadt Wien · 10.12.1938, S. 3–7
+        </Link>
+      </p>
+      <p>
+        {de
+          ? "Für den Filter „Jüdisches Erbe“ prüfen wir den Bezug des früheren Namens zur jüdischen Geschichte unabhängig von der NS-Liste. Familiengeschichte, Religionszugehörigkeit und Gemeindeleben werden im Eintrag unterschieden. Ein Familienname allein reicht nicht aus."
+          : "The Jewish heritage filter requires evidence about the earlier name independent of the Nazi list. Entries specify the connection, such as family history, religion or community life. A surname alone is insufficient."}
+      </p>
+      <p>
+        {de
+          ? "Einige Zeitungsbelege beruhen auf automatisch erkanntem Text in der ANNO-Suche. Die Links führen zur jeweiligen Zeitungsseite."
+          : "Some newspaper references draw on machine-read text in the ANNO search index. Links lead to the relevant newspaper page."}{" "}
+        <Link href="https://anno.onb.ac.at/anno-suche/">
+          ANNO · Österreichische Nationalbibliothek
+        </Link>
+      </p>
+      <h3>{de ? "Denkmäler und Gebäude" : "Monuments and buildings"}</h3>
+      <p>
+        {de
+          ? "Wir haben Ortsnamen, Personen und Adressen mit den österreichischen Denkmallisten und heutigen Kartenobjekten abgeglichen. Die BDA-Nummer verweist auf das geschützte Objekt. Der blaue Punkt zeigt den heutigen Standort, teils die Mitte eines Gebäudes oder Areals. Ein Denkmal für eine Person erinnert nicht zwangsläufig an die Umbenennung."
+          : "We matched people, addresses and places to Austrian monument lists and present-day map features. BDA numbers identify protected objects. The blue marker gives the present location, sometimes the centre of a building or grounds. A memorial to a person may have no connection to the renaming itself."}
+      </p>
+      <p>
+        <Link href="https://de.wikipedia.org/wiki/Wikipedia:Wiki_Loves_Monuments_%C3%96sterreich">
+          Wiki Loves Monuments Österreich
+        </Link>{" "}
+        ·{" "}
+        <Link href="https://www.openstreetmap.org/copyright">
+          © OpenStreetMap contributors · ODbL
+        </Link>
+      </p>
+      <details className="leads">
+        <summary>
+          {de
+            ? "Offene Fragen zu weiteren Orten"
+            : "Other places under investigation"}
+        </summary>
+        <ResearchNotes de={de} />
+      </details>
       <h3>{de ? "Rückbenennungen" : "Restoration of earlier names"}</h3>
       <p>
         {de

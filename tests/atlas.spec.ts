@@ -381,3 +381,108 @@ test("mobile search links biographical evidence to the postwar review", async ({
       .evaluate((e) => e.scrollWidth - e.clientWidth),
   ).toBeLessThanOrEqual(1);
 });
+
+test("Jewish heritage has independent evidence and intersects the campaign list", async ({
+  page,
+}) => {
+  const campaign = page.locator('select[name="campaign"]');
+  const results = page.locator(".result");
+  const heritage = page.locator(".heritage-toggle");
+  await campaign.selectOption("antisemitic-1938");
+  await expect(results).toHaveCount(84);
+  await page.getByRole("button", { name: "Not restored" }).click();
+  await page.locator(".refine input").check();
+  await expect(results).toHaveCount(8);
+  await page.locator(".outcomes button").first().click();
+  await heritage.click();
+  await expect(results).toHaveCount(49);
+  await expect(page.locator(".badges .jewish")).toHaveCount(49);
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(campaign).toHaveValue("antisemitic-1938");
+  await expect(heritage).toHaveAttribute("aria-pressed", "true");
+  await campaign.selectOption("");
+  await expect(results).toHaveCount(50);
+  await page.locator('[data-id="buedingergasse"]').click();
+  await expect(page.locator(".heritage-block .ref").first()).toBeVisible();
+  await page.getByText("DE", { exact: true }).click();
+  await expect(page.locator(".heritage-block h3")).toHaveText("Jüdisches Erbe");
+});
+
+test("first official dedications are dated separately and excluded from restoration groups", async ({
+  page,
+}) => {
+  await page.getByRole("button", { name: "Not restored" }).click();
+  await expect(page.locator(".result")).toHaveCount(61);
+  await page.locator('select[name="campaign"]').selectOption("first-names");
+  await expect(page.locator(".result")).toHaveCount(2);
+  await expect(page.locator(".outcomes button").last()).toBeDisabled();
+  await page.locator(".ticks button").filter({ hasText: "1940" }).click();
+  await expect(page.locator(".result")).toContainText(
+    "Max-Reinhardt-Gasse · 1949",
+  );
+  await page.locator(".result").click();
+  await expect(page.locator(".detail ol .rename")).toHaveText(
+    "1940Josef-Reiter-Gasse",
+  );
+  await page.locator(".back").click();
+  await page.locator(".ticks button").filter({ hasText: "1942" }).click();
+  await page.locator(".result").click();
+  await expect(page.locator(".detail ol li")).toHaveText([
+    "1942Karl-Penka-Gasse",
+    "1949Himmelmutterweg",
+  ]);
+  await expect(page.locator(".detail")).toContainText("racist theory");
+});
+
+test("memorials have separate map points, shareable URLs and source links", async ({
+  page,
+}) => {
+  await page.locator('select[name="landmark"]').selectOption("any");
+  await expect(page.locator(".result")).toHaveCount(18);
+  await page.locator('select[name="landmark"]').selectOption("wlm");
+  await expect(page.locator(".result")).toHaveCount(12);
+  await page.locator('select[name="landmark"]').selectOption("memorial");
+  await expect(page.locator(".result")).toHaveCount(12);
+  await page.locator(".search-field input").fill("Marcusdenkmal");
+  await page.locator(".result").click();
+  await page.locator('[aria-controls="landmarks"]').click();
+  await expect(page.locator("#landmarks")).toBeFocused();
+  const card = page.locator(".landmark");
+  await expect(card).toContainText("1 July 1948");
+  await expect(card.locator('a[href$="/node/1775907400"]')).toBeVisible();
+  await expect(card.locator('a[href*="wikipedia.org"]')).toContainText(
+    "BDA 20389",
+  );
+  await card.locator("button").click();
+  await expect(page.locator(".monument-tip")).toHaveText(
+    "Marcusdenkmal · Resselpark",
+  );
+  await expect(page.locator(".monument-pin")).toBeInViewport();
+  await expect(page).toHaveURL(/poi=Marcusdenkmal/);
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(page.locator(".monument-tip")).toBeInViewport({ ratio: 1 });
+  await page.getByText("DE", { exact: true }).click();
+  await expect(card).toContainText("1. Juli 1948");
+  await card.locator("button").click();
+  await expect(page.locator(".monument-pin")).toHaveCount(0);
+  await expect(page.locator(".place-tip")).toContainText("Marcusgasse");
+  await expect(page).not.toHaveURL(/poi=/);
+});
+
+test("research leads stay outside the map and settlement sources are accessible", async ({
+  page,
+}) => {
+  const q = page.locator(".search-field input");
+  await q.fill("Schweizer Haus");
+  await expect(page.locator(".result")).toHaveCount(0);
+  await expect(page.locator(".research-note")).toContainText("Gerngross");
+  await expect(page.locator('.research-note a[href*="shh.at"]')).toBeVisible();
+  await q.fill("Regine Perlmutter");
+  await page.locator(".result").click();
+  await expect(page.locator(".detail")).toContainText("86 building plots");
+  await expect(page.locator('.detail a[href*="anno.onb.ac.at"]')).toHaveCount(
+    7,
+  );
+  await expect(page.locator(".heritage-block")).toHaveCount(0);
+});

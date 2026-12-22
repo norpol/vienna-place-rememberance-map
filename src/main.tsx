@@ -13,6 +13,7 @@ import {
   Database,
   ExternalLink,
   List,
+  Landmark,
   Map as MapIcon,
   MapPin,
   Pause,
@@ -26,6 +27,8 @@ import "@fontsource-variable/source-serif-4";
 import "@fontsource-variable/source-sans-3";
 import {
   area,
+  campaigns,
+  eventIndex,
   date,
   empty,
   getPlaces,
@@ -42,6 +45,7 @@ import {
   normalize,
 } from "./atlas";
 import { About, Dialog, PostwarGuide, Share, Sources } from "./Overlays";
+import { ResearchNotes, TopicGuide, Badges } from "./Research";
 import { FilterPanel } from "./Filters";
 import MapView from "./MapView";
 import "./style.css";
@@ -77,7 +81,7 @@ function References({ sources, de }: { sources: Source[]; de: boolean }) {
       {sources.map((s) => (
         <a
           className={"ref" + (s.portraitLink ? " portrait-link" : "")}
-          key={s.url}
+          key={s.title + s.url}
           href={s.url}
           target="_blank"
           rel="noreferrer"
@@ -148,7 +152,19 @@ function Profile({
   );
 }
 
-function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
+function Detail({
+  p,
+  de,
+  back,
+  poi,
+  focus,
+}: {
+  p: Place;
+  de: boolean;
+  back: () => void;
+  poi: string;
+  focus: (title: string) => void;
+}) {
   const [copied, setCopied] = useState(false);
   const ref = useRef<HTMLElement>(null);
   useEffect(() => {
@@ -156,6 +172,18 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
     ref.current?.focus({ preventScroll: true });
     setCopied(false);
   }, [p]);
+  useEffect(() => {
+    if (poi)
+      ref.current
+        ?.querySelector(".landmark:has([aria-pressed=true])")
+        ?.scrollIntoView({ block: "center" });
+    setCopied(false);
+  }, [poi]);
+  const jumpTo = (id: string) => {
+    const target = document.getElementById(id)!;
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: "start" });
+  };
   return (
     <section
       tabIndex={-1}
@@ -195,6 +223,7 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
       )}
       <div className="eyebrow">
         {types[p.kind][de ? 1 : 0]}
+        {p.firstNaming && (de ? " · Erstbenennung" : " · First official name")}
         {p.former && (de ? " · Historischer Standort" : " · Former site")}
       </div>
       <h2>{p.name}</h2>
@@ -202,18 +231,25 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
         <MapPin />
         {area(p)}
       </p>
-      {p.people && (
+      {(p.people || p.landmarks) && (
         <div className="bio-links">
-          {p.people.map((person, i) => (
+          {p.landmarks && (
+            <button
+              className="text-button"
+              aria-controls="landmarks"
+              onClick={() => jumpTo("landmarks")}
+            >
+              <Landmark />
+              {de ? "Denkmäler und Gebäude" : "Monuments and buildings"}{" "}
+              <ArrowDown />
+            </button>
+          )}
+          {p.people?.map((person, i) => (
             <button
               className="text-button"
               key={person.name}
               aria-controls={"bio-" + i}
-              onClick={() => {
-                const target = document.getElementById("bio-" + i)!;
-                target.focus({ preventScroll: true });
-                target.scrollIntoView({ block: "start" });
-              }}
+              onClick={() => jumpTo("bio-" + i)}
             >
               {person.portrait && (
                 <img alt="" src={"./" + person.portrait.file} />
@@ -228,7 +264,7 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
         {[...(p.earlier ?? []), ...p.history].map((item, index) => {
           const i = index - (p.earlier?.length ?? 0);
           const label =
-            i === 1
+            i === eventIndex(p)
               ? date(p, de)
               : (item.year ??
                 (i < 0
@@ -249,7 +285,7 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
           return (
             <li
               key={index}
-              className={i === 1 || item.duringRule ? "rename" : ""}
+              className={i === eventIndex(p) || item.duringRule ? "rename" : ""}
             >
               <span>{label}</span>
               <strong>
@@ -267,10 +303,36 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
           );
         })}
       </ol>
+      {p.heritage && (
+        <section className="heritage-block">
+          <h3>{de ? "Jüdisches Erbe" : "Jewish heritage"}</h3>
+          <p>{p.heritage[de ? "de" : "en"]}</p>
+          <References sources={p.heritage.sources} de={de} />
+        </section>
+      )}
       {p.postwar && (
         <h3>{de ? "Woher der Name stammt" : "Origin of the name"}</h3>
       )}
       <p>{p.note[de ? "de" : "en"]}</p>
+      {p.campaigns && (
+        <div className="campaign-links">
+          <h3>{de ? "Kampagnen und Themen" : "Campaigns and themes"}</h3>
+          {p.campaigns.some((c) => c.id === "antisemitic-1938") && (
+            <p>
+              {de
+                ? "Die NS-Behörden führten diesen Namen in ihrer antisemitischen Liste. Die Einstufung allein sagt nichts über das Selbstverständnis der Betroffenen aus."
+                : "Nazi officials listed this name among their antisemitic removals. Their classification alone tells us nothing about how a person identified."}
+            </p>
+          )}
+          <References
+            sources={p.campaigns.map((c) => ({
+              title: campaigns[c.id][de ? 1 : 0],
+              url: c.source,
+            }))}
+            de={de}
+          />
+        </div>
+      )}
       {p.aliases && (
         <p className="aliases">
           {de ? "Auch verzeichnet als " : "Also indexed as "}
@@ -296,6 +358,42 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
           <PostwarGuide key={p.id} de={de} />
         </section>
       )}
+      {p.landmarks && (
+        <section tabIndex={-1} id="landmarks" className="landmarks">
+          <h3>{de ? "Denkmäler und Gebäude" : "Monuments and buildings"}</h3>
+          {p.landmarks.map((l) => (
+            <div className="landmark" key={l.title}>
+              <div className="eyebrow">
+                {l.kind === "building"
+                  ? de
+                    ? "Denkmalgeschütztes Bauwerk"
+                    : "Listed building"
+                  : de
+                    ? "Gedenkzeichen"
+                    : "Memorial"}
+              </div>
+              <h4>{l.title}</h4>
+              <p>{l[de ? "de" : "en"]}</p>
+              <button
+                type="button"
+                className="text-button"
+                aria-pressed={poi === l.title}
+                onClick={() => focus(poi === l.title ? "" : l.title)}
+              >
+                <MapPin />
+                {poi === l.title
+                  ? de
+                    ? "Zurück zum Ort"
+                    : "Back to place"
+                  : de
+                    ? "Auf Karte zeigen"
+                    : "Show on map"}
+              </button>
+              <References sources={l.sources} de={de} />
+            </div>
+          ))}
+        </section>
+      )}
       {p.people && (
         <>
           <h3>
@@ -312,7 +410,12 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
         </>
       )}
       <h3>{de ? "Quellen zum Ort" : "Place sources"}</h3>
-      <References sources={p.sources} de={de} />
+      <References
+        sources={p.sources.filter(
+          (s) => !p.campaigns?.some((c) => c.source === s.url),
+        )}
+        de={de}
+      />
     </section>
   );
 }
@@ -328,6 +431,10 @@ function App({ all }: { all: Place[] }) {
     site,
     profile,
     restoration,
+    campaign,
+    heritage,
+    landmark,
+    poi,
     q,
     place,
     aerial,
@@ -336,21 +443,49 @@ function App({ all }: { all: Place[] }) {
   const de = lang === "de";
   const [expanded, setExpanded] = useState(false);
   const [dialog, setDialog] = useState("");
-  const [mobileList, setMobileList] = useState(false);
+  const [mobileList, setMobileList] = useState(
+    () => !!q && !place && window.matchMedia("(max-width:760px)").matches,
+  );
   const [hover, setHover] = useState("");
   const [playing, setPlaying] = useState(false);
   const results = useRef<HTMLDivElement>(null);
   const input = useRef<HTMLInputElement>(null);
   const apply = (changes: Partial<State>) =>
-    setState((s) => ({ ...s, ...changes }));
+    setState((s) => ({
+      ...s,
+      ...(changes.place !== undefined && { poi: "" }),
+      ...changes,
+    }));
   const filter = (changes: Partial<State>) => {
     setPlaying(false);
     setHover("");
     apply({ place: "", ...changes });
   };
   const filters = useMemo(
-    () => ({ kind, district, town, site, profile, restoration, year }),
-    [kind, district, town, site, profile, restoration, year],
+    () => ({
+      kind,
+      district,
+      town,
+      site,
+      profile,
+      restoration,
+      year,
+      campaign,
+      heritage,
+      landmark,
+    }),
+    [
+      kind,
+      district,
+      town,
+      site,
+      profile,
+      restoration,
+      year,
+      campaign,
+      heritage,
+      landmark,
+    ],
   );
   const hasFilters = Object.values(filters).some(Boolean);
   const resetLabel = de ? "Filter löschen" : "Reset filters";
@@ -523,8 +658,8 @@ function App({ all }: { all: Place[] }) {
                 <h2>{de ? "Umbenannte Orte" : "Renamed places"}</h2>
                 <p>
                   {de
-                    ? "Orte in Groß-Wien, die unter der NS-Herrschaft zwischen 1938 und 1945 umbenannt wurden."
-                    : "Explore public places renamed under Nazi rule in Greater Vienna between 1938 and 1945."}
+                    ? "Welche Namen vergab das NS-Regime zwischen 1938 und 1945 in Groß-Wien?"
+                    : "Explore names given to public places under Nazi rule in Greater Vienna, 1938–1945."}
                 </p>
               </div>
               <div className="search-bar">
@@ -606,16 +741,30 @@ function App({ all }: { all: Place[] }) {
               </label>
             </div>
             <div ref={results} className="results">
+              <TopicGuide filters={filters} de={de} />
+              <ResearchNotes de={de} query={q} />
               {restoration === "retained" && !!ordered.length && (
                 <PostwarGuide de={de} />
               )}
               {ordered.map((p) => {
                 const change =
                   p.history.find((h) => h.duringRule && h.year === year) ??
-                  p.history[1];
-                const before = p.history[p.history.indexOf(change) - 1].name;
+                  p.history[eventIndex(p)];
+                const before = p.firstNaming
+                  ? change.name
+                  : p.history[p.history.indexOf(change) - 1].name;
+                const changeLabel = p.firstNaming
+                  ? de
+                    ? "Nach 1945"
+                    : "After 1945"
+                  : de
+                    ? "Name in der NS-Zeit"
+                    : "Name during Nazi rule";
                 const current =
-                  !p.former && p.name !== before && p.name !== change.name;
+                  !p.firstNaming &&
+                  !p.former &&
+                  p.name !== before &&
+                  p.name !== change.name;
                 const matched =
                   q &&
                   ![p.name, before, change.name].some((n) =>
@@ -626,6 +775,7 @@ function App({ all }: { all: Place[] }) {
                     ...(p.earlier ?? []).map((h) => h.name),
                     ...(p.people ?? []).map((b) => b.name),
                     ...(p.aliases ?? []),
+                    ...(p.landmarks ?? []).map((l) => l.title),
                   ].find((n) => normalize(n).includes(normalize(q)));
                 return (
                   <button
@@ -645,19 +795,17 @@ function App({ all }: { all: Place[] }) {
                           {types[p.kind][de ? 1 : 0]}
                         </span>
                       )}
+                      {p.firstNaming && (
+                        <span className="eyebrow result-kind">
+                          {de ? "Erstbenennung" : "First official name"}
+                        </span>
+                      )}
                       <strong>{before}</strong>
-                      <span
-                        className="changed"
-                        title={
-                          de ? "Name in der NS-Zeit" : "Name during Nazi rule"
-                        }
-                      >
-                        <ArrowRight
-                          aria-label={
-                            de ? "Name in der NS-Zeit" : "Name during Nazi rule"
-                          }
-                        />
-                        {change.name}
+                      <span className="changed" title={changeLabel}>
+                        <ArrowRight aria-label={changeLabel} />
+                        {p.firstNaming
+                          ? p.name + " · " + p.history.at(-1)!.year
+                          : change.name}
                       </span>
                       {restoration && p.outcome === "retained" && (
                         <span className="outcome-note">
@@ -688,6 +836,7 @@ function App({ all }: { all: Place[] }) {
                         {change.duringRule ? change.year : date(p, de)}
                         {p.former && (de ? " · ehem." : " · former")}
                       </span>
+                      <Badges place={p} de={de} />
                     </span>
                     <ChevronRight className="next" />
                   </button>
@@ -698,8 +847,8 @@ function App({ all }: { all: Place[] }) {
                   <h3>{de ? "Keine Orte gefunden" : "No matching places"}</h3>
                   <p>
                     {de
-                      ? "Für diese Auswahl sind keine Umbenennungen erfasst."
-                      : "No renamings are documented for this selection."}
+                      ? "Für diese Auswahl sind keine Orte erfasst."
+                      : "No places match this selection in the atlas."}
                   </p>
                   <button onClick={clear} className="text-button">
                     {de ? "Alle Orte anzeigen" : "Show all places"}
@@ -716,7 +865,15 @@ function App({ all }: { all: Place[] }) {
               )}
             </div>
           </div>
-          {selected && <Detail p={selected} de={de} back={back} />}
+          {selected && (
+            <Detail
+              p={selected}
+              de={de}
+              back={back}
+              poi={poi}
+              focus={(title) => apply({ poi: title })}
+            />
+          )}
         </aside>
         <section
           className="map-region"
@@ -726,6 +883,7 @@ function App({ all }: { all: Place[] }) {
             places={found}
             year={year}
             selected={selected}
+            focus={selected?.landmarks?.find((l) => l.title === poi)}
             de={de}
             aerial={aerial}
             filtered={filtered}

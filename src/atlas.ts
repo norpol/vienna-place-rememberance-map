@@ -39,6 +39,44 @@ export const types = {
   settlement: ["Settlement", "Siedlung"],
   viewpoint: ["Viewpoint", "Aussichtspunkt"],
 };
+export const campaigns = {
+  "antisemitic-1938": [
+    "Antisemitic list · Dec 1938",
+    "Antisemitische Liste · Dez. 1938",
+  ],
+  "second-list": [
+    "Other political changes · Dec 1938",
+    "Weitere politische Änderungen · Dez. 1938",
+  ],
+  clarifications: [
+    "Clarified dedications · Dec 1938",
+    "Klarstellungen · Dez. 1938",
+  ],
+  "german-towns": ["German towns · Dec 1938", "Deutsche Städte · Dez. 1938"],
+  hitler: ["Adolf Hitler", "Adolf Hitler"],
+  "july-coup": ["Nazi coup of July 1934", "NS-Juliputsch 1934"],
+  wessel: ["Horst Wessel", "Horst Wessel"],
+  wildlife: ["Schwarzlackenau · Animals", "Schwarzlackenau · Tiernamen"],
+  "may-1942": [
+    "Municipal bulletin · May 1942",
+    "Rathaus-Nachrichten · Mai 1942",
+  ],
+  "first-names": ["First official names", "Erstbenennungen"],
+  "april-1945": ["Restorations · April 1945", "Rückbenennungen · April 1945"],
+  "april-1947": ["Restorations · April 1947", "Rückbenennungen · April 1947"],
+  "february-1949": [
+    "Denazification · Feb 1949",
+    "Entnazifizierung · Feb. 1949",
+  ],
+};
+export type CampaignId = keyof typeof campaigns;
+type Evidence = Record<Lang, string> & { sources: Source[] };
+export type Landmark = Evidence & {
+  title: string;
+  kind: "memorial" | "building";
+  bda?: number;
+  coordinates: [number, number];
+};
 type NameEntry = {
   name: string;
   year: number | null;
@@ -71,8 +109,11 @@ export type Place = {
   aliases?: string[];
   people?: Person[];
   note: Record<Lang, string>;
-  postwar?: Record<Lang, string> & {
-    sources: Source[];
+  campaigns?: { id: CampaignId; source: string }[];
+  heritage?: Evidence;
+  landmarks?: Landmark[];
+  firstNaming?: boolean;
+  postwar?: Evidence & {
     currentNameUnconfirmed?: boolean;
   };
   sources: Source[];
@@ -85,7 +126,7 @@ export type Place = {
   coords: [number, number];
   name: string;
   sharedName: boolean;
-  outcome: Outcome;
+  outcome: Outcome | "first";
   year: number | null;
   search: string;
 };
@@ -122,9 +163,15 @@ export function normalize(value: string) {
 export type Outcome =
   "restored" | "changed-again" | "not-restored" | "retained";
 
+export const eventIndex = (p: Pick<Place, "firstNaming">) =>
+  p.firstNaming ? 0 : 1;
+
 // Compare with the name directly before the first change, even if an older
 // name was brought back during Nazi rule. An undated return still counts.
-export function outcome(p: Pick<Place, "history" | "former">): Outcome {
+export function outcome(
+  p: Pick<Place, "history" | "former" | "firstNaming">,
+): Place["outcome"] {
+  if (p.firstNaming) return "first";
   const prior = p.history[0].name;
   const later = p.history.slice(2).filter((h) => !h.duringRule);
   if (later.some((h) => h.name === prior)) {
@@ -160,12 +207,13 @@ export async function getPlaces(): Promise<Place[]> {
         coords: [lat, lon],
         name,
         outcome: outcome(p),
-        year: p.history[1].year,
+        year: p.history[eventIndex(p)].year,
         search: [
           ...p.history.map((h) => h.name),
           ...(p.earlier ?? []).map((h) => h.name),
           ...(p.people ?? []).map((b) => b.name),
           ...(p.aliases ?? []),
+          ...(p.landmarks ?? []).map((l) => l.title),
           area(p),
           p.municipality,
         ]
@@ -183,6 +231,9 @@ export type Filters = {
   town: string;
   site: "" | "current" | "former";
   profile: "" | "bio" | "portrait";
+  campaign: "" | CampaignId;
+  heritage: "" | "jewish";
+  landmark: "" | "any" | "wlm" | Landmark["kind"];
   restoration: "" | Outcome;
   year: number;
 };
@@ -192,6 +243,9 @@ export const empty: Filters = {
   town: "",
   site: "",
   profile: "",
+  campaign: "",
+  heritage: "",
+  landmark: "",
   restoration: "",
   year: 0,
 };
@@ -209,6 +263,15 @@ export function matches(p: Place, f: Filters, q: string) {
     (!f.district || p.districts.includes(+f.district)) &&
     (!f.town || p.municipality === f.town) &&
     (!f.kind || f.kind === p.kind) &&
+    (!f.campaign || p.campaigns?.some((c) => c.id === f.campaign)) &&
+    (!f.heritage || !!p.heritage) &&
+    (!f.landmark ||
+      p.landmarks?.some(
+        (l) =>
+          f.landmark === "any" ||
+          l.kind === f.landmark ||
+          (f.landmark === "wlm" && !!l.bda),
+      )) &&
     (!site || (site === "former") === !!p.former) &&
     (!profile ||
       (profile === "portrait"
@@ -224,6 +287,7 @@ export function matches(p: Place, f: Filters, q: string) {
 export type State = Filters & {
   lang: Lang;
   place: string;
+  poi: string;
   q: string;
   aerial: boolean;
   sort: string;
@@ -236,6 +300,9 @@ export function readURL(list: Place[]): State {
     values: readonly T[],
   ): T | "" => values.find((value) => value === get(key)) ?? "";
   const state: State = {
+    campaign: option("campaign", Object.keys(campaigns) as CampaignId[]),
+    heritage: option("heritage", ["jewish"]),
+    landmark: option("landmark", ["any", "memorial", "building", "wlm"]),
     restoration: option("restoration", [
       "restored",
       "not-restored",
@@ -247,6 +314,7 @@ export function readURL(list: Place[]): State {
     lang: get("lang") === "de" ? "de" : "en",
     aerial: get("map") === "1938",
     place: get("place"),
+    poi: get("poi"),
     q: get("q"),
     sort: ["az", "year"].includes(get("sort")) ? get("sort") : "",
     year: years.includes(+get("year")) ? +get("year") : 0,
@@ -254,8 +322,15 @@ export function readURL(list: Place[]): State {
     town: municipalities(list).includes(get("town")) ? get("town") : "",
     kind: Object.hasOwn(types, get("kind")) ? get("kind") : "",
   };
+  if (state.campaign === "first-names") state.restoration = "";
   if (!list.some((p) => p.id === state.place && matches(p, state, state.q)))
     state.place = "";
+  if (
+    !list
+      .find((p) => p.id === state.place)
+      ?.landmarks?.some((l) => l.title === state.poi)
+  )
+    state.poi = "";
   return state;
 }
 export function writeURL(state: State) {

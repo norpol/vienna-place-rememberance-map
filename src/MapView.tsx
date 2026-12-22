@@ -3,7 +3,7 @@ import L from "leaflet";
 import "leaflet.markercluster";
 import "leaflet.markercluster/dist/MarkerCluster.css";
 import { Maximize, Minus, Plus, Map as MapIcon, Images } from "lucide-react";
-import { date, markerName, type Place } from "./atlas";
+import { date, markerName, type Place, type Landmark } from "./atlas";
 import "leaflet/dist/leaflet.css";
 
 const center: L.LatLngTuple = [48.209, 16.366];
@@ -84,6 +84,7 @@ type Props = {
   places: Place[];
   year: number;
   selected?: Place;
+  focus?: Landmark;
   de: boolean;
   aerial: boolean;
   filtered: boolean;
@@ -95,6 +96,7 @@ export default function MapView({
   places,
   year,
   selected,
+  focus,
   de,
   aerial,
   filtered,
@@ -231,7 +233,7 @@ export default function MapView({
       marker.bindTooltip(label, {
         direction: "top",
         className: "place-tip",
-        permanent: chosen,
+        permanent: chosen && !focus,
       });
       marker.on("click", () => select.current(p));
       all.set(p.id, marker);
@@ -252,12 +254,38 @@ export default function MapView({
       group.remove();
       if (selected) all.get(selected.id)?.remove();
     };
-  }, [places, selected, de, year]);
+  }, [places, selected, de, year, focus]);
   useEffect(() => {
     const map = instance.current!;
     if (selected) {
       if (!prev.current)
         prev.current = { center: map.getCenter(), zoom: map.getZoom() };
+      if (focus) {
+        const [lon, lat] = focus.coordinates;
+        const label = document.createElement("div");
+        label.textContent = focus.title;
+        const pin = L.marker([lat, lon], {
+          zIndexOffset: 2000,
+          icon: L.divIcon({
+            className: "monument-pin",
+            iconSize: [24, 24],
+            tooltipAnchor: [0, -12],
+          }),
+          interactive: false,
+          keyboard: false,
+        }).bindTooltip(label, {
+          className: "place-tip monument-tip",
+          permanent: true,
+          direction: "top",
+        });
+        map.setView([lat, lon], Math.max(map.getZoom(), 16), {
+          animate: false,
+        });
+        pin.addTo(map);
+        return () => {
+          pin.remove();
+        };
+      }
       map.setView(selected.coords, Math.max(map.getZoom(), 16), {
         animate: false,
       });
@@ -276,7 +304,7 @@ export default function MapView({
       map.setView(center, div.current!.clientWidth < 650 ? 12.5 : 12.75, {
         animate: false,
       });
-  }, [selected, places, filtered]);
+  }, [selected, places, filtered, focus]);
   useEffect(() => {
     const m = markers.current.get(highlight);
     if (!m || selected) return;
@@ -348,6 +376,18 @@ export default function MapView({
         </div>
       )}
       <div className="credit">
+        {focus && (
+          <>
+            <a
+              href="https://www.openstreetmap.org/copyright"
+              target="_blank"
+              rel="noreferrer"
+            >
+              © OpenStreetMap contributors
+            </a>{" "}
+            ·{" "}
+          </>
+        )}
         <a href="https://basemap.at/" target="_blank" rel="noreferrer">
           basemap.at
         </a>{" "}

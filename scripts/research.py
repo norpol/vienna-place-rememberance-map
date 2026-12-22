@@ -104,8 +104,10 @@ def review():
         names.update(titles(place))
         if "postwar" in place:
             names.update(titles(place["postwar"]))
-        for person in place.get("people", []):
-            names.update(titles(person))
+        if "heritage" in place:
+            names.update(titles(place["heritage"]))
+        for entry in place.get("people", []) + place.get("landmarks", []):
+            names.update(titles(entry))
     pages(names)
     cache = json.loads((CACHE / "pages.json").read_text())
     missing = names - set(cache)
