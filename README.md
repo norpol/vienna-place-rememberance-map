@@ -4,6 +4,16 @@
 
 Explore public places renamed during Nazi rule from March 1938 to April 1945. Search for a person, a historic name or a current name. Filter by year and switch between modern streets and the City of Vienna’s 1938 aerial survey. Each name in a place history links to evidence. Press / to search and Escape to leave the current view.
 
+## Which names came back?
+
+Choose **Not restored** above the results to see the [61 places with no recorded return of the previous name](https://norpol.github.io/vienna-place-rememberance-map/?restoration=not-restored). Tick the box below it to narrow the map to [36 existing places that kept the name given under Nazi rule](https://norpol.github.io/vienna-place-rememberance-map/?restoration=retained) with no later change recorded.
+
+The comparison uses the full name immediately before the first change under Nazi rule. A modified name, such as Goldscheidgasse in place of Rudolf-Goldscheid-Gasse, counts as a different name. The broader group also includes former sites and gaps in the historical record. The filter makes no assumption about the motive for a change.
+
+Choose **Restored** for the [117 places where the previous name returned](https://norpol.github.io/vienna-place-rememberance-map/?restoration=restored). These include [13 places renamed again later](https://norpol.github.io/vienna-place-rememberance-map/?restoration=changed-again). For example, Suttnerplatz regained its name in 1945 and became Rilkeplatz in 1957.
+
+**More filters** combines these choices with district, pre-expansion municipality, place type, year, site status and the availability of biographies or portraits. The map and list update together. Copy the page URL to share a filtered view.
+
 ## Research and limitations
 
 The atlas documents **178 places** in eight categories with **97 bilingual biographies** and **51 portraits**. The first name in each result is the name immediately before the change. The arrow points to its replacement. A place can have several changes. For example, the [Mahlerstraße timeline](https://norpol.github.io/vienna-place-rememberance-map/?place=mahlerstrasse) goes back to Maximilianstraße in 1861. [Josef-Palme-Platz](https://norpol.github.io/vienna-place-rememberance-map/?place=josef-palme-platz) distinguishes a local postwar name from the official dedication in 1966. Each profile identifies the dedication that connects the person to the place.

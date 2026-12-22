@@ -80,6 +80,8 @@ export type Place = {
   photo?: { credit: string; url: string; license: string };
   coords: [number, number];
   name: string;
+  sharedName: boolean;
+  outcome: Outcome;
   year: number | null;
   search: string;
 };
@@ -113,11 +115,31 @@ export function normalize(value: string) {
     .replace(/([aou])e/g, "$1");
 }
 
+export type Outcome =
+  "restored" | "changed-again" | "not-restored" | "retained";
+
+// Compare with the name directly before the first change, even if an older
+// name was brought back during Nazi rule. An undated return still counts.
+function outcome(p: Place): Outcome {
+  const prior = p.history[0].name;
+  const later = p.history.slice(2).filter((h) => !h.duringRule);
+  if (later.some((h) => h.name === prior)) {
+    return later.at(-1)!.name === prior ? "restored" : "changed-again";
+  }
+  return !p.former && !later.length ? "retained" : "not-restored";
+}
+
+export function markerName(p: Place, de: boolean) {
+  return p.sharedName ? p.name + " · " + types[p.kind][de ? 1 : 0] : p.name;
+}
+
 export async function getPlaces(): Promise<Place[]> {
   const res = await fetch("./places.geojson");
   if (!res.ok) throw new Error("Missing GeoJSON");
   const data = await res.json();
-  return data.features.map(
+  const names = new Set<string>();
+  const repeated = new Set<string>();
+  const places: Place[] = data.features.map(
     ({
       properties: p,
       geometry: g,
@@ -126,10 +148,14 @@ export async function getPlaces(): Promise<Place[]> {
       geometry: { coordinates: [number, number] };
     }) => {
       const [lon, lat] = g.coordinates;
+      const name = p.former ? p.history[0].name : p.history.at(-1)!.name;
+      if (names.has(name)) repeated.add(name);
+      names.add(name);
       return {
         ...p,
         coords: [lat, lon],
-        name: p.former ? p.history[0].name : p.history.at(-1)!.name,
+        name,
+        outcome: outcome(p),
         year: p.history[1].year,
         search: [
           ...p.history.map((h) => h.name),
@@ -144,14 +170,33 @@ export async function getPlaces(): Promise<Place[]> {
       };
     },
   );
+  for (const p of places) p.sharedName = repeated.has(p.name);
+  return places;
 }
-export type Filters = { district: string; kind: string; town: string };
-export const empty: Filters = { district: "", kind: "", town: "" };
+export type Filters = {
+  district: string;
+  kind: string;
+  town: string;
+  site: "" | "current" | "former";
+  profile: "" | "bio" | "portrait";
+  restoration: "" | Outcome;
+  year: number;
+};
+export const empty: Filters = {
+  district: "",
+  kind: "",
+  town: "",
+  site: "",
+  profile: "",
+  restoration: "",
+  year: 0,
+};
 export const municipalities = (list: Place[]) =>
   [...new Set(list.map((p) => p.municipality))].sort((a, b) =>
     a.localeCompare(b, "de"),
   );
-export function matches(p: Place, f: Filters, q: string, year: number) {
+export function matches(p: Place, f: Filters, q: string) {
+  const { year, restoration, profile, site } = f;
   return (
     (!year ||
       p.year === year ||
@@ -160,13 +205,21 @@ export function matches(p: Place, f: Filters, q: string, year: number) {
     (!f.district || p.districts.includes(+f.district)) &&
     (!f.town || p.municipality === f.town) &&
     (!f.kind || f.kind === p.kind) &&
+    (!site || (site === "former") === !!p.former) &&
+    (!profile ||
+      (profile === "portrait"
+        ? p.people?.some((b) => b.portrait)
+        : !!p.people?.length)) &&
+    (!restoration ||
+      p.outcome === restoration ||
+      (restoration === "restored" && p.outcome === "changed-again") ||
+      (restoration === "not-restored" && p.outcome === "retained")) &&
     p.search.includes(normalize(q))
   );
 }
 export type State = Filters & {
   lang: Lang;
   place: string;
-  year: number;
   q: string;
   aerial: boolean;
   sort: string;
@@ -174,7 +227,19 @@ export type State = Filters & {
 export function readURL(list: Place[]): State {
   const args = new URLSearchParams(location.search);
   const get = (key: string) => args.get(key) || "";
+  const option = <T extends string>(
+    key: string,
+    values: readonly T[],
+  ): T | "" => values.find((value) => value === get(key)) ?? "";
   const state: State = {
+    restoration: option("restoration", [
+      "restored",
+      "not-restored",
+      "retained",
+      "changed-again",
+    ]),
+    profile: option("profile", ["bio", "portrait"]),
+    site: option("site", ["current", "former"]),
     lang: get("lang") === "de" ? "de" : "en",
     aerial: get("map") === "1938",
     place: get("place"),
@@ -185,11 +250,7 @@ export function readURL(list: Place[]): State {
     town: municipalities(list).includes(get("town")) ? get("town") : "",
     kind: Object.hasOwn(types, get("kind")) ? get("kind") : "",
   };
-  if (
-    !list.some(
-      (p) => p.id === state.place && matches(p, state, state.q, state.year),
-    )
-  )
+  if (!list.some((p) => p.id === state.place && matches(p, state, state.q)))
     state.place = "";
   return state;
 }

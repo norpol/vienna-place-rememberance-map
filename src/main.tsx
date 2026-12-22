@@ -17,9 +17,9 @@ import {
   MapPin,
   Pause,
   Play,
+  RotateCcw,
   Search,
   Share2,
-  SlidersHorizontal,
   X,
 } from "lucide-react";
 import "@fontsource-variable/source-serif-4";
@@ -27,10 +27,10 @@ import "@fontsource-variable/source-sans-3";
 import {
   area,
   date,
-  districtName,
   empty,
   getPlaces,
   matches,
+  markerName,
   readURL,
   types,
   writeURL,
@@ -41,7 +41,8 @@ import {
   type Person,
   normalize,
 } from "./atlas";
-import { About, Dialog, FilterForm, Share, Sources } from "./Overlays";
+import { About, Dialog, Share, Sources } from "./Overlays";
+import { FilterPanel } from "./Filters";
 import MapView from "./MapView";
 import "./style.css";
 
@@ -156,7 +157,12 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
     setCopied(false);
   }, [p]);
   return (
-    <section tabIndex={-1} ref={ref} className="detail" aria-label={p.name}>
+    <section
+      tabIndex={-1}
+      ref={ref}
+      className="detail"
+      aria-label={markerName(p, de)}
+    >
       <div className="row">
         <button onClick={back} className="back">
           <ArrowLeft />
@@ -302,8 +308,22 @@ function Detail({ p, de, back }: { p: Place; de: boolean; back: () => void }) {
 
 function App({ all }: { all: Place[] }) {
   const [state, setState] = useState(() => readURL(all));
-  const { lang, year, kind, district, town, q, place, aerial, sort } = state;
+  const {
+    lang,
+    year,
+    kind,
+    district,
+    town,
+    site,
+    profile,
+    restoration,
+    q,
+    place,
+    aerial,
+    sort,
+  } = state;
   const de = lang === "de";
+  const [expanded, setExpanded] = useState(false);
   const [dialog, setDialog] = useState("");
   const [mobileList, setMobileList] = useState(false);
   const [hover, setHover] = useState("");
@@ -317,13 +337,16 @@ function App({ all }: { all: Place[] }) {
     setHover("");
     apply({ place: "", ...changes });
   };
-  const filters = Object.values({ kind, district, town }).filter(
-    Boolean,
-  ).length;
-  const filtered = !!(filters || year || q);
+  const filters = useMemo(
+    () => ({ kind, district, town, site, profile, restoration, year }),
+    [kind, district, town, site, profile, restoration, year],
+  );
+  const hasFilters = Object.values(filters).some(Boolean);
+  const resetLabel = de ? "Filter löschen" : "Reset filters";
+  const filtered = hasFilters || !!q;
   const found = useMemo(
-    () => all.filter((p) => matches(p, { kind, district, town }, q, year)),
-    [kind, district, town, q, year, all],
+    () => all.filter((p) => matches(p, filters, q)),
+    [filters, q, all],
   );
   const ordered = useMemo(() => {
     if (!sort) return found;
@@ -351,7 +374,7 @@ function App({ all }: { all: Place[] }) {
         ?.focus({ preventScroll: true }),
     );
   };
-  const clear = () => filter({ ...empty, q: "", year: 0 });
+  const clear = () => filter({ ...empty, q: "" });
   useEffect(() => {
     writeURL(state);
   }, [state]);
@@ -376,6 +399,7 @@ function App({ all }: { all: Place[] }) {
       if (dialog) return;
       if (e.key === "Escape") {
         if (selected) back();
+        else if (expanded) setExpanded(false);
         else if (mobileList) setMobileList(false);
         else if (filtered) clear();
       }
@@ -390,7 +414,6 @@ function App({ all }: { all: Place[] }) {
     return () => window.removeEventListener("keydown", key);
   });
   const titles: Record<string, string> = {
-    filters: de ? "Orte filtern" : "Filter places",
     share: de ? "Karte teilen" : "Share map",
     leads: de ? "Weitere Hinweise" : "Research leads",
     sources: de ? "Quellen und Methode" : "Sources and methodology",
@@ -429,11 +452,11 @@ function App({ all }: { all: Place[] }) {
             e.preventDefault();
             setPlaying(false);
             setMobileList(false);
+            setExpanded(false);
             apply({
               ...empty,
               q: "",
               sort: "",
-              year: 0,
               place: "",
               aerial: false,
             });
@@ -484,83 +507,79 @@ function App({ all }: { all: Place[] }) {
       <main>
         <aside>
           <div className="directory" hidden={!!selected}>
-            <div className="intro">
-              <h2>{de ? "Umbenannte Orte" : "Renamed places"}</h2>
-              <p>
-                {de
-                  ? "Orte in Groß-Wien, die unter der NS-Herrschaft zwischen 1938 und 1945 umbenannt wurden."
-                  : "Explore public places renamed under Nazi rule in Greater Vienna between 1938 and 1945."}
-              </p>
-            </div>
-            <div className="search-bar">
-              <div className="search-field">
-                <Search />
-                <input
-                  ref={input}
-                  value={q}
-                  onFocus={() => {
-                    if (window.matchMedia("(max-width:760px)").matches)
-                      setMobileList(true);
-                  }}
-                  onChange={(e) => filter({ q: e.target.value })}
-                  placeholder={
-                    de ? "Orte oder Personen suchen" : "Search places or people"
-                  }
-                  aria-label={
-                    de ? "Orte oder Personen suchen" : "Search places or people"
-                  }
-                />
-                {q && (
+            <div className={"directory-head" + (expanded ? " expanded" : "")}>
+              <div className="intro">
+                <h2>{de ? "Umbenannte Orte" : "Renamed places"}</h2>
+                <p>
+                  {de
+                    ? "Orte in Groß-Wien, die unter der NS-Herrschaft zwischen 1938 und 1945 umbenannt wurden."
+                    : "Explore public places renamed under Nazi rule in Greater Vienna between 1938 and 1945."}
+                </p>
+              </div>
+              <div className="search-bar">
+                <div className="search-field">
+                  <Search />
+                  <input
+                    ref={input}
+                    value={q}
+                    onFocus={() => {
+                      if (window.matchMedia("(max-width:760px)").matches)
+                        setMobileList(true);
+                    }}
+                    onChange={(e) => filter({ q: e.target.value })}
+                    placeholder={
+                      de
+                        ? "Orte oder Personen suchen"
+                        : "Search places or people"
+                    }
+                    aria-label={
+                      de
+                        ? "Orte oder Personen suchen"
+                        : "Search places or people"
+                    }
+                  />
+                  {q && (
+                    <button
+                      title={de ? "Suche löschen" : "Clear search"}
+                      onClick={() => filter({ q: "" })}
+                    >
+                      <X />
+                    </button>
+                  )}
+                </div>
+                <button
+                  className="show-map"
+                  title={de ? "Karte anzeigen" : "Show map"}
+                  onClick={() => setMobileList(false)}
+                >
+                  <MapIcon />
+                </button>
+                {hasFilters && (
                   <button
-                    title={de ? "Suche löschen" : "Clear search"}
-                    onClick={() => filter({ q: "" })}
+                    className="map-reset"
+                    title={resetLabel}
+                    onClick={() => filter(empty)}
                   >
-                    <X />
+                    <RotateCcw />
                   </button>
                 )}
               </div>
-              <button
-                title={titles.filters}
-                className={"filter" + (filters ? " active" : "")}
-                onClick={() => setDialog("filters")}
-              >
-                <SlidersHorizontal />
-                {filters > 0 && <b>{filters}</b>}
-              </button>
-              <button
-                className="show-map"
-                title={de ? "Karte anzeigen" : "Show map"}
-                onClick={() => setMobileList(false)}
-              >
-                <MapIcon />
-              </button>
+              <FilterPanel
+                all={all}
+                de={de}
+                value={filters}
+                open={expanded}
+                toggle={() => setExpanded(!expanded)}
+                change={filter}
+              />
             </div>
-            {(filters > 0 || year > 0) && (
-              <div className="applied">
-                {district && (
-                  <button onClick={() => filter({ district: "" })}>
-                    {districtName(+district)} <X />
-                  </button>
-                )}
-                {town && (
-                  <button onClick={() => filter({ town: "" })}>
-                    {town} <X />
-                  </button>
-                )}
-                {kind && (
-                  <button onClick={() => filter({ kind: "" })}>
-                    {types[kind as Place["kind"]][de ? 1 : 0]} <X />
-                  </button>
-                )}
-                {year > 0 && (
-                  <button onClick={() => filter({ year: 0 })}>
-                    {year} <X />
-                  </button>
-                )}
-              </div>
-            )}
             <div className="result-bar row">
               <strong aria-live="polite">{count}</strong>
+              {hasFilters && (
+                <button className="reset-filters" onClick={() => filter(empty)}>
+                  {resetLabel}
+                </button>
+              )}
               <label className="sort">
                 <ArrowDownWideNarrow />
                 <select
@@ -607,6 +626,11 @@ function App({ all }: { all: Place[] }) {
                   >
                     <Thumbnail place={p} />
                     <span className="result-text">
+                      {p.sharedName && (
+                        <span className="eyebrow result-kind">
+                          {types[p.kind][de ? 1 : 0]}
+                        </span>
+                      )}
                       <strong>{before}</strong>
                       <span
                         className="changed"
@@ -621,6 +645,18 @@ function App({ all }: { all: Place[] }) {
                         />
                         {change.name}
                       </span>
+                      {restoration && p.outcome === "retained" && (
+                        <span className="outcome-note">
+                          {de ? "Bis heute beibehalten" : "Still in use today"}
+                        </span>
+                      )}
+                      {restoration && p.outcome === "changed-again" && (
+                        <span className="outcome-note">
+                          {de
+                            ? "Rückbenannt, später erneut umbenannt"
+                            : "Restored, then renamed again"}
+                        </span>
+                      )}
                       {current && (
                         <span className="match">
                           {de ? "Heute" : "Today"} · {p.name}
@@ -679,6 +715,7 @@ function App({ all }: { all: Place[] }) {
           />
           <button
             className="mobile-count floating"
+            aria-live="polite"
             onClick={() => {
               setPlaying(false);
               setMobileList(true);
@@ -731,17 +768,7 @@ function App({ all }: { all: Place[] }) {
       </main>
       {dialog && (
         <Dialog title={titles[dialog]} close={() => setDialog("")}>
-          {dialog === "filters" ? (
-            <FilterForm
-              de={de}
-              all={all}
-              filters={{ kind, district, town }}
-              apply={(v) => {
-                filter(v);
-                setDialog("");
-              }}
-            />
-          ) : dialog === "share" ? (
+          {dialog === "share" ? (
             <Share de={de} />
           ) : dialog === "about" ? (
             <About de={de} sources={() => setDialog("sources")} />

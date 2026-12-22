@@ -1,13 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Check, Copy, Download, ExternalLink, X } from "lucide-react";
-import {
-  districtName,
-  empty,
-  municipalities,
-  types,
-  type Place,
-  type Filters,
-} from "./atlas";
+import type { Place } from "./atlas";
 
 export function Dialog({
   title,
@@ -85,86 +78,6 @@ export function Share({ de }: { de: boolean }) {
         </button>
       </div>
     </>
-  );
-}
-
-export function FilterForm({
-  de,
-  all,
-  filters,
-  apply,
-}: {
-  de: boolean;
-  all: Place[];
-  filters: Filters;
-  apply: (f: Filters) => void;
-}) {
-  const [value, setValue] = useState<Filters>(filters);
-  const districts = [...new Set(all.flatMap((p) => p.districts))].sort(
-    (a, b) => a - b,
-  );
-  return (
-    <form
-      onSubmit={(e) => {
-        e.preventDefault();
-        apply(value);
-      }}
-    >
-      <label>
-        {de ? "Bezirk in Groß-Wien" : "Greater Vienna district"}
-        <select
-          value={value.district}
-          onChange={(e) => setValue({ ...value, district: e.target.value })}
-        >
-          <option value="">{de ? "Alle Bezirke" : "All districts"}</option>
-          {districts.map((d) => (
-            <option key={d} value={d}>
-              {districtName(d)}
-            </option>
-          ))}
-        </select>
-      </label>
-      <label>
-        {de ? "Gemeinde vor Oktober 1938" : "Municipality before October 1938"}
-        <select
-          value={value.town}
-          onChange={(e) => setValue({ ...value, town: e.target.value })}
-        >
-          <option value="">
-            {de ? "Alle Gemeinden" : "All municipalities"}
-          </option>
-          {municipalities(all).map((n) => (
-            <option key={n}>{n}</option>
-          ))}
-        </select>
-      </label>
-      <label>
-        {de ? "Art des Ortes" : "Place type"}
-        <select
-          value={value.kind}
-          onChange={(e) => setValue({ ...value, kind: e.target.value })}
-        >
-          <option value="">{de ? "Alle Arten" : "All types"}</option>
-          {Object.entries(types).map(([v, n]) => (
-            <option key={v} value={v}>
-              {n[de ? 1 : 0]}
-            </option>
-          ))}
-        </select>
-      </label>
-      <div className="row">
-        <button
-          type="button"
-          className="text-button"
-          onClick={() => setValue(empty)}
-        >
-          {de ? "Zurücksetzen" : "Reset filters"}
-        </button>
-        <button className="action" type="submit">
-          {de ? "Filter anwenden" : "Apply filters"}
-        </button>
-      </div>
-    </form>
   );
 }
 
@@ -311,6 +224,17 @@ export function Sources({
         {de
           ? "Im Ortseintrag führt jeder Name zu einem Beleg. Die Jahreszahlen beziehen sich auf die Benennung. Bei abweichenden Angaben zeigen wir beide Jahre im Filter, etwa bei der Tempelgasse und zwei Krankenhäusern. Ohne genaues Jahr erscheint ein Ort nur unter „Alle Jahre“. Historische Standorte zeigen den damaligen Ort, auch wenn Gebäude oder Plätze verschwunden sind."
           : "Open a place and follow any name to its source. Dates refer to the naming of the place. Where sources disagree, both years appear in the filter, as for Tempelgasse and two hospitals. Undated changes appear under All years. Former sites mark the historical location, including buildings and squares that no longer exist."}
+      </p>
+      <h3>{de ? "Rückbenennungen" : "Restoration of earlier names"}</h3>
+      <p>
+        {de
+          ? "Wir vergleichen den Namen unmittelbar vor der ersten Umbenennung unter NS-Herrschaft mit allen dokumentierten Namen nach der Befreiung. Eine vorübergehende Rückbenennung zählt auch dann, wenn der Ort später einen anderen Namen erhielt. „Nicht rückbenannt“ umfasst auch abgewandelte Namen, frühere Standorte und Lücken in der Überlieferung."
+          : "We compare the name just before the first change under Nazi rule with every recorded name after liberation. Even a temporary return counts as a restoration. “Not restored” means the exact earlier name has no recorded return. This includes modified names, former sites and gaps in the record."}
+      </p>
+      <p>
+        {de
+          ? "Der Filter für beibehaltene Namen zeigt heute bestehende Orte ohne weitere belegte Änderung seit der NS-Zeit. Das sagt nichts über das Motiv der Benennung aus."
+          : "The filter for names still in use shows existing sites with no recorded change since the Nazi period. This does not establish a motive for the naming."}
       </p>
       <p>
         {de

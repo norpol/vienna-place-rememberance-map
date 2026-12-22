@@ -3,7 +3,7 @@ import L from "leaflet";
 import "leaflet.markercluster";
 import "leaflet.markercluster/dist/MarkerCluster.css";
 import { Maximize, Minus, Plus, Map as MapIcon, Images } from "lucide-react";
-import { date, type Place } from "./atlas";
+import { date, markerName, type Place } from "./atlas";
 import "leaflet/dist/leaflet.css";
 
 const center: L.LatLngTuple = [48.209, 16.366];
@@ -71,10 +71,11 @@ class AtlasTiles extends L.TileLayer {
 
 function fit(map: L.Map, list: Place[]) {
   if (!list.length) return;
-  const small = map.getSize().y < 450;
+  const { y } = map.getSize();
+  // Keep markers clear of the layer buttons and the timeline on short maps.
   map.fitBounds(L.latLngBounds(list.map((p) => p.coords)), {
-    paddingTopLeft: [32, small ? 78 : 90],
-    paddingBottomRight: [32, small ? 70 : 118],
+    paddingTopLeft: [32, Math.min(95, y * 0.34)],
+    paddingBottomRight: [60, Math.min(132, y * 0.44)],
     maxZoom: 16,
     animate: false,
   });
@@ -209,20 +210,20 @@ export default function MapView({
         tooltipAnchor: [0, -34],
         html: '<svg viewBox="0 0 32 40"><path d="M16 38S2 24 2 15a14 14 0 1 1 28 0c0 9-14 23-14 23Z" stroke="#fffaf1" stroke-width="2"/><circle fill="#fffaf1" cx="16" cy="15" r="5"/></svg>',
       });
+      const name = markerName(p, de);
       const marker = L.marker(p.coords, {
         icon,
-        title: p.name,
-        alt: p.name,
+        alt: name,
         keyboard: true,
         riseOnHover: true,
         zIndexOffset: chosen ? 1000 : 0,
       });
       marker.on("add", () =>
-        marker.getElement()?.setAttribute("aria-label", p.name),
+        marker.getElement()?.setAttribute("aria-label", name),
       );
       const label = document.createElement("div");
       label.textContent =
-        p.name +
+        name +
         " · " +
         (p.history.some((h) => h.duringRule && h.year === year)
           ? year
@@ -265,7 +266,12 @@ export default function MapView({
       prev.current = null;
     } else if (filtered) {
       prev.current = null;
-      fit(map, places);
+      const fitResults = () => fit(map, places);
+      fitResults();
+      map.on("resize", fitResults);
+      return () => {
+        map.off("resize", fitResults);
+      };
     } else
       map.setView(center, div.current!.clientWidth < 650 ? 12.5 : 12.75, {
         animate: false,

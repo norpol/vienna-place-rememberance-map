@@ -29,10 +29,12 @@ test("name searches, linked timelines and language", async ({ page }) => {
 });
 test("filters, year, outer municipality and attribution", async ({ page }) => {
   await page.locator(".filter").click();
-  await page.locator("form select").nth(0).selectOption("25");
-  await page.locator("form select").nth(1).selectOption("Perchtoldsdorf");
-  await page.locator("form select").nth(2).selectOption("street");
-  await page.locator("form button[type=submit]").click();
+  await expect(page.locator("dialog")).toHaveCount(0);
+  await page.locator('select[name="district"]').selectOption("25");
+  await page.locator('select[name="town"]').selectOption("Perchtoldsdorf");
+  await page.locator('select[name="kind"]').selectOption("street");
+  await page.locator(".filter").click();
+  await expect(page.locator(".applied button")).toHaveCount(3);
   await expect(page.locator(".result")).toContainText("Elisabethstraße");
   await page.locator(".ticks button").nth(1).click();
   await expect(page.locator(".empty")).toBeVisible();
@@ -40,9 +42,8 @@ test("filters, year, outer municipality and attribution", async ({ page }) => {
   await page.locator(".result").click();
   await expect(page.locator(".notice")).toBeVisible();
   await page.locator(".back").click();
-  await page.locator(".filter").click();
-  await page.locator("form .text-button").click();
-  await page.locator("form button[type=submit]").click();
+  await page.getByRole("button", { name: "Reset filters" }).click();
+  await expect(page.locator(".applied")).toHaveCount(0);
   await page.getByTitle("Sources", { exact: true }).click();
   await expect(page.locator("a[download]")).toHaveAttribute(
     "href",
@@ -179,6 +180,11 @@ test("settlement records, former sites and research leads", async ({
   await expect(page.locator(".result")).toHaveCount(1);
   await page.locator(".result").click();
   await expect(page.locator(".detail .eyebrow")).toHaveText("Settlement");
+  const tip = page.locator(".place-tip");
+  await expect(tip).toBeInViewport({ ratio: 1 });
+  const box = await tip.boundingBox();
+  expect(box!.width).toBeGreaterThan(150);
+  expect(box!.height).toBeLessThan(45);
   await expect(page.locator(".detail")).toContainText("14 January 1944");
   await expect(page.locator(".detail ol a")).toHaveCount(2);
   await page.locator(".back").click();
@@ -211,4 +217,115 @@ test("uncertain and multiple change dates", async ({ page }) => {
   await expect(page.locator(".changed")).toContainText("Wiener Außensenate");
   await year("1940");
   await expect(page.locator(".changed")).toHaveText("Verwaltungsgerichtshof");
+});
+
+test("bridge and station have distinct results and readable map labels", async ({
+  page,
+}) => {
+  await page.locator(".search-field input").fill("Friedensbruecke");
+  await expect(page.locator(".result-kind")).toHaveText(["Bridge", "Station"]);
+  await page.locator('[data-id="friedensbruecke"]').click();
+  const tip = page.locator(".place-tip:visible");
+  await expect(tip).toHaveText("Friedensbrücke · Bridge · 1941");
+  await expect(page.locator(".detail ol")).toContainText("1946Friedensbrücke");
+  const station = page.getByRole("button", {
+    name: "Friedensbrücke · Station",
+    exact: true,
+  });
+  await station.hover();
+  await expect(tip).toHaveText("Friedensbrücke · Station · 1941");
+  await station.click();
+  await expect(page.locator(".detail ol")).toContainText("1945Friedensbrücke");
+  await page.mouse.move(1, 1);
+  await page.getByText("DE", { exact: true }).click();
+  await expect(page.locator(".selected")).toHaveAttribute(
+    "aria-label",
+    "Friedensbrücke · Station",
+  );
+  await page.locator(".back").click();
+  await expect(page.locator(".result-kind")).toHaveText(["Brücke", "Station"]);
+});
+
+test("restoration compares exact prior names and keeps later renamings separate", async ({
+  page,
+}) => {
+  const outcome = (name: string) =>
+    page.getByRole("button", { name, exact: true });
+  const result = (id: string) => page.locator('[data-id="' + id + '"]');
+  await outcome("Not restored").click();
+  await expect(page).toHaveURL(/restoration=not-restored/);
+  await expect(result("rooseveltplatz")).toHaveCount(1);
+  await expect(result("rilkeplatz")).toHaveCount(0);
+  await expect(result("friedplatz")).toHaveCount(1);
+  await page.getByLabel("Name unchanged since Nazi rule").check();
+  await expect(result("philharmonikerstrasse")).toHaveCount(1);
+  await expect(result("rooseveltplatz")).toHaveCount(0);
+  await expect(result("friedplatz")).toHaveCount(0);
+  await expect(result("verwaltungsgerichtshof")).toHaveCount(0);
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(page.locator(".refine input")).toBeChecked();
+  await outcome("Restored").click();
+  await expect(result("mahlerstrasse")).toHaveCount(1);
+  await expect(result("rilkeplatz")).toHaveCount(1);
+  await page.getByLabel("Renamed again").check();
+  await expect(result("mahlerstrasse")).toHaveCount(0);
+  await expect(result("rilkeplatz")).toHaveCount(1);
+  await result("rilkeplatz").click();
+  await expect(page.locator(".detail ol")).toContainText("1945Suttnerplatz");
+  await page.locator(".back").click();
+  await expect(page.locator(".refine input")).toBeChecked();
+  await expect(page).toHaveURL(/restoration=changed-again/);
+});
+
+test("mobile inline filters update map and list and persist in links", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.getByRole("button", { name: "Not restored" }).click();
+  await page.locator(".filter").click();
+  await page.locator('select[name="year"]').selectOption("1938");
+  await page.locator('select[name="site"]').selectOption("former");
+  await page.locator('select[name="profile"]').selectOption("portrait");
+  await expect(page.locator(".mobile-count")).toHaveText("1 place");
+  await expect(page.locator("dialog")).toHaveCount(0);
+  const marker = page.locator(".place-pin");
+  await expect(marker).toBeInViewport({ ratio: 1 });
+  const markerAboveTimeline = async () => {
+    const pin = await marker.boundingBox();
+    const timeline = await page.locator(".timeline").boundingBox();
+    return !!pin && !!timeline && pin.y + pin.height < timeline.y;
+  };
+  await expect.poll(markerAboveTimeline).toBe(true);
+  await page.locator(".filter").click();
+  await expect.poll(markerAboveTimeline).toBe(true);
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(page.locator(".mobile-count")).toHaveText("1 place");
+  await page.locator(".mobile-count").click();
+  await expect(page.locator(".result")).toContainText("Friedplatz");
+  await page
+    .locator(".applied button")
+    .filter({ hasText: "With portrait" })
+    .click();
+  await expect(page.locator(".result")).toHaveCount(3);
+  await page.getByText("DE", { exact: true }).click();
+  await expect(page.locator(".outcomes [aria-pressed=true]")).toHaveText(
+    "Nicht rückbenannt",
+  );
+  await page.locator(".reset-filters").click();
+  await expect(page.locator(".result").first()).toContainText("Rathausplatz");
+  await expect(page).toHaveURL(/\?lang=de$/);
+  await page.locator(".search-field input").fill("Reichshochschule");
+  await page.locator('[data-id="angewandte"]').click();
+  const tip = page.locator(".place-tip");
+  await expect(tip).toBeInViewport({ ratio: 1 });
+  const box = await tip.boundingBox();
+  expect(box!.width).toBeLessThanOrEqual(310);
+  expect(box!.height).toBeLessThan(90);
+  await page.locator(".back").click();
+  await page.locator(".show-map").click();
+  await page.locator(".outcomes button").last().click();
+  await page.getByTitle("Filter löschen").click();
+  await expect(page.locator(".mobile-count")).toHaveText("1 Ort");
+  await expect(page).toHaveURL(/q=Reichshochschule/);
+  await expect(page).not.toHaveURL(/restoration=/);
 });
