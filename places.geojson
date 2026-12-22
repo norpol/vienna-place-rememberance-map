@@ -6701,8 +6701,8 @@
           }
         ],
         "note": {
-          "en": "The square in Süßenbrunn took the name of Herbert Rudiger. Little is known about the namesake. The current name dates to 1959.",
-          "de": "Der Platz in Süßenbrunn erhielt den Namen Herbert Rudigers. Über den Namensgeber ist wenig bekannt. Der aktuelle Name stammt von 1959."
+          "en": "Vienna’s municipal lexicon gives the name as Herbert-Rudiger-Platz. Little is known about Herbert Rudiger. On 14 May 1947 the city announced the change from Herbert-Rüdiger-Platz to Süßenbrunn-Hauptplatz. The lexicon records the latter as Süßenbrunner Hauptplatz. The shorter name dates to 1959.",
+          "de": "Das Wiener Stadtlexikon verzeichnet den Platz als Herbert-Rudiger-Platz. Über Herbert Rudiger ist wenig bekannt. Am 14. Mai 1947 meldete die Stadt die Umbenennung von Herbert-Rüdiger-Platz in Süßenbrunn-Hauptplatz. Das Stadtlexikon führt den neuen Namen als Süßenbrunner Hauptplatz. Die kürzere Form stammt von 1959."
         },
         "sources": [
           {
@@ -6716,9 +6716,17 @@
           {
             "title": "Hauptplatz (22)",
             "url": "https://www.geschichtewiki.wien.gv.at/Hauptplatz_(22)"
+          },
+          {
+            "title": "Stadt Wien · Rathaus-Korrespondenz · 14.5.1947",
+            "url": "https://presse.wien.gv.at/historische-rk/1947/-/asset_publisher/wlyuW1CMwd9x/content/mai-1947?inheritRedirect=true&redirect=%2Fweb%2Fpresse%2Fhistorische-rk%2F1947"
           }
         ],
-        "incorporationUnclear": true
+        "incorporationUnclear": true,
+        "aliases": [
+          "Herbert-Rüdiger-Platz",
+          "Süßenbrunn-Hauptplatz"
+        ]
       }
     },
     {
@@ -10630,8 +10638,8 @@
           }
         ],
         "note": {
-          "en": "The street had commemorated Klabund. In 1938, the city chose Adolf Martin Pleischl as its new namesake.",
-          "de": "Die Gasse erinnerte zuvor an Klabund. Im Jahr 1938 wurde sie nach Adolf Martin Pleischl benannt."
+          "en": "On 27 December 1938 Vienna replaced the dedication to the writer Klabund with one to the chemist Adolf Martin Pleischl. On 15 April 1947 it restored the name Klabundgasse in Döbling. In 1949 a different street in Simmering became Pleischlgasse.",
+          "de": "Am 27. Dezember 1938 ersetzte die Stadt die Widmung an den Schriftsteller Klabund durch eine an den Chemiker Adolf Martin Pleischl. Am 15. April 1947 erhielt die Gasse in Döbling den Namen Klabundgasse zurück. 1949 erhielt eine andere Gasse in Simmering den Namen Pleischlgasse."
         },
         "sources": [
           {
@@ -10649,6 +10657,10 @@
           {
             "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+          },
+          {
+            "title": "Pleischlgasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Pleischlgasse"
           }
         ],
         "campaigns": [
@@ -10656,6 +10668,9 @@
             "id": "april-1947",
             "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
+        ],
+        "relatedPlaces": [
+          "pleischlgasse"
         ]
       }
     },
@@ -12321,8 +12336,8 @@
           }
         ],
         "note": {
-          "en": "The street name Jedlersdorfer Straße dates to 1901 and preserves the place name Großjedlersdorf. On 28 September 1941 it was extended to include Scheunenstraße and the former Stammersdorfer Straße. The pin marks the latter section.",
-          "de": "Der Straßenname Jedlersdorfer Straße bewahrt seit 1901 den Ortsnamen Großjedlersdorf. Am 28. September 1941 wurde er auf die Scheunenstraße und die bisherige Stammersdorfer Straße ausgedehnt. Die Markierung bezeichnet den zuletzt genannten Abschnitt."
+          "en": "The street name Jedlersdorfer Straße dates to 1901 and preserves the place name Großjedlersdorf. On 28 September 1941 it was extended to include Scheunenstraße and the former Stammersdorfer Straße. The map shows part of that last section.",
+          "de": "Der Straßenname Jedlersdorfer Straße bewahrt seit 1901 den Ortsnamen Großjedlersdorf. Am 28. September 1941 wurde er auf die Scheunenstraße und die bisherige Stammersdorfer Straße ausgedehnt. Die Karte zeigt einen Teil des zuletzt genannten Abschnitts."
         },
         "sources": [
           {
@@ -15865,8 +15880,8 @@
           }
         ],
         "note": {
-          "en": "The museum occupied Palais Mollard at Herrengasse 9 when it was renamed on 1 October 1938. The old name returned after the war. The marker shows the Vienna site, which closed in 1996 when the museum moved to St. Pölten.",
-          "de": "Bei der Umbenennung am 1. Oktober 1938 befand sich das Museum im Palais Mollard in der Herrengasse 9. Nach dem Krieg kehrte der alte Name zurück. Der Punkt zeigt den Wiener Standort, der 1996 mit der Übersiedlung nach St. Pölten schloss."
+          "en": "The museum occupied Palais Mollard at Herrengasse 9 when it was renamed on 1 October 1938. The old name returned after the war. The outline shows the Vienna site, which closed in 1996 when the museum moved to St. Pölten.",
+          "de": "Bei der Umbenennung am 1. Oktober 1938 befand sich das Museum im Palais Mollard in der Herrengasse 9. Nach dem Krieg kehrte der alte Name zurück. Der Umriss zeigt den Wiener Standort, der 1996 mit der Übersiedlung nach St. Pölten schloss."
         },
         "sources": [
           {
@@ -16053,8 +16068,8 @@
           }
         ],
         "note": {
-          "en": "The city’s academy trained women for social work. Renamed in 1938 and made a public school in 1939, it reported to the health authority. This point marks the wartime site at Straßergasse 34. Teaching resumed elsewhere in November 1945.",
-          "de": "Die städtische Akademie bildete Fürsorgerinnen aus. Nach der Umbenennung 1938 wurde sie 1939 zur öffentlichen Schule und unterstand dem Gesundheitsamt. Der Punkt zeigt den damaligen Standort Straßergasse 34. Im November 1945 begann der Unterricht an einem anderen Ort."
+          "en": "The city’s academy trained women for social work. Renamed in 1938 and made a public school in 1939, it reported to the health authority. The outline marks the wartime site at Straßergasse 34. Teaching resumed elsewhere in November 1945.",
+          "de": "Die städtische Akademie bildete Fürsorgerinnen aus. Nach der Umbenennung 1938 wurde sie 1939 zur öffentlichen Schule und unterstand dem Gesundheitsamt. Der Umriss zeigt den damaligen Standort Straßergasse 34. Im November 1945 begann der Unterricht an einem anderen Ort."
         },
         "sources": [
           {
@@ -16487,6 +16502,672 @@
         ],
         "aliases": [
           "Karl Penka"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.299197,
+          48.234749
+        ]
+      },
+      "properties": {
+        "id": "werfelstrasse",
+        "municipality": "Wien",
+        "districts": [
+          17
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Iglauer Straße",
+            "year": 1939,
+            "source": "https://www.geschichtewiki.wien.gv.at/Iglauer_Stra%C3%9Fe_(17)"
+          },
+          {
+            "name": "Werfelstraße",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/Werfelstra%C3%9Fe"
+          }
+        ],
+        "note": {
+          "en": "In 1939 Vienna named this street in Dornbach after Iglau, the German name for Jihlava in Moravia. The town was the centre of a German-speaking enclave. On 15 February 1949 the city announced the change to Werfelstraße. The proposed street sign honoured Franz Werfel as a pioneer of Expressionist poetry.",
+          "de": "1939 erhielt diese Straße in Dornbach den Namen Iglauer Straße. Iglau, auf Tschechisch Jihlava, war das Zentrum einer deutschen Sprachinsel in Mähren. Am 15. Februar 1949 gab die Stadt die Umbenennung in Werfelstraße bekannt. Die vorgesehene Erläuterungstafel würdigte Franz Werfel als Wegbereiter der expressionistischen Lyrik."
+        },
+        "sources": [
+          {
+            "title": "Iglauer Straße (17)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Iglauer_Stra%C3%9Fe_(17)"
+          },
+          {
+            "title": "Werfelstraße",
+            "url": "https://www.geschichtewiki.wien.gv.at/Werfelstra%C3%9Fe"
+          },
+          {
+            "title": "Österreichisches Musiklexikon · Iglau",
+            "url": "https://musiklexikon.ac.at/ml/musik_I/Iglau.xml"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Hernals",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Hernals"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 152",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Iglauer_Stra%C3%9Fe_(17)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+          }
+        ],
+        "aliases": [
+          "Dornbach",
+          "Jihlava"
+        ],
+        "people": [
+          {
+            "name": "Franz Werfel",
+            "years": "1890–1945",
+            "forName": "Werfelstraße",
+            "bio": {
+              "en": "Born in Prague, Werfel lived in Vienna and wrote poetry, plays and novels. He was on Capri when German troops entered Austria in March 1938. He went into exile in France and reached the United States in 1940. There he wrote the novel “The Song of Bernadette”.",
+              "de": "Der in Prag geborene Lyriker, Dramatiker und Romancier lebte viele Jahre in Wien. Als deutsche Truppen im März 1938 in Österreich einmarschierten, war er auf Capri. Über Frankreich gelangte er 1940 ins amerikanische Exil. Dort schrieb er den Roman „Das Lied der Bernadette“."
+            },
+            "sources": [
+              {
+                "title": "Franz Werfel",
+                "url": "https://www.geschichtewiki.wien.gv.at/Franz_Werfel"
+              },
+              {
+                "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 152",
+                "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.279778,
+          48.182969
+        ]
+      },
+      "properties": {
+        "id": "kaethe-leichter-gasse",
+        "municipality": "Wien",
+        "districts": [
+          13
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Horngasse",
+            "year": 1943,
+            "source": "https://www.geschichtewiki.wien.gv.at/Horngasse_(13)"
+          },
+          {
+            "name": "Käthe-Leichter-Gasse",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/K%C3%A4the-Leichter-Gasse"
+          }
+        ],
+        "note": {
+          "en": "On 3 December 1943 Vienna named this street in Ober-St.-Veit after the composer Kamillo Horn. On 15 February 1949 the city’s culture committee renamed it for Käthe Leichter. The proposed street sign recalled her work for the Social Democratic Party and the Vienna Chamber of Labour.",
+          "de": "Am 3. Dezember 1943 benannte Wien diese Gasse in Ober-St.-Veit nach dem Komponisten Kamillo Horn. Am 15. Februar 1949 gab ihr der Gemeinderatsausschuss für Kultur den Namen Käthe-Leichter-Gasse. Die vorgesehene Erläuterungstafel erinnerte an Leichters Arbeit für die Sozialdemokratische Partei und die Wiener Arbeiterkammer."
+        },
+        "sources": [
+          {
+            "title": "Horngasse (13)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Horngasse_(13)"
+          },
+          {
+            "title": "Käthe-Leichter-Gasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/K%C3%A4the-Leichter-Gasse"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Hietzing",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Hietzing"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Horngasse_(13)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          }
+        ],
+        "aliases": [
+          "Ober-St.-Veit",
+          "Camillo Andreas Horn",
+          "Camillo Horn",
+          "Käthe Pick"
+        ],
+        "people": [
+          {
+            "name": "Kamillo Horn",
+            "years": "1860–1941",
+            "forName": "Horngasse",
+            "bio": {
+              "en": "Horn, also known as Camillo Andreas Horn, studied with Anton Bruckner and taught music theory in Vienna. A German nationalist, he never joined the Nazi Party. On 28 December 1940 the city awarded him its ring of honour.",
+              "de": "Kamillo Horn, auch Camillo Andreas Horn, war Schüler Anton Bruckners und lehrte in Wien Musiktheorie. Er war deutschnational gesinnt und gehörte der NSDAP nie an. Am 28. Dezember 1940 erhielt er den Ehrenring der Stadt Wien."
+            },
+            "sources": [
+              {
+                "title": "Kamillo Horn",
+                "url": "https://www.geschichtewiki.wien.gv.at/Kamillo_Horn"
+              },
+              {
+                "title": "Österreichisches Musiklexikon · Camillo Horn",
+                "url": "https://musiklexikon.ac.at/ml/musik_H/Horn_Camillo.xml"
+              }
+            ]
+          },
+          {
+            "name": "Käthe Leichter",
+            "years": "1895–1942",
+            "forName": "Käthe-Leichter-Gasse",
+            "bio": {
+              "en": "In 1925 social scientist and trade unionist Käthe Leichter set up the women’s department of the Vienna Chamber of Labour. Her study “So leben wir …” documented the lives of 1,320 women factory workers. The Gestapo arrested her in 1938. The Nazis deported her to Ravensbrück concentration camp in 1940 and murdered her at Bernburg in March 1942.",
+              "de": "Die Sozialwissenschaftlerin und Gewerkschafterin Käthe Leichter baute ab 1925 das Frauenreferat der Wiener Arbeiterkammer auf. Für ihre Studie „So leben wir …“ berichteten 1.320 Industriearbeiterinnen aus ihrem Alltag. Die Gestapo verhaftete Leichter 1938. Die Nationalsozialisten deportierten sie 1940 ins KZ Ravensbrück und ermordeten sie im März 1942 in Bernburg an der Saale."
+            },
+            "sources": [
+              {
+                "title": "Käthe Leichter",
+                "url": "https://www.geschichtewiki.wien.gv.at/K%C3%A4the_Leichter"
+              },
+              {
+                "title": "DÖW · Käthe Leichter",
+                "url": "https://www.doew.at/erinnern/biographien/spurensuche/kaethe-leichter-1895-1942"
+              },
+              {
+                "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+                "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.378331,
+          48.275876
+        ]
+      },
+      "properties": {
+        "id": "moerthgasse",
+        "municipality": "Wien",
+        "districts": [
+          21
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Kroygasse",
+            "year": 1940,
+            "source": "https://www.geschichtewiki.wien.gv.at/Kroygasse_(21)"
+          },
+          {
+            "name": "Mörthgasse",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/M%C3%B6rthgasse"
+          }
+        ],
+        "note": {
+          "en": "This street in Schwarzlackenau received the name Kroygasse on 27 July 1940. The municipal lexicon suggests Friedrich Kroy, a member of the Nazi German Labour Front, as a possible namesake. Its Kroygasse infobox reverses the sequence. The article text and the announcement of 15 February 1949 agree that Kroygasse came first. The bulletin spells the new name “Mörtgasse”.",
+          "de": "Am 27. Juli 1940 erhielt diese Gasse in der Schwarzlackenau den Namen Kroygasse. Das Stadtlexikon nennt Friedrich Kroy, Mitglied der nationalsozialistischen Deutschen Arbeitsfront, als möglichen Namensgeber. Die Infobox zur Kroygasse kehrt die Reihenfolge um. Der Artikeltext und die Mitteilung vom 15. Februar 1949 belegen, dass die Gasse zuerst Kroygasse hieß. Die Mitteilung schreibt den neuen Namen „Mörtgasse“."
+        },
+        "sources": [
+          {
+            "title": "Kroygasse (21)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Kroygasse_(21)"
+          },
+          {
+            "title": "Mörthgasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/M%C3%B6rthgasse"
+          },
+          {
+            "title": "Straßen, Gassen und Plätze von Wien · 1950, Kroygasse",
+            "url": "https://www.findbuch.at/files/content/adressbuecher/1950_repoe_ksk/12__Strassen%2C_Gassen_und_Plaetze_von_Wien.pdf#page=22"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Floridsdorf",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Floridsdorf"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 154",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153434"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Kroygasse_(21)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153434"
+          }
+        ],
+        "aliases": [
+          "Schwarzlackenau",
+          "Friedrich Kroy",
+          "Mörtgasse",
+          "Johann Mört",
+          "Austro-Fiat"
+        ],
+        "people": [
+          {
+            "name": "Johann Mörth",
+            "years": "1901–1943",
+            "forName": "Mörthgasse",
+            "bio": {
+              "en": "The mechanic Johann Mörth joined the Social Democratic Workers’ Party in 1918 and later took part in the resistance group at Austro-Fiat. The Nazis executed him at Vienna’s Regional Court on 13 April 1943. The bulletin lists “Johann Mört” with the dates 1911–1945. The city’s street entry gives 1911–1943. The city biography and the Documentation Centre of Austrian Resistance both record 1901–1943.",
+              "de": "Der Autoschlosser Johann Mörth trat 1918 der Sozialdemokratischen Arbeiterpartei bei und gehörte später der Widerstandsgruppe im Werk Austro-Fiat an. Die Nationalsozialisten richteten ihn am 13. April 1943 im Wiener Landesgericht hin. Die Mitteilung von 1949 nennt „Johann Mört“ mit den Lebensdaten 1911–1945. Im Straßenartikel des Stadtlexikons steht 1911–1943. Die städtische Biografie und das Dokumentationsarchiv des österreichischen Widerstandes belegen 1901–1943."
+            },
+            "sources": [
+              {
+                "title": "Johann Mörth (Widerstandskämpfer)",
+                "url": "https://www.geschichtewiki.wien.gv.at/Johann_M%C3%B6rth_(Widerstandsk%C3%A4mpfer)"
+              },
+              {
+                "title": "DÖW · Johann Mörth",
+                "url": "https://www.doew.at/cms/download/cnioj/4761_M_030_moerth_johann.pdf"
+              },
+              {
+                "title": "Das Rote Wien · Johann Mörth",
+                "url": "https://dasrotewien.at/seite/moerth-johann"
+              },
+              {
+                "title": "Mörthgasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/M%C3%B6rthgasse"
+              },
+              {
+                "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 154",
+                "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153434"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.321233,
+          48.157389
+        ]
+      },
+      "properties": {
+        "id": "danilovatzgasse",
+        "municipality": "Wien",
+        "districts": [
+          12
+        ],
+        "kind": "street",
+        "history": [
+          {
+            "name": "Wintergasse",
+            "year": null,
+            "source": "https://www.geschichtewiki.wien.gv.at/Wintergasse_(12)"
+          },
+          {
+            "name": "Josef-Winter-Gasse",
+            "year": 1942,
+            "source": "https://www.geschichtewiki.wien.gv.at/Josef-Winter-Gasse_(12)"
+          },
+          {
+            "name": "Danilovatzgasse",
+            "year": 1955,
+            "source": "https://www.geschichtewiki.wien.gv.at/Danilovatzgasse"
+          }
+        ],
+        "note": {
+          "en": "On 2 September 1942 the street in Altmannsdorf became Josef-Winter-Gasse. The municipal lexicon records Wintergasse as its earlier name. Whether the shorter name was official remains unclear. On 8 June 1955 Vienna named the street after Josef Danilowatz. The street name uses a v where the artist wrote a w. The city closed the northern section on 10 December 1973. Today the street spans districts 12 and 23.",
+          "de": "Am 2. September 1942 erhielt die Gasse in Altmannsdorf den Namen Josef-Winter-Gasse. Das Stadtlexikon nennt als früheren Namen Wintergasse. Ob diese Kurzform amtlich war, bleibt offen. Am 8. Juni 1955 benannte die Stadt die Gasse nach Josef Danilowatz. Im Straßennamen steht ein v, im Familiennamen ein w. Am 10. Dezember 1973 ließ die Stadt den nördlichen Abschnitt auf. Heute verläuft die Gasse im 12. und 23. Bezirk."
+        },
+        "sources": [
+          {
+            "title": "Wintergasse (12)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Wintergasse_(12)"
+          },
+          {
+            "title": "Josef-Winter-Gasse (12)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Josef-Winter-Gasse_(12)"
+          },
+          {
+            "title": "Danilovatzgasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Danilovatzgasse"
+          },
+          {
+            "title": "Straßen, Gassen und Plätze von Wien 1950 · Findbuch",
+            "url": "https://www.findbuch.at/files/content/adressbuecher/1950_repoe_ksk/12__Strassen%2C_Gassen_und_Plaetze_von_Wien.pdf#page=19"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Meidling",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Meidling"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Liesing",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Liesing"
+          }
+        ],
+        "aliases": [
+          "Altmannsdorf",
+          "Danilowatzgasse"
+        ],
+        "people": [
+          {
+            "name": "Josef Winter",
+            "years": "1812–1894",
+            "forName": "Josef-Winter-Gasse",
+            "bio": {
+              "en": "Winter served as mayor of Altmannsdorf from 1864 to 1889. The 1942 street name included his first name.",
+              "de": "Winter war von 1864 bis 1889 Bürgermeister von Altmannsdorf. Der Straßenname von 1942 enthielt auch seinen Vornamen."
+            },
+            "sources": [
+              {
+                "title": "Wintergasse (12)",
+                "url": "https://www.geschichtewiki.wien.gv.at/Wintergasse_(12)"
+              }
+            ]
+          },
+          {
+            "name": "Josef Danilowatz",
+            "years": "1877–1945",
+            "forName": "Danilovatzgasse",
+            "bio": {
+              "en": "The Viennese painter drew caricatures for the weekly Die Muskete. He grew up near Franz-Josefs-Bahnhof and later illustrated Märklin catalogues with images of locomotives.",
+              "de": "Der Wiener Maler zeichnete Karikaturen für die Wochenzeitschrift „Die Muskete“. Er wuchs nahe dem Franz-Josefs-Bahnhof auf und illustrierte später Märklin-Kataloge mit Lokomotiven."
+            },
+            "sources": [
+              {
+                "title": "Josef Danilowatz",
+                "url": "https://www.geschichtewiki.wien.gv.at/Josef_Danilowatz"
+              },
+              {
+                "title": "Danilovatzgasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Danilovatzgasse"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.347392,
+          48.241669
+        ]
+      },
+      "properties": {
+        "id": "kuhngasse",
+        "municipality": "Wien",
+        "districts": [
+          19
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Poestiongasse",
+            "year": 1938,
+            "source": "https://www.geschichtewiki.wien.gv.at/Poestiongasse_(19)"
+          },
+          {
+            "name": "Kuhngasse",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/Kuhngasse"
+          }
+        ],
+        "note": {
+          "en": "Vienna dates Poestiongasse in Oberdöbling to 4 September 1938. The Döbling directory gives conflicting accounts, including a return to Kuhngasse in 1947. We follow the municipal history and the announcement of 15 February 1949. It spells the old name “Pöstiongasse” and gives no reason for the change to Kuhngasse. On 23 September 1953 Vienna gave the name Poestiongasse to a different street in Rothneusiedl, district 10.",
+          "de": "Die Stadt datiert die Benennung der Poestiongasse in Oberdöbling auf den 4. September 1938. Das Döblinger Straßenverzeichnis macht widersprüchliche Angaben und nennt an einer Stelle eine Rückbenennung in Kuhngasse 1947. Wir folgen dem Stadtlexikon und der Mitteilung vom 15. Februar 1949. Sie schreibt den früheren Namen „Pöstiongasse“ und nennt keinen Grund für die Umbenennung in Kuhngasse. Am 23. September 1953 erhielt eine andere Gasse in Rothneusiedl im 10. Bezirk den Namen Poestiongasse."
+        },
+        "sources": [
+          {
+            "title": "Poestiongasse (19)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Poestiongasse_(19)"
+          },
+          {
+            "title": "Kuhngasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Kuhngasse"
+          },
+          {
+            "title": "Poestiongasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Poestiongasse"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Döbling",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/D%C3%B6bling"
+          },
+          {
+            "title": "Straßen, Gassen und Plätze von Wien 1950 · Findbuch",
+            "url": "https://www.findbuch.at/files/content/adressbuecher/1950_repoe_ksk/12__Strassen%2C_Gassen_und_Plaetze_von_Wien.pdf#page=23"
+          },
+          {
+            "title": "Döblinger Straßenverzeichnis · Kuhngasse, S. 58",
+            "url": "https://www.wien-doebling.at/data/documents/Strassenverzeichnis-ab-Juni-2014-NEU_3.pdf#page=58"
+          },
+          {
+            "title": "Döblinger Straßenverzeichnis · Poestiongasse, S. 74",
+            "url": "https://www.wien-doebling.at/data/documents/Strassenverzeichnis-ab-Juni-2014-NEU_3.pdf#page=74"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 152",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Poestiongasse_(19)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+          }
+        ],
+        "aliases": [
+          "Oberdöbling",
+          "Pöstiongasse"
+        ],
+        "people": [
+          {
+            "name": "Josef Calasanz Poestion",
+            "years": "1853–1922",
+            "forName": "Poestiongasse",
+            "bio": {
+              "en": "Poestion directed the library of the Austrian Interior Ministry. He translated Old Norse sagas and works of Icelandic, Danish and Norwegian literature into German.",
+              "de": "Poestion leitete die Bibliothek des österreichischen Innenministeriums. Er übersetzte altnordische Sagas und Werke der isländischen, dänischen und norwegischen Literatur ins Deutsche."
+            },
+            "sources": [
+              {
+                "title": "Österreichisches Biographisches Lexikon · Josef Calasanz Poestion",
+                "url": "https://www.biographien.ac.at/oebl/oebl_P/Poestion_Josef-Calasanz_1853_1922.xml"
+              },
+              {
+                "title": "Poestiongasse (19)",
+                "url": "https://www.geschichtewiki.wien.gv.at/Poestiongasse_(19)"
+              }
+            ]
+          },
+          {
+            "name": "Wenzel Kuhn",
+            "years": "1854–1933",
+            "forName": "Kuhngasse",
+            "bio": {
+              "en": "Kuhn was an innkeeper and head of Döbling’s district administration. He served on Vienna’s municipal council and represented the Christian Social Party in the Imperial Council.",
+              "de": "Der Gastwirt Wenzel Kuhn war Bezirksvorsteher von Döbling. Er gehörte dem Wiener Gemeinderat an und vertrat die Christlichsoziale Partei im Reichsrat."
+            },
+            "sources": [
+              {
+                "title": "Parlament Österreich · Wenzel Kuhn",
+                "url": "https://www.parlament.gv.at/person/997"
+              },
+              {
+                "title": "Kuhngasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Kuhngasse"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.421314,
+          48.167361
+        ]
+      },
+      "properties": {
+        "id": "pleischlgasse",
+        "municipality": "Wien",
+        "districts": [
+          11
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Julius-Eckel-Gasse",
+            "year": 1940,
+            "source": "https://www.geschichtewiki.wien.gv.at/Julius-Eckel-Gasse_(11)"
+          },
+          {
+            "name": "Pleischlgasse",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/Pleischlgasse"
+          }
+        ],
+        "note": {
+          "en": "Vienna named this street in Simmering in 1940. The Austrian chefs’ association identifies its former president Julius Eckel as the namesake. The municipal street entry gives only his name. On 15 February 1949 the city announced the new name Pleischlgasse. This transferred the dedication to the chemist Adolf Martin Pleischl from Döbling, where Klabundgasse had regained its name in 1947.",
+          "de": "Die Gasse in Simmering erhielt 1940 den Namen Julius-Eckel-Gasse. Der Verband der Köche Österreichs nennt seinen früheren Präsidenten als Namensgeber. Der Straßeneintrag der Stadt gibt nur den Namen Julius Eckel an. Am 15. Februar 1949 meldete die Stadt die Umbenennung in Pleischlgasse. Damit ehrte sie erneut den Chemiker Adolf Martin Pleischl. Die frühere Pleischlgasse in Döbling hieß seit 1947 wieder Klabundgasse."
+        },
+        "sources": [
+          {
+            "title": "Julius-Eckel-Gasse (11)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Julius-Eckel-Gasse_(11)"
+          },
+          {
+            "title": "Pleischlgasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Pleischlgasse"
+          },
+          {
+            "title": "Pleischlgasse (19)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Pleischlgasse_(19)"
+          },
+          {
+            "title": "Klabundgasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Klabundgasse"
+          },
+          {
+            "title": "Wikipedia · Straßennamen von Wien · Simmering",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien/Simmering"
+          },
+          {
+            "title": "Straßen, Gassen und Plätze von Wien 1950 · Findbuch",
+            "url": "https://www.findbuch.at/files/content/adressbuecher/1950_repoe_ksk/12__Strassen%2C_Gassen_und_Plaetze_von_Wien.pdf#page=32"
+          },
+          {
+            "title": "Verband der Köche Österreichs · Julius Eckel",
+            "url": "https://vko.at/praesidenten-des-vkoe/"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+            "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Julius-Eckel-Gasse_(11)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          }
+        ],
+        "aliases": [
+          "Julius Eckel-Gasse"
+        ],
+        "people": [
+          {
+            "name": "Adolf Martin Pleischl",
+            "years": "1787–1867",
+            "forName": "Pleischlgasse",
+            "bio": {
+              "en": "Pleischl taught chemistry in Prague and Vienna. He developed a lead-free enamel and in 1846 set up a factory in Vienna’s Zieglergasse to make enamelled metalware.",
+              "de": "Pleischl lehrte Chemie in Prag und Wien. Er entwickelte ein bleifreies Email und gründete 1846 in der Wiener Zieglergasse eine Fabrik für emaillierte Blechwaren."
+            },
+            "sources": [
+              {
+                "title": "Adolf Martin Pleischl",
+                "url": "https://www.geschichtewiki.wien.gv.at/Adolf_Martin_Pleischl"
+              },
+              {
+                "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+                "url": "https://digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+              }
+            ]
+          }
+        ],
+        "relatedPlaces": [
+          "klabundgasse"
         ]
       }
     }
