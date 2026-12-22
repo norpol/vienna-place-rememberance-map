@@ -66,6 +66,10 @@
           {
             "title": "Wien Museum · Rathausplatz",
             "url": "https://sammlung.wienmuseum.at/suche/?iconclasses=1309470"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ],
         "photo": {
@@ -83,6 +87,16 @@
             "year": 1907,
             "name": "Dr.-Karl-Lueger-Platz",
             "source": "https://www.geschichtewiki.wien.gv.at/Dr.-Karl-Lueger-Platz_(1)"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "hitler",
+            "source": "https://www.geschichtewiki.wien.gv.at/Adolf-Hitler-Platz_(1)"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ]
       }
@@ -264,6 +278,10 @@
           {
             "title": "Dr.-Ignaz-Seipel-Ring (1, 1945-1949)",
             "url": "https://www.geschichtewiki.wien.gv.at/Dr.-Ignaz-Seipel-Ring_(1,_1945-1949)"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ],
         "photo": {
@@ -303,6 +321,12 @@
               "url": "https://commons.wikimedia.org/wiki/File:Wenzl_Weis_-_Ignaz_Seipel.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ]
       }
@@ -368,6 +392,14 @@
           {
             "title": "Wien Museum · Leopoldstädter Tempel",
             "url": "https://sammlung.wienmuseum.at/suche/?iconclasses=1074476"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ],
         "alternateYear": 1939,
@@ -375,7 +407,82 @@
           "credit": "Leopoldstädter Tempel · 1904",
           "url": "https://commons.wikimedia.org/wiki/File:Wien._Israelitischer_Tempel_II._Tempelgasse.jpg",
           "license": "Public domain"
-        }
+        },
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
+          }
+        ],
+        "heritage": {
+          "en": "Tempelgasse took its name from the Leopoldstädter Tempel. The Jewish community recovered the building at number 7 in 1948 and opened a home for Jewish displaced persons.",
+          "de": "Die Tempelgasse erinnert an den Leopoldstädter Tempel. 1948 erhielt die Israelitische Kultusgemeinde das Gebäude auf Nummer 7 zurück und richtete dort ein Heim für jüdische Displaced Persons ein.",
+          "sources": [
+            {
+              "title": "Tempelgasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Tempelgasse"
+            },
+            {
+              "title": "Leopoldstädter Tempel",
+              "url": "https://www.geschichtewiki.wien.gv.at/Leopoldst%C3%A4dter_Tempel"
+            }
+          ]
+        },
+        "landmarks": [
+          {
+            "title": "Lichtzeichen · Leopoldstädter Tempel",
+            "kind": "memorial",
+            "coordinates": [
+              16.384988,
+              48.213947
+            ],
+            "en": "This light installation marks the synagogue destroyed in November 1938. Four stelae nearby recall its façade.",
+            "de": "Das Lichtzeichen markiert den Ort der im November 1938 zerstörten Synagoge. Vier Stelen in der Nähe erinnern an ihre Fassade.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/9278569228"
+              },
+              {
+                "title": "Lichtzeichen Wien · Tempelgasse",
+                "url": "https://www.lichtzeichen.wien/1.html"
+              },
+              {
+                "title": "Tempelgasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Tempelgasse"
+              }
+            ]
+          },
+          {
+            "title": "Tempelgasse 3",
+            "kind": "building",
+            "coordinates": [
+              16.385218,
+              48.214094
+            ],
+            "en": "A surviving side wing of the Leopoldstädter Tempel is protected as a historic building.",
+            "de": "Ein erhaltener Seitenflügel des Leopoldstädter Tempels steht unter Denkmalschutz.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/way/97667557"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 4500",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/Leopoldstadt#Q695454"
+              },
+              {
+                "title": "Wikimedia Commons · Tempelgasse 3",
+                "url": "https://commons.wikimedia.org/wiki/Category:Leopoldst%C3%A4dter_Tempel"
+              }
+            ],
+            "bda": 4500
+          }
+        ]
       }
     },
     {
@@ -607,6 +714,10 @@
           {
             "title": "Wien Museum · Mahlerstraße",
             "url": "https://sammlung.wienmuseum.at/suche/?iconclasses=1336496"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
           }
         ],
         "earlier": [
@@ -641,6 +752,44 @@
               "url": "https://commons.wikimedia.org/wiki/File:Gustav-Mahler-Kohut.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          }
+        ],
+        "heritage": {
+          "en": "Gustav Mahler grew up in a Jewish innkeeping family. He converted to Catholicism in 1897, the year he joined the Vienna Court Opera.",
+          "de": "Gustav Mahler wuchs in einer jüdischen Gastwirtfamilie auf. 1897, im Jahr seines Eintritts in die Wiener Hofoper, trat er zum Katholizismus über.",
+          "sources": [
+            {
+              "title": "Gustav Mahler",
+              "url": "https://www.geschichtewiki.wien.gv.at/Gustav_Mahler"
+            }
+          ]
+        },
+        "landmarks": [
+          {
+            "title": "Gustav Mahler",
+            "kind": "memorial",
+            "coordinates": [
+              16.34736,
+              48.216242
+            ],
+            "en": "A plaque marks the house where Mahler died on 18 May 1911.",
+            "de": "Eine Tafel erinnert an das Haus, in dem Mahler am 18. Mai 1911 starb.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/13112824241"
+              },
+              {
+                "title": "Gustav Mahler",
+                "url": "https://www.geschichtewiki.wien.gv.at/Gustav_Mahler"
+              }
+            ]
           }
         ]
       }
@@ -710,6 +859,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1940 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/256406"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ],
         "earlier": [
@@ -746,7 +903,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
+          }
+        ],
+        "heritage": {
+          "en": "Heinrich Heine’s father Samson was a Jewish merchant. His mother’s family included Jewish doctors, bankers and scholars.",
+          "de": "Heinrich Heines Vater Samson war jüdischer Kaufmann. Zur Familie seiner Mutter gehörten jüdische Ärzte, Bankiers und Gelehrte.",
+          "sources": [
+            {
+              "title": "Heinrich Heine",
+              "url": "https://www.geschichtewiki.wien.gv.at/Heinrich_Heine"
+            }
+          ]
+        }
       }
     },
     {
@@ -848,6 +1025,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
           }
         ],
         "people": [
@@ -872,6 +1053,81 @@
               "license": "CC BY 3.0 at",
               "licenseUrl": "https://creativecommons.org/licenses/by/3.0/at/deed.en"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          }
+        ],
+        "heritage": {
+          "en": "Franziska von Wertheimstein’s maternal grandfather Philipp Gomperz headed the Jewish community in Brno. She left her family’s park to Vienna for public use.",
+          "de": "Franziska von Wertheimsteins Großvater mütterlicherseits Philipp Gomperz war Vorstand der Brünner Kultusgemeinde. Sie vermachte den Familienpark der Stadt Wien zur öffentlichen Nutzung.",
+          "sources": [
+            {
+              "title": "Josephine von Wertheimstein",
+              "url": "https://www.geschichtewiki.wien.gv.at/Josephine_von_Wertheimstein"
+            },
+            {
+              "title": "Franziska von Wertheimstein",
+              "url": "https://www.geschichtewiki.wien.gv.at/Franziska_von_Wertheimstein"
+            },
+            {
+              "title": "Wertheimsteinpark",
+              "url": "https://www.geschichtewiki.wien.gv.at/Wertheimsteinpark"
+            }
+          ]
+        },
+        "landmarks": [
+          {
+            "title": "Franziska von Wertheimstein",
+            "kind": "memorial",
+            "coordinates": [
+              16.357452,
+              48.243274
+            ],
+            "en": "The stone in the park records Franziska’s bequest to the city and names both her parents.",
+            "de": "Der Stein im Park erinnert an Franziskas Vermächtnis an die Stadt und nennt ihre beiden Eltern.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/8660189999"
+              },
+              {
+                "title": "Wertheimsteinpark",
+                "url": "https://www.geschichtewiki.wien.gv.at/Wertheimsteinpark"
+              }
+            ]
+          },
+          {
+            "title": "Villa Wertheimstein",
+            "kind": "building",
+            "coordinates": [
+              16.355794,
+              48.243105
+            ],
+            "en": "The family villa beside the park houses the Döbling district museum.",
+            "de": "In der Familienvilla am Park befindet sich das Bezirksmuseum Döbling.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/way/475514475"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 41905",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/D%C3%B6bling/Nu%C3%9Fdorf%E2%80%93Untersievering#Q115619"
+              },
+              {
+                "title": "Villa Wertheimstein",
+                "url": "https://www.geschichtewiki.wien.gv.at/Villa_Wertheimstein"
+              },
+              {
+                "title": "Wikimedia Commons · Villa Wertheimstein",
+                "url": "https://commons.wikimedia.org/wiki/Category:Villa_Wertheimstein"
+              }
+            ],
+            "bda": 41905
           }
         ]
       }
@@ -936,7 +1192,13 @@
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/1493367"
           }
         ],
-        "preIncorporation": true
+        "preIncorporation": true,
+        "campaigns": [
+          {
+            "id": "hitler",
+            "source": "https://www.geschichtewiki.wien.gv.at/Adolf-Hitler-Platz_(23,_Mauer)"
+          }
+        ]
       }
     },
     {
@@ -993,6 +1255,12 @@
         "incorporationUnclear": true,
         "aliases": [
           "Franz-Holzweber-Straße"
+        ],
+        "campaigns": [
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Holzweberstra%C3%9Fe_(Perchtoldsdorf)"
+          }
         ]
       }
     },
@@ -1041,6 +1309,33 @@
           {
             "title": "Friedensbrücke",
             "url": "https://www.geschichtewiki.wien.gv.at/Friedensbr%C3%BCcke"
+          }
+        ],
+        "landmarks": [
+          {
+            "title": "Station Friedensbrücke",
+            "kind": "building",
+            "coordinates": [
+              16.363975,
+              48.227837
+            ],
+            "en": "The protected former Stadtbahn station is a separate site from the bridge. The map shows the present U4 station.",
+            "de": "Die denkmalgeschützte ehemalige Stadtbahnstation ist ein eigener Ort neben der Brücke. Die Karte zeigt die heutige U4-Station.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/4003901212"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 11089",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/Alsergrund#Q2465701"
+              },
+              {
+                "title": "Wikimedia Commons · Station Friedensbrücke",
+                "url": "https://commons.wikimedia.org/wiki/Category:Friedensbr%C3%BCcke_metro_station"
+              }
+            ],
+            "bda": 11089
           }
         ]
       }
@@ -1098,6 +1393,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "earlier": [
@@ -1136,6 +1435,12 @@
               "url": "https://commons.wikimedia.org/wiki/File:Heinrich_Haymerle.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ]
       }
@@ -1194,6 +1499,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ],
         "people": [
@@ -1216,7 +1529,27 @@
               }
             ]
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
+          }
+        ],
+        "heritage": {
+          "en": "August von Wehli was born into a Jewish family in Prague. He converted to Catholicism in 1832.",
+          "de": "August von Wehli stammte aus einer jüdischen Familie in Prag. 1832 trat er zum Katholizismus über.",
+          "sources": [
+            {
+              "title": "August von Wehli",
+              "url": "https://www.geschichtewiki.wien.gv.at/August_von_Wehli"
+            }
+          ]
+        }
       }
     },
     {
@@ -1346,6 +1679,12 @@
               "license": "Public domain"
             }
           }
+        ],
+        "campaigns": [
+          {
+            "id": "hitler",
+            "source": "https://www.geschichtewiki.wien.gv.at/Adolf-Hitler-Platz_(14)"
+          }
         ]
       }
     },
@@ -1404,7 +1743,13 @@
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/1493367"
           }
         ],
-        "incorporationUnclear": true
+        "incorporationUnclear": true,
+        "campaigns": [
+          {
+            "id": "hitler",
+            "source": "https://www.geschichtewiki.wien.gv.at/Adolf-Hitler-Platz_(23,_Kalksburg)"
+          }
+        ]
       }
     },
     {
@@ -1466,7 +1811,13 @@
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/1493367"
           }
         ],
-        "incorporationUnclear": true
+        "incorporationUnclear": true,
+        "campaigns": [
+          {
+            "id": "hitler",
+            "source": "https://www.geschichtewiki.wien.gv.at/Adolf-Hitler-Stra%C3%9Fe_(14)"
+          }
+        ]
       }
     },
     {
@@ -1529,7 +1880,13 @@
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/1493367"
           }
         ],
-        "incorporationUnclear": true
+        "incorporationUnclear": true,
+        "campaigns": [
+          {
+            "id": "hitler",
+            "source": "https://www.geschichtewiki.wien.gv.at/Adolf-Hitler-Stra%C3%9Fe_(23)"
+          }
+        ]
       }
     },
     {
@@ -1585,6 +1942,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 441",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
           }
         ],
         "people": [
@@ -1612,6 +1977,16 @@
               "url": "https://commons.wikimedia.org/wiki/File:Oscar_Baumann_Consul_in_Zanzibar_City.png",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
           }
         ]
       }
@@ -1661,6 +2036,10 @@
           {
             "title": "Hebragasse",
             "url": "https://www.geschichtewiki.wien.gv.at/Hebragasse"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ],
         "people": [
@@ -1684,6 +2063,12 @@
               "url": "https://commons.wikimedia.org/wiki/File:Ferdinand_Ritter_von_Hebra_(1816-1880).jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ]
       }
@@ -1737,6 +2122,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -1758,6 +2151,16 @@
                 "url": "https://www.digital.wienbibliothek.at/wbrparte/content/pageview/3167930"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ]
       }
@@ -1828,6 +2231,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ],
         "earlier": [
@@ -1886,6 +2297,16 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Rainer_Maria_Rilke"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ]
       }
@@ -1952,6 +2373,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
           }
         ],
         "earlier": [
@@ -1960,7 +2385,31 @@
             "name": "Markhofgasse",
             "source": "https://www.geschichtewiki.wien.gv.at/Markhofgasse_(21)"
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          }
+        ],
+        "heritage": {
+          "en": "The earlier name recalled the Mautner Markhof brewing family. Its founder Adolf Ignaz Mautner came from a Jewish family and later converted to Catholicism.",
+          "de": "Der frühere Name erinnert an die Brauerfamilie Mautner Markhof. Ihr Gründer Adolf Ignaz Mautner stammte aus einer jüdischen Familie und trat später zum Katholizismus über.",
+          "sources": [
+            {
+              "title": "Mautner-Markhof-Gasse (21)",
+              "url": "https://www.geschichtewiki.wien.gv.at/Mautner-Markhof-Gasse_(21)"
+            },
+            {
+              "title": "Adolf Ignaz Mautner von Markhof",
+              "url": "https://www.geschichtewiki.wien.gv.at/Adolf_Ignaz_Mautner_von_Markhof"
+            },
+            {
+              "title": "Wikipedia · Adolf Ignaz Mautner von Markhof",
+              "url": "https://de.wikipedia.org/wiki/Adolf_Ignaz_Mautner_von_Markhof"
+            }
+          ]
+        }
       }
     },
     {
@@ -2012,6 +2461,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -2036,7 +2493,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "The Viennese satirist Daniel Spitzer was Jewish. His grave is in the Jewish cemetery of Merano.",
+          "de": "Der Wiener Satiriker Daniel Spitzer war Jude. Sein Grab liegt auf dem jüdischen Friedhof in Meran.",
+          "sources": [
+            {
+              "title": "Wikipedia · Daniel Spitzer",
+              "url": "https://de.wikipedia.org/wiki/Daniel_Spitzer"
+            }
+          ]
+        }
       }
     },
     {
@@ -2137,6 +2614,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "people": [
@@ -2161,7 +2642,31 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          }
+        ],
+        "heritage": {
+          "en": "Nathan Adam and Fanny von Arnstein belonged to a Jewish banking family. The municipal biography describes the restrictions on Jewish ownership that shaped where the family could live.",
+          "de": "Nathan Adam und Fanny von Arnstein gehörten einer jüdischen Bankiersfamilie an. Das Stadtlexikon beschreibt, wie das Verbot jüdischen Grundbesitzes ihre Wohnmöglichkeiten prägte.",
+          "sources": [
+            {
+              "title": "Nathan Adam von Arnstein",
+              "url": "https://www.geschichtewiki.wien.gv.at/Nathan_Adam_von_Arnstein"
+            },
+            {
+              "title": "Fanny von Arnstein",
+              "url": "https://www.geschichtewiki.wien.gv.at/Fanny_von_Arnstein"
+            },
+            {
+              "title": "Bezirksmuseum 15 · Arnstein, Pereira, Fries und Sueß",
+              "url": "https://bm15blog.wordpress.com/2025/03/03/als-aus-dem-henriettenplatz-der-scharnhorstplatz-wurde/"
+            }
+          ]
+        }
       }
     },
     {
@@ -2327,7 +2832,13 @@
               "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=45"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "wildlife",
+            "source": "https://www.geschichtewiki.wien.gv.at/Brachsengasse"
+          }
+        ]
       }
     },
     {
@@ -2379,6 +2890,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "people": [
@@ -2403,7 +2918,31 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          }
+        ],
+        "heritage": {
+          "en": "The square and Pereiragasse both honoured Henriette, daughter of the Jewish banker Nathan Adam von Arnstein and the salon host Fanny von Arnstein. The district museum traces how the regime removed four names associated with this family.",
+          "de": "Der Platz und die Pereiragasse ehrten Henriette, Tochter des jüdischen Bankiers Nathan Adam von Arnstein und der Salonnière Fanny von Arnstein. Das Bezirksmuseum dokumentiert, wie das Regime vier Namen mit Bezug zur Familie entfernte.",
+          "sources": [
+            {
+              "title": "Henriette von Arnstein",
+              "url": "https://www.geschichtewiki.wien.gv.at/Henriette_von_Arnstein"
+            },
+            {
+              "title": "Fanny von Arnstein",
+              "url": "https://www.geschichtewiki.wien.gv.at/Fanny_von_Arnstein"
+            },
+            {
+              "title": "Bezirksmuseum 15 · Arnstein, Pereira, Fries und Sueß",
+              "url": "https://bm15blog.wordpress.com/2025/03/03/als-aus-dem-henriettenplatz-der-scharnhorstplatz-wurde/"
+            }
+          ]
+        }
       }
     },
     {
@@ -2563,6 +3102,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "earlier": [
@@ -2588,7 +3135,27 @@
               }
             ]
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "Born Samuel Bezalel Flesch, the son of a Jewish merchant later took the name Sigmund. He left Judaism in 1840.",
+          "de": "Sigmund Flesch kam als Samuel Bezalel Flesch zur Welt. Der Sohn eines jüdischen Händlers trat 1840 aus dem Judentum aus.",
+          "sources": [
+            {
+              "title": "Sigmund Flesch",
+              "url": "https://www.geschichtewiki.wien.gv.at/Sigmund_Flesch"
+            }
+          ]
+        }
       }
     },
     {
@@ -2654,7 +3221,13 @@
               "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "wildlife",
+            "source": "https://www.geschichtewiki.wien.gv.at/Bussardgasse"
+          }
+        ]
       }
     },
     {
@@ -2706,6 +3279,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ],
         "people": [
@@ -2729,6 +3306,12 @@
               "url": "https://commons.wikimedia.org/wiki/File:Ludwig_Mauthner.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ]
       }
@@ -2855,7 +3438,23 @@
         },
         "aliases": [
           "Davisongasse"
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          }
+        ],
+        "heritage": {
+          "en": "Bogumil Dawison grew up in a Jewish family in Warsaw before his theatre career brought him to Vienna.",
+          "de": "Bogumil Dawison wuchs in einer jüdischen Familie in Warschau auf. Seine Bühnenlaufbahn führte ihn nach Wien.",
+          "sources": [
+            {
+              "title": "Wikipedia · Bogumil Dawison",
+              "url": "https://de.wikipedia.org/wiki/Bogumil_Dawison"
+            }
+          ]
+        }
       }
     },
     {
@@ -2907,6 +3506,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 7",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ],
         "people": [
@@ -2924,6 +3527,12 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Lorenz_Bayer"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ]
       }
@@ -3041,7 +3650,29 @@
               "url": "https://www.geschichtewiki.wien.gv.at/Sillerpark"
             }
           ]
-        }
+        },
+        "landmarks": [
+          {
+            "title": "Franz-Siller-Denkmal",
+            "kind": "memorial",
+            "coordinates": [
+              16.308583,
+              48.23443
+            ],
+            "en": "This stone in Währing commemorates the allotment organiser honoured by the square in Mauer.",
+            "de": "Der Stein in Währing erinnert an den Kleingartenpionier, dem der Platz in Mauer gewidmet ist.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/7277778457"
+              },
+              {
+                "title": "Franz-Siller-Denkmal",
+                "url": "https://www.geschichtewiki.wien.gv.at/Franz-Siller-Denkmal"
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3213,7 +3844,58 @@
               "url": "https://www.geschichtewiki.wien.gv.at/Ofnerdenkmal"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          }
+        ],
+        "heritage": {
+          "en": "Julius Ofner grew up in a Jewish merchant’s family in northern Bohemia. Vienna commemorated the jurist both here and with a statue in Leopoldstadt that the Nazis removed in 1943.",
+          "de": "Julius Ofner wuchs in einer jüdischen Kaufmannsfamilie in Nordböhmen auf. Wien ehrte den Juristen hier und mit einem Denkmal in der Leopoldstadt, das die Nationalsozialisten 1943 entfernten.",
+          "sources": [
+            {
+              "title": "Julius Ofner",
+              "url": "https://www.geschichtewiki.wien.gv.at/Julius_Ofner"
+            },
+            {
+              "title": "Ofnerdenkmal",
+              "url": "https://www.geschichtewiki.wien.gv.at/Ofnerdenkmal"
+            }
+          ]
+        },
+        "landmarks": [
+          {
+            "title": "Julius-Ofner-Denkmal",
+            "kind": "memorial",
+            "coordinates": [
+              16.381055,
+              48.217017
+            ],
+            "en": "The Nazis removed Carl Wollek’s statue in 1943. Vienna reinstalled it provisionally in 1948 and at its original site on 3 June 1954. It honours the same jurist as the street.",
+            "de": "Die Nationalsozialisten entfernten Carl Wolleks Denkmal 1943. Wien stellte es 1948 provisorisch und am 3. Juni 1954 am ursprünglichen Ort wieder auf. Es ehrt denselben Juristen wie die Gasse.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/4797045186"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 4646",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/Leopoldstadt#Q38014719"
+              },
+              {
+                "title": "Ofnerdenkmal",
+                "url": "https://www.geschichtewiki.wien.gv.at/Ofnerdenkmal"
+              },
+              {
+                "title": "Wikimedia Commons · Julius-Ofner-Denkmal",
+                "url": "https://commons.wikimedia.org/wiki/Category:Julius-Ofner-Denkmal"
+              }
+            ],
+            "bda": 4646
+          }
+        ]
       }
     },
     {
@@ -3265,6 +3947,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -3296,6 +3986,48 @@
               "url": "https://commons.wikimedia.org/wiki/File:Scolik_-_Peter_Altenberg.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "Peter Altenberg was the pen name of Richard Engländer. His father Moriz was a Jewish merchant in Vienna.",
+          "de": "Peter Altenberg war das Pseudonym von Richard Engländer. Sein Vater Moriz war jüdischer Kaufmann in Wien.",
+          "sources": [
+            {
+              "title": "Peter Altenberg",
+              "url": "https://www.geschichtewiki.wien.gv.at/Peter_Altenberg"
+            }
+          ]
+        },
+        "landmarks": [
+          {
+            "title": "Akademisches Gymnasium",
+            "kind": "memorial",
+            "coordinates": [
+              16.376432,
+              48.201685
+            ],
+            "en": "A plaque names Peter Altenberg among the writers who attended this school.",
+            "de": "Eine Tafel nennt Peter Altenberg unter den Schriftstellern, die diese Schule besuchten.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/10946243340"
+              },
+              {
+                "title": "Peter Altenberg",
+                "url": "https://www.geschichtewiki.wien.gv.at/Peter_Altenberg"
+              }
+            ]
           }
         ]
       }
@@ -3349,6 +4081,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -3372,6 +4112,16 @@
               "url": "https://commons.wikimedia.org/wiki/File:Gersuny.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ]
       }
@@ -3425,6 +4175,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -3442,6 +4200,16 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Emil_F%C3%BCrth"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ]
       }
@@ -3495,8 +4263,36 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "Baruch Spinoza grew up in Amsterdam’s Portuguese Jewish community. Its leaders pronounced a ban against him in 1656.",
+          "de": "Baruch Spinoza wuchs in der portugiesisch-jüdischen Gemeinde Amsterdams auf. 1656 verhängte ihre Leitung einen Bann gegen ihn.",
+          "sources": [
+            {
+              "title": "Stanford Encyclopedia of Philosophy · Baruch Spinoza",
+              "url": "https://plato.stanford.edu/entries/spinoza/"
+            }
+          ]
+        }
       }
     },
     {
@@ -3533,8 +4329,8 @@
           }
         ],
         "note": {
-          "en": "The street had commemorated Julius Ofner. In 1939, the city chose Eduard Kremser as its new namesake.",
-          "de": "Die Gasse erinnerte zuvor an Julius Ofner. Im Jahr 1939 wurde sie nach Eduard Kremser benannt."
+          "en": "The press office announced the replacement of Ofnergasse in its antisemitic list of 10 December 1938. The city lexicon dates the dedication to composer Eduard Kremser to 1939. Vienna restored the name of jurist Julius Ofner on 15 February 1949.",
+          "de": "Die Pressestelle kündigte die Umbenennung der Ofnergasse in der antisemitischen Liste vom 10. Dezember 1938 an. Das Stadtlexikon datiert die Widmung an den Komponisten Eduard Kremser auf 1939. Am 15. Februar 1949 kehrte der Name des Juristen Julius Ofner zurück."
         },
         "sources": [
           {
@@ -3548,6 +4344,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
           }
         ],
         "people": [
@@ -3579,6 +4383,62 @@
               "url": "https://commons.wikimedia.org/wiki/File:Ofner_Julius.png",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          }
+        ],
+        "alternateYear": 1938,
+        "heritage": {
+          "en": "Julius Ofner grew up in a Jewish merchant’s family in northern Bohemia. Vienna commemorated the jurist both here and with a statue in Leopoldstadt that the Nazis removed in 1943.",
+          "de": "Julius Ofner wuchs in einer jüdischen Kaufmannsfamilie in Nordböhmen auf. Wien ehrte den Juristen hier und mit einem Denkmal in der Leopoldstadt, das die Nationalsozialisten 1943 entfernten.",
+          "sources": [
+            {
+              "title": "Julius Ofner",
+              "url": "https://www.geschichtewiki.wien.gv.at/Julius_Ofner"
+            },
+            {
+              "title": "Ofnerdenkmal",
+              "url": "https://www.geschichtewiki.wien.gv.at/Ofnerdenkmal"
+            }
+          ]
+        },
+        "landmarks": [
+          {
+            "title": "Julius-Ofner-Denkmal",
+            "kind": "memorial",
+            "coordinates": [
+              16.381055,
+              48.217017
+            ],
+            "en": "The Nazis removed Carl Wollek’s statue in 1943. Vienna reinstalled it provisionally in 1948 and at its original site on 3 June 1954. It honours the same jurist as the street.",
+            "de": "Die Nationalsozialisten entfernten Carl Wolleks Denkmal 1943. Wien stellte es 1948 provisorisch und am 3. Juni 1954 am ursprünglichen Ort wieder auf. Es ehrt denselben Juristen wie die Gasse.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/4797045186"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 4646",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/Leopoldstadt#Q38014719"
+              },
+              {
+                "title": "Ofnerdenkmal",
+                "url": "https://www.geschichtewiki.wien.gv.at/Ofnerdenkmal"
+              },
+              {
+                "title": "Wikimedia Commons · Julius-Ofner-Denkmal",
+                "url": "https://commons.wikimedia.org/wiki/Category:Julius-Ofner-Denkmal"
+              }
+            ],
+            "bda": 4646
           }
         ]
       }
@@ -3632,6 +4492,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -3663,6 +4531,16 @@
               "url": "https://commons.wikimedia.org/wiki/File:Adolf_von_Sonnenthal.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ]
       }
@@ -3716,6 +4594,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ],
         "people": [
@@ -3733,6 +4615,12 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Eduard_Klein"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ]
       }
@@ -3800,7 +4688,13 @@
               "url": "https://www.geschichtewiki.wien.gv.at/In_der_Schwarzlackenau"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "wildlife",
+            "source": "https://www.geschichtewiki.wien.gv.at/Entensteig"
+          }
+        ]
       }
     },
     {
@@ -3856,6 +4750,20 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 7",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
+          },
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Feikestra%C3%9Fe_(20)"
           }
         ]
       }
@@ -3909,6 +4817,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 441",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
           }
         ],
         "people": [
@@ -3937,7 +4853,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
+          }
+        ],
+        "heritage": {
+          "en": "Paul Heyse’s mother Julie came from the family of the court jeweller Jakob Salomon, who adopted the surname Saaling after converting from Judaism to Christianity.",
+          "de": "Paul Heyses Mutter Julie stammte aus der Familie des Hofjuweliers Jakob Salomon. Dieser nahm nach seinem Übertritt vom Judentum zum Christentum den Namen Saaling an.",
+          "sources": [
+            {
+              "title": "Wikipedia · Paul Heyse",
+              "url": "https://de.wikipedia.org/wiki/Paul_Heyse"
+            }
+          ]
+        }
       }
     },
     {
@@ -3993,6 +4929,24 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
           }
         ]
       }
@@ -4042,6 +4996,10 @@
           {
             "title": "Kammerergasse",
             "url": "https://www.geschichtewiki.wien.gv.at/Kammerergasse"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -4065,6 +5023,12 @@
               "url": "https://commons.wikimedia.org/wiki/File:Paul_Kammerer.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ]
       }
@@ -4118,6 +5082,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 148",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153428"
           }
         ],
         "people": [
@@ -4139,6 +5111,16 @@
                 "url": "https://sammlung.wienmuseum.at/suche/?iconclasses=1453513"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153428"
           }
         ]
       }
@@ -4390,7 +5372,13 @@
               "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "clarifications",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
+          }
+        ]
       }
     },
     {
@@ -4456,7 +5444,13 @@
               "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "wildlife",
+            "source": "https://www.geschichtewiki.wien.gv.at/Uhugasse"
+          }
+        ]
       }
     },
     {
@@ -4508,6 +5502,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
         ],
         "people": [
@@ -4530,7 +5532,27 @@
               }
             ]
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+          }
+        ],
+        "heritage": {
+          "en": "Paul Ehrlich was born to Jewish parents. His father headed the local Jewish community.",
+          "de": "Paul Ehrlich wurde als Kind jüdischer Eltern geboren. Sein Vater war Vorsteher der örtlichen jüdischen Gemeinde.",
+          "sources": [
+            {
+              "title": "Wikipedia · Paul Ehrlich",
+              "url": "https://de.wikipedia.org/wiki/Paul_Ehrlich"
+            }
+          ]
+        }
       }
     },
     {
@@ -4586,6 +5608,24 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
           }
         ]
       }
@@ -4652,6 +5692,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
           }
         ],
         "earlier": [
@@ -4659,6 +5703,12 @@
             "year": null,
             "name": "Marktgasse",
             "source": "https://www.geschichtewiki.wien.gv.at/Marktgasse_(18)"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
           }
         ]
       }
@@ -4731,7 +5781,17 @@
               }
             ]
           }
-        ]
+        ],
+        "heritage": {
+          "en": "The historian Max Büdinger was the son of an Orthodox Jewish teacher. His name disappeared from the street in 1942.",
+          "de": "Der Historiker Max Büdinger war Sohn eines orthodoxen jüdischen Lehrers. 1942 verschwand sein Name vom Straßenschild.",
+          "sources": [
+            {
+              "title": "Max Büdinger",
+              "url": "https://www.geschichtewiki.wien.gv.at/Max_B%C3%BCdinger"
+            }
+          ]
+        }
       }
     },
     {
@@ -4783,6 +5843,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "people": [
@@ -4805,7 +5869,23 @@
               }
             ]
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          }
+        ],
+        "heritage": {
+          "en": "The historian Ludo Moritz Hartmann’s father, the writer Moritz Hartmann, came from a Jewish family in Bohemia.",
+          "de": "Der Schriftsteller Moritz Hartmann, Vater des Historikers Ludo Moritz Hartmann, stammte aus einer jüdischen Familie in Böhmen.",
+          "sources": [
+            {
+              "title": "Ludo Moritz Hartmann",
+              "url": "https://www.geschichtewiki.wien.gv.at/Ludo_Moritz_Hartmann"
+            }
+          ]
+        }
       }
     },
     {
@@ -4857,6 +5937,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -4884,6 +5972,16 @@
               "url": "https://commons.wikimedia.org/wiki/File:CarlKarlweiss.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ]
       }
@@ -4937,6 +6035,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ],
         "people": [
@@ -4954,6 +6056,12 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Samuel_Oppenheim"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ]
       }
@@ -5110,7 +6218,13 @@
               "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=44"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "wildlife",
+            "source": "https://www.geschichtewiki.wien.gv.at/Sperbergasse"
+          }
+        ]
       }
     },
     {
@@ -5188,6 +6302,12 @@
         "aliases": [
           "Haideweg",
           "Dirndlweg"
+        ],
+        "campaigns": [
+          {
+            "id": "wildlife",
+            "source": "https://www.geschichtewiki.wien.gv.at/Dachsensteig"
+          }
         ]
       }
     },
@@ -5252,6 +6372,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1940 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/256406"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
           }
         ],
         "earlier": [
@@ -5280,6 +6408,16 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/P%C3%B6tzleinsdorfer_Schloss"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "german-towns",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
           }
         ]
       }
@@ -5354,6 +6492,12 @@
         },
         "aliases": [
           "Heinemanngasse"
+        ],
+        "campaigns": [
+          {
+            "id": "wildlife",
+            "source": "https://www.geschichtewiki.wien.gv.at/Fischottergasse"
+          }
         ]
       }
     },
@@ -5406,6 +6550,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -5434,7 +6586,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "Painter Tina Blau was the daughter of Simon Blau, a Jewish military physician from Prague.",
+          "de": "Die Malerin Tina Blau war die Tochter des jüdischen Militärarztes Simon Blau aus Prag.",
+          "sources": [
+            {
+              "title": "Wikipedia · Tina Blau",
+              "url": "https://de.wikipedia.org/wiki/Tina_Blau"
+            }
+          ]
+        }
       }
     },
     {
@@ -5598,6 +6770,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
           }
         ],
         "people": [
@@ -5615,6 +6791,12 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Maximilian_Leidesdorf"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
           }
         ]
       }
@@ -5737,6 +6919,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 441",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
           }
         ],
         "people": [
@@ -5763,7 +6953,27 @@
               }
             ]
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
+          }
+        ],
+        "heritage": {
+          "en": "Vienna’s biography records the Jewish faith of pianist Alfred Grünfeld. He was born in Prague and made Vienna the centre of his musical career.",
+          "de": "Das Stadtlexikon nennt die jüdische Konfession des Pianisten Alfred Grünfeld. Er wurde in Prag geboren und machte Wien zum Mittelpunkt seiner musikalischen Laufbahn.",
+          "sources": [
+            {
+              "title": "Alfred Grünfeld",
+              "url": "https://www.geschichtewiki.wien.gv.at/Alfred_Gr%C3%BCnfeld"
+            }
+          ]
+        }
       }
     },
     {
@@ -5879,6 +7089,22 @@
               "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
             }
           ]
+        },
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          }
+        ],
+        "heritage": {
+          "en": "The district museum documents the Zappert family’s Jewish origins and conversion to Catholicism in the nineteenth century. It also examines the later persecution of relatives.",
+          "de": "Das Bezirksmuseum dokumentiert die jüdische Herkunft der Familie Zappert und ihren Übertritt zum Katholizismus im 19. Jahrhundert. Es geht auch der späteren Verfolgung von Angehörigen nach.",
+          "sources": [
+            {
+              "title": "Bezirksmuseum 15 · Die Zapperts",
+              "url": "https://bm15blog.wordpress.com/2025/11/10/die-zapperts-fabrikantenfamilie-aus-sechshaus/"
+            }
+          ]
         }
       }
     },
@@ -5934,7 +7160,13 @@
             "url": "https://www.geschichtewiki.wien.gv.at/Karl-Schwed-Gasse"
           }
         ],
-        "preIncorporation": true
+        "preIncorporation": true,
+        "campaigns": [
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Holzwebergasse_(23,_Mauer)"
+          }
+        ]
       }
     },
     {
@@ -5997,7 +7229,13 @@
             "url": "https://www.geschichtewiki.wien.gv.at/Pfarrkirche_Siebenhirten"
           }
         ],
-        "incorporationUnclear": true
+        "incorporationUnclear": true,
+        "campaigns": [
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Holzwebergasse_(23,_Siebenhirten)"
+          }
+        ]
       }
     },
     {
@@ -6051,7 +7289,13 @@
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/1492524"
           }
         ],
-        "incorporationUnclear": true
+        "incorporationUnclear": true,
+        "campaigns": [
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Holzweberstra%C3%9Fe_(23,_Kalksburg)"
+          }
+        ]
       }
     },
     {
@@ -6101,7 +7345,13 @@
             "url": "https://www.geschichtewiki.wien.gv.at/Haeckelstra%C3%9Fe"
           }
         ],
-        "incorporationUnclear": true
+        "incorporationUnclear": true,
+        "campaigns": [
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Holzweberstra%C3%9Fe_(23,_Liesing)"
+          }
+        ]
       }
     },
     {
@@ -6157,6 +7407,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ],
         "earlier": [
@@ -6190,6 +7444,57 @@
               "url": "https://commons.wikimedia.org/wiki/File:Victor_Adler_(ca_1900).jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "wessel",
+            "source": "https://www.geschichtewiki.wien.gv.at/Horst-Wessel-Platz_(10)"
+          }
+        ],
+        "heritage": {
+          "en": "Victor Adler, a founder of Austrian Social Democracy, was the son of the Jewish merchant Salomon Markus Adler.",
+          "de": "Victor Adler, Mitbegründer der österreichischen Sozialdemokratie, war der Sohn des jüdischen Kaufmanns Salomon Markus Adler.",
+          "sources": [
+            {
+              "title": "Victor Adler",
+              "url": "https://www.geschichtewiki.wien.gv.at/Victor_Adler"
+            }
+          ]
+        },
+        "landmarks": [
+          {
+            "title": "Republikdenkmal",
+            "kind": "memorial",
+            "coordinates": [
+              16.359237,
+              48.207003
+            ],
+            "en": "Victor Adler is one of three Social Democrats commemorated by the busts on the Ring.",
+            "de": "Victor Adler ist einer von drei Sozialdemokraten, an die die Büsten am Ring erinnern.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/317769180"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 93470",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/Innere%20Stadt/A%E2%80%93D#Q133495"
+              },
+              {
+                "title": "Republikdenkmal",
+                "url": "https://www.geschichtewiki.wien.gv.at/Republikdenkmal"
+              },
+              {
+                "title": "Wikimedia Commons · Republikdenkmal",
+                "url": "https://commons.wikimedia.org/wiki/Category:Republikdenkmal"
+              }
+            ],
+            "bda": 93470
           }
         ]
       }
@@ -6250,7 +7555,13 @@
             "url": "https://www.geschichtewiki.wien.gv.at/Hauptstra%C3%9Fe_(23,_Rodaun)"
           }
         ],
-        "incorporationUnclear": true
+        "incorporationUnclear": true,
+        "campaigns": [
+          {
+            "id": "wessel",
+            "source": "https://www.geschichtewiki.wien.gv.at/Horst-Wessel-Stra%C3%9Fe_(23)"
+          }
+        ]
       }
     },
     {
@@ -6359,6 +7670,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ],
         "people": [
@@ -6391,7 +7706,23 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          }
+        ],
+        "heritage": {
+          "en": "Leopold Kompert wrote about Jewish life in Bohemia. In 1873 he served on the board of Vienna’s Jewish community.",
+          "de": "Leopold Kompert schrieb über jüdisches Leben in Böhmen. 1873 gehörte er dem Vorstand der Israelitischen Kultusgemeinde Wien an.",
+          "sources": [
+            {
+              "title": "Leopold Kompert",
+              "url": "https://www.geschichtewiki.wien.gv.at/Leopold_Kompert"
+            }
+          ]
+        }
       }
     },
     {
@@ -6443,6 +7774,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -6461,7 +7800,27 @@
               }
             ]
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "Emil Ranzenhofer recorded Jewish life in Vienna through his drawings of synagogues and other communal buildings.",
+          "de": "Emil Ranzenhofer dokumentierte jüdisches Leben in Wien. Zu seinen Motiven gehörten Synagogen und andere Gebäude der Gemeinde.",
+          "sources": [
+            {
+              "title": "Emil Ranzenhofer",
+              "url": "https://www.geschichtewiki.wien.gv.at/Emil_Ranzenhofer"
+            }
+          ]
+        }
       }
     },
     {
@@ -6513,6 +7872,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
           }
         ],
         "people": [
@@ -6540,6 +7903,44 @@
               "url": "https://commons.wikimedia.org/wiki/File:Joseph_von_Sonnenfels.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          }
+        ],
+        "heritage": {
+          "en": "The municipal biography traces Joseph von Sonnenfels’s family to a rabbinical tradition. His grandfather was a rabbi.",
+          "de": "Das Stadtlexikon beschreibt die jüdische Familiengeschichte von Joseph von Sonnenfels. Sein Großvater war Rabbiner.",
+          "sources": [
+            {
+              "title": "Joseph von Sonnenfels",
+              "url": "https://www.geschichtewiki.wien.gv.at/Joseph_von_Sonnenfels"
+            }
+          ]
+        },
+        "landmarks": [
+          {
+            "title": "Sonnenfels-Tor der Erinnerung",
+            "kind": "memorial",
+            "coordinates": [
+              16.352514,
+              48.215036
+            ],
+            "en": "A commemorative gate on the university campus also bears Joseph von Sonnenfels’s name.",
+            "de": "Ein Tor der Erinnerung auf dem Universitätscampus trägt ebenfalls den Namen Joseph von Sonnenfels.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/4268789586"
+              },
+              {
+                "title": "Joseph von Sonnenfels",
+                "url": "https://www.geschichtewiki.wien.gv.at/Joseph_von_Sonnenfels"
+              }
+            ]
           }
         ]
       }
@@ -6594,6 +7995,20 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 7",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
+          },
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Josef-Hackel-Gasse_(17,_18)"
           }
         ]
       }
@@ -6711,6 +8126,30 @@
               "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3416030"
             }
           ]
+        },
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          }
+        ],
+        "heritage": {
+          "en": "The square and Pereiragasse both honoured Henriette, daughter of the Jewish banker Nathan Adam von Arnstein and the salon host Fanny von Arnstein. The district museum traces how the regime removed four names associated with this family.",
+          "de": "Der Platz und die Pereiragasse ehrten Henriette, Tochter des jüdischen Bankiers Nathan Adam von Arnstein und der Salonnière Fanny von Arnstein. Das Bezirksmuseum dokumentiert, wie das Regime vier Namen mit Bezug zur Familie entfernte.",
+          "sources": [
+            {
+              "title": "Henriette von Arnstein",
+              "url": "https://www.geschichtewiki.wien.gv.at/Henriette_von_Arnstein"
+            },
+            {
+              "title": "Fanny von Arnstein",
+              "url": "https://www.geschichtewiki.wien.gv.at/Fanny_von_Arnstein"
+            },
+            {
+              "title": "Bezirksmuseum 15 · Arnstein, Pereira, Fries und Sueß",
+              "url": "https://bm15blog.wordpress.com/2025/03/03/als-aus-dem-henriettenplatz-der-scharnhorstplatz-wurde/"
+            }
+          ]
         }
       }
     },
@@ -6763,6 +8202,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -6794,6 +8241,16 @@
               "url": "https://commons.wikimedia.org/wiki/File:Betty_Paoli_Litho.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ]
       }
@@ -7000,7 +8457,13 @@
               "url": "https://www.geschichtewiki.wien.gv.at/Stra%C3%9Fennamen"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          }
+        ]
       }
     },
     {
@@ -7132,7 +8595,13 @@
               "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=44"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "wildlife",
+            "source": "https://www.geschichtewiki.wien.gv.at/Kormorangasse"
+          }
+        ]
       }
     },
     {
@@ -7292,6 +8761,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
           }
         ],
         "people": [
@@ -7309,6 +8782,12 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Karl_Ahorner"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
           }
         ]
       }
@@ -7438,6 +8917,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "earlier": [
@@ -7463,7 +8950,31 @@
               }
             ]
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "Michael Lazar Biedermann represented Vienna’s Jewish community from 1806. He helped establish the Stadttempel synagogue in Seitenstettengasse.",
+          "de": "Michael Lazar Biedermann vertrat ab 1806 die jüdische Gemeinde Wiens. Er wirkte an der Gründung des Stadttempels in der Seitenstettengasse mit.",
+          "sources": [
+            {
+              "title": "Jewish Encyclopedia · Michael Lazar Biedermann",
+              "url": "https://www.jewishencyclopedia.com/articles/3281-biedermann-michael-lazar"
+            },
+            {
+              "title": "Wikipedia · Michael Lazar Biedermann",
+              "url": "https://de.wikipedia.org/wiki/Michael_Lazar_Biedermann"
+            }
+          ]
+        }
       }
     },
     {
@@ -7515,6 +9026,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
         ],
         "people": [
@@ -7532,6 +9051,16 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Simon_Leo_Reinisch"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
         ]
       }
@@ -7585,6 +9114,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ],
         "people": [
@@ -7606,6 +9143,16 @@
                 "url": "https://www.digital.wienbibliothek.at/wbrparte/content/pageview/3171583"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ]
       }
@@ -7659,6 +9206,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -7687,7 +9242,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "The librettist Salomon Hermann Mosenthal grew up in a German Jewish merchant family.",
+          "de": "Der Librettist Salomon Hermann Mosenthal stammte aus einer deutsch-jüdischen Kaufmannsfamilie.",
+          "sources": [
+            {
+              "title": "Wikipedia · Salomon Hermann Mosenthal",
+              "url": "https://de.wikipedia.org/wiki/Salomon_Hermann_Mosenthal"
+            }
+          ]
+        }
       }
     },
     {
@@ -7805,8 +9380,8 @@
           }
         ],
         "note": {
-          "en": "A local field name replaced Katharinenruhe. The older designation was restored in 2002, nearly six decades later.",
-          "de": "Ein örtlicher Flurname ersetzte die Bezeichnung Katharinenruhe. Erst 2002, fast sechs Jahrzehnte später, kehrte der frühere Name zurück."
+          "en": "A local field name replaced Katharinenruhe. The older designation was restored in 2002, nearly six decades later. The city had already announced the deletion of Katharinenruhe in December 1938. That notice did not assign the name Liebhartsruhe.",
+          "de": "Ein örtlicher Flurname ersetzte die Bezeichnung Katharinenruhe. Erst 2002, fast sechs Jahrzehnte später, kehrte der frühere Name zurück. Bereits im Dezember 1938 kündigte die Stadt die Streichung der Bezeichnung Katharinenruhe an. Den Namen Liebhartsruhe vergab diese Mitteilung noch nicht."
         },
         "sources": [
           {
@@ -7816,6 +9391,10 @@
           {
             "title": "Katharinenruhe",
             "url": "https://www.geschichtewiki.wien.gv.at/Katharinenruhe"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ]
       }
@@ -7873,6 +9452,28 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Maitzengasse_(4)"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ]
       }
@@ -7926,6 +9527,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ],
         "people": [
@@ -7950,7 +9559,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
+          }
+        ],
+        "heritage": {
+          "en": "The librettist Lorenzo da Ponte was the son of a Jewish leather merchant. In 1763 he was baptised with his family.",
+          "de": "Der Librettist Lorenzo da Ponte war der Sohn eines jüdischen Lederhändlers. 1763 wurde er mit seiner Familie getauft.",
+          "sources": [
+            {
+              "title": "Lorenzo Daponte",
+              "url": "https://www.geschichtewiki.wien.gv.at/Lorenzo_Daponte"
+            }
+          ]
+        }
       }
     },
     {
@@ -8002,6 +9631,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -8025,6 +9662,61 @@
               "url": "https://commons.wikimedia.org/wiki/File:Marcus_sitzend.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "The Nazis also removed the bust of the Jewish inventor Siegfried Marcus from Resselpark in 1938. The city records an effort to diminish his contribution to the petrol engine.",
+          "de": "1938 entfernten die Nationalsozialisten auch die Büste des jüdischen Erfinders Siegfried Marcus aus dem Resselpark. Laut Stadtlexikon spielten sie seinen Beitrag zur Entwicklung des Benzinmotors herunter.",
+          "sources": [
+            {
+              "title": "Siegfried Marcus",
+              "url": "https://www.geschichtewiki.wien.gv.at/Siegfried_Marcus"
+            },
+            {
+              "title": "Marcusdenkmal",
+              "url": "https://www.geschichtewiki.wien.gv.at/Marcusdenkmal"
+            }
+          ]
+        },
+        "landmarks": [
+          {
+            "title": "Marcusdenkmal · Resselpark",
+            "kind": "memorial",
+            "coordinates": [
+              16.369478,
+              48.199337
+            ],
+            "en": "The Nazis dismantled this bust in 1938. Marcusgasse regained its name in 1947. The bust returned on 1 July 1948.",
+            "de": "Die Nationalsozialisten demontierten diese Büste 1938. Die Marcusgasse erhielt ihren Namen 1947 zurück. Die Büste kehrte am 1. Juli 1948 zurück.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/1775907400"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 20389",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/Wieden#Q37880990"
+              },
+              {
+                "title": "Marcusdenkmal",
+                "url": "https://www.geschichtewiki.wien.gv.at/Marcusdenkmal"
+              },
+              {
+                "title": "Wikimedia Commons · Marcusdenkmal · Resselpark",
+                "url": "https://commons.wikimedia.org/wiki/Category:Siegfried_Marcus_monument,_Vienna"
+              }
+            ],
+            "bda": 20389
           }
         ]
       }
@@ -8082,6 +9774,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1940 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/256406"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
         ],
         "aliases": [
@@ -8109,7 +9809,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+          }
+        ],
+        "heritage": {
+          "en": "The composer Felix Mendelssohn Bartholdy was a grandson of the Jewish Enlightenment philosopher Moses Mendelssohn. Felix was baptised as a child.",
+          "de": "Der Komponist Felix Mendelssohn Bartholdy war ein Enkel des jüdischen Aufklärers Moses Mendelssohn. Felix wurde als Kind getauft.",
+          "sources": [
+            {
+              "title": "Wikipedia · Felix Mendelssohn Bartholdy",
+              "url": "https://de.wikipedia.org/wiki/Felix_Mendelssohn_Bartholdy"
+            }
+          ]
+        }
       }
     },
     {
@@ -8165,6 +9885,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ],
         "people": [
@@ -8188,6 +9912,12 @@
               "url": "https://commons.wikimedia.org/wiki/File:Robert_von_Lieben.gif",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ]
       }
@@ -8290,6 +10020,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
         ],
         "people": [
@@ -8308,7 +10046,27 @@
               }
             ]
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+          }
+        ],
+        "heritage": {
+          "en": "The physician Sigmund Kornfeld joined the Zionist movement in Prague. Vienna’s lexicon also records his burial in the Jewish section of the Central Cemetery.",
+          "de": "Der Arzt Sigmund Kornfeld schloss sich in Prag der zionistischen Bewegung an. Das Stadtlexikon verzeichnet seine Bestattung in der israelitischen Abteilung des Zentralfriedhofs.",
+          "sources": [
+            {
+              "title": "Sigmund Kornfeld",
+              "url": "https://www.geschichtewiki.wien.gv.at/Sigmund_Kornfeld"
+            }
+          ]
+        }
       }
     },
     {
@@ -8426,8 +10184,8 @@
           }
         ],
         "note": {
-          "en": "The new name commemorated Albrecht Penck.",
-          "de": "Die neue Bezeichnung erinnerte an Albrecht Penck."
+          "en": "The 1888 dedication to leather manufacturer Friedrich Sueß changed in 1914 to geologist Eduard Suess. The street still read Sueßgasse. In 1938 the city replaced that name with Penckgasse. In 1947 it restored the dedication to Eduard with his first name on the sign.",
+          "de": "1888 galt die Widmung dem Lederfabrikanten Friedrich Sueß, ab 1914 dem Geologen Eduard Suess. Die Straße hieß weiterhin Sueßgasse. 1938 ersetzte die Stadt den Namen durch Penckgasse. 1947 kehrte die Widmung an Eduard mit seinem Vornamen auf das Schild zurück."
         },
         "sources": [
           {
@@ -8445,6 +10203,18 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Eduard Suess",
+            "url": "https://www.geschichtewiki.wien.gv.at/Eduard_Suess"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -8468,6 +10238,55 @@
               {
                 "title": "Parlament Österreich · Friedrich Sueß",
                 "url": "https://www.parlament.gv.at/recherchieren/personen/parlamentarierinnen-ab-1848/parlamentarier-1848-1918/suess_1"
+              }
+            ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "aliases": [
+          "Eduard Suess"
+        ],
+        "heritage": {
+          "en": "The district museum connects the street to the history of the Sueß family in Rudolfsheim. In 1938 the Nazis also removed the bust of Eduard Suess because of his Jewish family background.",
+          "de": "Das Bezirksmuseum verbindet die Gasse mit der Geschichte der Familie Sueß in Rudolfsheim. 1938 entfernten die Nationalsozialisten wegen seiner jüdischen Herkunft auch die Büste von Eduard Suess.",
+          "sources": [
+            {
+              "title": "Bezirksmuseum 15 · Arnstein, Pereira, Fries und Sueß",
+              "url": "https://bm15blog.wordpress.com/2025/03/03/als-aus-dem-henriettenplatz-der-scharnhorstplatz-wurde/"
+            },
+            {
+              "title": "Wikipedia · Eduard Suess",
+              "url": "https://de.wikipedia.org/wiki/Eduard_Suess"
+            }
+          ]
+        },
+        "landmarks": [
+          {
+            "title": "Suessdenkmal",
+            "kind": "memorial",
+            "coordinates": [
+              16.3756,
+              48.19837
+            ],
+            "en": "The bust on Schwarzenbergplatz honours Eduard Suess. The city records its removal during the war and its reinstallation in 1951 at a different location.",
+            "de": "Die Büste am Schwarzenbergplatz ehrt Eduard Suess. Die Stadt dokumentiert ihre Entfernung im Krieg und die Wiederaufstellung 1951 an einem anderen Ort.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/2670745993"
+              },
+              {
+                "title": "Suessdenkmal",
+                "url": "https://www.geschichtewiki.wien.gv.at/Suessdenkmal"
               }
             ]
           }
@@ -8551,6 +10370,12 @@
               "license": "Public domain"
             }
           }
+        ],
+        "campaigns": [
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Planettaplatz_(17)"
+          }
         ]
       }
     },
@@ -8603,6 +10428,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "people": [
@@ -8640,7 +10469,27 @@
               }
             ]
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          }
+        ],
+        "heritage": {
+          "en": "Ignaz Kuffner came from a Jewish family in Lundenburg, now Břeclav. His son Moriz served on the board of Vienna’s Jewish community.",
+          "de": "Ignaz Kuffner stammte aus einer jüdischen Familie in Lundenburg, heute Břeclav. Sein Sohn Moriz gehörte dem Vorstand der Israelitischen Kultusgemeinde Wien an.",
+          "sources": [
+            {
+              "title": "Ignaz Kuffner",
+              "url": "https://www.geschichtewiki.wien.gv.at/Ignaz_Kuffner"
+            },
+            {
+              "title": "Moriz Kuffner",
+              "url": "https://www.geschichtewiki.wien.gv.at/Moriz_Kuffner"
+            }
+          ]
+        }
       }
     },
     {
@@ -8705,6 +10554,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 7",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ],
         "earlier": [
@@ -8733,6 +10586,12 @@
                 "url": "https://www.digital.wienbibliothek.at/wbr/name/view/2985055"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ]
       }
@@ -8786,6 +10645,16 @@
           {
             "title": "Wienbibliothek · Lehmann 1940 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/256406"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
         ]
       }
@@ -8852,6 +10721,18 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 441",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
           }
         ],
         "earlier": [
@@ -8881,6 +10762,20 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Karl_Lustig-Prean_(Offizier)"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
           }
         ]
       }
@@ -8934,6 +10829,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -8951,6 +10854,16 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Johanna_Franul_von_Wei%C3%9Fenthurn"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ]
       }
@@ -9004,6 +10917,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 441",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
           }
         ],
         "people": [
@@ -9026,7 +10947,27 @@
               }
             ]
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
+          }
+        ],
+        "heritage": {
+          "en": "Jacques Offenbach’s father was a cantor who served the Jewish community in Cologne.",
+          "de": "Der Vater von Jacques Offenbach war Kantor der jüdischen Gemeinde in Köln.",
+          "sources": [
+            {
+              "title": "Wikipedia · Jacques Offenbach",
+              "url": "https://de.wikipedia.org/wiki/Jacques_Offenbach"
+            }
+          ]
+        }
       }
     },
     {
@@ -9082,6 +11023,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "earlier": [
@@ -9107,7 +11056,27 @@
               }
             ]
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "Sociologist Rudolf Goldscheid grew up in a Jewish merchant family in Vienna.",
+          "de": "Der Soziologe Rudolf Goldscheid wuchs in einer jüdischen Kaufmannsfamilie in Wien auf.",
+          "sources": [
+            {
+              "title": "Wikipedia · Rudolf Goldscheid",
+              "url": "https://de.wikipedia.org/wiki/Rudolf_Goldscheid"
+            }
+          ]
+        }
       }
     },
     {
@@ -9208,6 +11177,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 7",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ],
         "people": [
@@ -9225,6 +11198,12 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Karl_Rummelhardt"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ]
       }
@@ -9356,6 +11335,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1940 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/256406"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "earlier": [
@@ -9364,7 +11347,31 @@
             "name": "Blindengasse",
             "source": "https://www.geschichtewiki.wien.gv.at/Blindengasse_(15)"
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          }
+        ],
+        "heritage": {
+          "en": "Flora von Pereira-Arnstein, later Countess Fries, was a granddaughter of Nathan Adam and Fanny von Arnstein. Her name linked this street to the Jewish banking family’s former estate.",
+          "de": "Flora von Pereira-Arnstein, später Gräfin Fries, war eine Enkelin von Nathan Adam und Fanny von Arnstein. Ihr Name verband die Gasse mit dem früheren Grundbesitz der jüdischen Bankiersfamilie.",
+          "sources": [
+            {
+              "title": "Bezirksmuseum 15 · Arnstein, Pereira, Fries und Sueß",
+              "url": "https://bm15blog.wordpress.com/2025/03/03/als-aus-dem-henriettenplatz-der-scharnhorstplatz-wurde/"
+            },
+            {
+              "title": "Friesgasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Friesgasse"
+            },
+            {
+              "title": "Fanny von Arnstein",
+              "url": "https://www.geschichtewiki.wien.gv.at/Fanny_von_Arnstein"
+            }
+          ]
+        }
       }
     },
     {
@@ -9416,6 +11423,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ],
         "people": [
@@ -9448,7 +11459,23 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          }
+        ],
+        "heritage": {
+          "en": "The jurist Julius Glaser was born to Jewish parents and later converted to Christianity.",
+          "de": "Der Jurist Julius Glaser wurde als Sohn jüdischer Eltern geboren und trat später zum Christentum über.",
+          "sources": [
+            {
+              "title": "Wikipedia · Julius Glaser",
+              "url": "https://de.wikipedia.org/wiki/Julius_Glaser"
+            }
+          ]
+        }
       }
     },
     {
@@ -9649,6 +11676,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1940 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/256406"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ],
         "people": [
@@ -9672,6 +11707,20 @@
               "url": "https://commons.wikimedia.org/wiki/File:Vinzent_Neuling.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Schredtgasse_(3)"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ]
       }
@@ -9771,7 +11820,13 @@
               "url": "https://www.geschichtewiki.wien.gv.at/Sch%C3%B6nerergasse_(14)"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "clarifications",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          }
+        ]
       }
     },
     {
@@ -9827,6 +11882,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 7",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ],
         "earlier": [
@@ -9838,6 +11897,12 @@
         ],
         "aliases": [
           "Fuhrmanngasse"
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
+          }
         ]
       }
     },
@@ -9890,6 +11955,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
         ],
         "people": [
@@ -9914,7 +11987,31 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+          }
+        ],
+        "heritage": {
+          "en": "Giacomo Meyerbeer was the son of Jacob Herz Beer, a Jewish sugar manufacturer. The street name returned in 1947.",
+          "de": "Giacomo Meyerbeer war ein Sohn des jüdischen Zuckerfabrikanten Jacob Herz Beer. Der Straßenname kehrte 1947 zurück.",
+          "sources": [
+            {
+              "title": "Wikipedia · Giacomo Meyerbeer",
+              "url": "https://de.wikipedia.org/wiki/Giacomo_Meyerbeer"
+            },
+            {
+              "title": "Meyerbeergasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
+            }
+          ]
+        }
       }
     },
     {
@@ -9966,6 +12063,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "people": [
@@ -9990,7 +12091,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          }
+        ],
+        "heritage": {
+          "en": "Theodor Gomperz came from a Jewish family of merchants and scholars in Brno. His sister Josephine hosted a literary salon in Vienna.",
+          "de": "Theodor Gomperz entstammte einer jüdischen Kaufmanns- und Gelehrtenfamilie in Brünn. Seine Schwester Josephine führte in Wien einen literarischen Salon.",
+          "sources": [
+            {
+              "title": "Wikipedia · Theodor Gomperz",
+              "url": "https://de.wikipedia.org/wiki/Theodor_Gomperz"
+            },
+            {
+              "title": "Josephine von Wertheimstein",
+              "url": "https://www.geschichtewiki.wien.gv.at/Josephine_von_Wertheimstein"
+            }
+          ]
+        }
       }
     },
     {
@@ -10042,6 +12163,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
         ],
         "people": [
@@ -10066,7 +12195,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+          }
+        ],
+        "heritage": {
+          "en": "Leopold Oser donated the income from an award to Vienna’s Jewish community to support young physicians.",
+          "de": "Leopold Oser stiftete der Israelitischen Kultusgemeinde Wien eine Rente zur Unterstützung junger Ärzte.",
+          "sources": [
+            {
+              "title": "Wikipedia · Leopold Oser",
+              "url": "https://de.wikipedia.org/wiki/Leopold_Oser"
+            }
+          ]
+        }
       }
     },
     {
@@ -10417,6 +12566,22 @@
               "url": "https://www.geschichtewiki.wien.gv.at/Eduard-Lang-Weg"
             }
           ]
+        },
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          }
+        ],
+        "heritage": {
+          "en": "Eduard Lang’s grave is in the old Jewish section of Vienna’s Central Cemetery. His later namesake in the Prater was a different person.",
+          "de": "Eduard Langs Grab liegt in der alten israelitischen Abteilung des Wiener Zentralfriedhofs. Die spätere Widmung im Prater gilt einem anderen Eduard Lang.",
+          "sources": [
+            {
+              "title": "Wikipedia · Eduard Lang (Mediziner)",
+              "url": "https://de.wikipedia.org/wiki/Eduard_Lang_(Mediziner)"
+            }
+          ]
         }
       }
     },
@@ -10469,6 +12634,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
         ],
         "people": [
@@ -10493,7 +12666,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+          }
+        ],
+        "heritage": {
+          "en": "Anatomist Emil Zuckerkandl grew up in a Jewish family in Győr, Hungary.",
+          "de": "Der Anatom Emil Zuckerkandl wuchs in einer jüdischen Familie im ungarischen Győr auf.",
+          "sources": [
+            {
+              "title": "Wikipedia · Emil Zuckerkandl",
+              "url": "https://de.wikipedia.org/wiki/Emil_Zuckerkandl"
+            }
+          ]
+        }
       }
     },
     {
@@ -10584,7 +12777,13 @@
               "url": "https://www.geschichtewiki.wien.gv.at/Stra%C3%9Fennamen"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          }
+        ]
       }
     },
     {
@@ -10621,8 +12820,8 @@
           }
         ],
         "note": {
-          "en": "The name referred to the Nazi coup attempt of July 1934, which started at a former riding school on this street. The archive distinguishes wartime usage until 1945 from the formal restoration in 1949.",
-          "de": "Der Name erinnerte an den nationalsozialistischen Juliputsch 1934, der von einer ehemaligen Reitschule in dieser Gasse ausging. Das Archiv unterscheidet den Gebrauch bis 1945 von der amtlichen Rückbenennung 1949."
+          "en": "The name referred to the Nazi coup attempt of July 1934, which started at a former riding school on this street. The archive distinguishes wartime usage until 1945 from the formal restoration in 1949. The press office printed this change twice on the same page. Its second list explicitly includes the street among the other political renamings.",
+          "de": "Der Name erinnerte an den nationalsozialistischen Juliputsch 1934, der von einer ehemaligen Reitschule in dieser Gasse ausging. Das Archiv unterscheidet den Gebrauch bis 1945 von der amtlichen Rückbenennung 1949. Die Pressestelle druckte diese Änderung auf derselben Seite zweimal ab. Die zweite Liste führt die Straße ausdrücklich unter den sonstigen politischen Umbenennungen."
         },
         "sources": [
           {
@@ -10636,6 +12835,20 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Stra%C3%9Fe_der_Julik%C3%A4mpfer_(7)"
           }
         ]
       }
@@ -10685,6 +12898,10 @@
           {
             "title": "Kupkagasse",
             "url": "https://www.geschichtewiki.wien.gv.at/Kupkagasse"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 7",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ],
         "people": [
@@ -10702,6 +12919,12 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Augustin_Kupka"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ]
       }
@@ -10831,6 +13054,24 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "german-towns",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
           }
         ]
       }
@@ -10884,6 +13125,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 441",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
           }
         ],
         "people": [
@@ -10912,7 +13161,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
+          }
+        ],
+        "heritage": {
+          "en": "Johann Emanuel Veith came from a Jewish family and later became a Catholic priest and cathedral preacher.",
+          "de": "Johann Emanuel Veith stammte aus einer jüdischen Familie und wurde später katholischer Priester und Domprediger.",
+          "sources": [
+            {
+              "title": "Johann Emanuel Veith",
+              "url": "https://www.geschichtewiki.wien.gv.at/Johann_Emanuel_Veith"
+            }
+          ]
+        }
       }
     },
     {
@@ -10972,6 +13241,18 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 152",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
           }
         ],
         "earlier": [
@@ -10979,6 +13260,20 @@
             "year": 1854,
             "name": "Feldgasse",
             "source": "https://www.geschichtewiki.wien.gv.at/Feldgasse_(18,_P%C3%B6tzleinsdorf)"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "german-towns",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
           }
         ]
       }
@@ -11032,6 +13327,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -11059,6 +13362,48 @@
               "url": "https://commons.wikimedia.org/wiki/File:Josef_Popper-Lynkeus_1917.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "Jewish ancestry restricted Josef Popper-Lynkeus’s professional opportunities. He wrote against antisemitism.",
+          "de": "Seine jüdische Herkunft schränkte die beruflichen Möglichkeiten von Josef Popper-Lynkeus ein. Er schrieb gegen Antisemitismus.",
+          "sources": [
+            {
+              "title": "Josef Popper-Lynkeus",
+              "url": "https://www.geschichtewiki.wien.gv.at/Josef_Popper-Lynkeus"
+            }
+          ]
+        },
+        "landmarks": [
+          {
+            "title": "Popper-Lynkeus-Denkmal",
+            "kind": "memorial",
+            "coordinates": [
+              16.359249,
+              48.209755
+            ],
+            "en": "The bust in Rathauspark was removed in 1938. A new bust cast from a surviving model was unveiled in 1951.",
+            "de": "1938 wurde die Büste im Rathauspark abgetragen. 1951 kehrte eine nach einem erhaltenen Modell angefertigte Büste zurück.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/node/3498613590"
+              },
+              {
+                "title": "Popper-Lynkeus-Denkmal",
+                "url": "https://www.geschichtewiki.wien.gv.at/Popper-Lynkeus-Denkmal"
+              }
+            ]
           }
         ]
       }
@@ -11112,6 +13457,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "people": [
@@ -11140,7 +13489,23 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          }
+        ],
+        "heritage": {
+          "en": "Carl Goldmark’s father Rubin was a Jewish cantor. The composer also wrote music for the synagogue.",
+          "de": "Carl Goldmarks Vater Rubin war jüdischer Kantor. Der Komponist schrieb auch Musik für die Synagoge.",
+          "sources": [
+            {
+              "title": "Carl Goldmark",
+              "url": "https://www.geschichtewiki.wien.gv.at/Carl_Goldmark"
+            }
+          ]
+        }
       }
     },
     {
@@ -11277,6 +13642,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -11301,7 +13674,27 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+          }
+        ],
+        "heritage": {
+          "en": "Leon Kellner grew up in a Jewish merchant family, studied at the Jewish Theological Seminary in Breslau and worked in the Zionist movement.",
+          "de": "Leon Kellner wuchs in einer jüdischen Kaufmannsfamilie auf, lernte am Jüdisch-Theologischen Seminar in Breslau und engagierte sich in der zionistischen Bewegung.",
+          "sources": [
+            {
+              "title": "Leon Kellner",
+              "url": "https://www.geschichtewiki.wien.gv.at/Leon_Kellner"
+            }
+          ]
+        }
       }
     },
     {
@@ -11354,6 +13747,20 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 7",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
+          },
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Wohlrabgasse_(17,_18)"
           }
         ]
       }
@@ -11407,6 +13814,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -11424,6 +13839,16 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Leopold_Schenk"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ]
       }
@@ -11605,7 +14030,13 @@
               "url": "https://www.geschichtewiki.wien.gv.at/Stra%C3%9Fennamen"
             }
           ]
-        }
+        },
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          }
+        ]
       }
     },
     {
@@ -11661,6 +14092,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
           }
         ],
         "earlier": [
@@ -11669,7 +14108,27 @@
             "name": "Feldgasse",
             "source": "https://www.geschichtewiki.wien.gv.at/Feldgasse_(19,_Unterd%C3%B6bling)"
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+          }
+        ],
+        "heritage": {
+          "en": "Ruthgasse recalled the Jewish orphanage built here in 1875. Both the institution and the street name drew on the biblical figure of Ruth.",
+          "de": "Die Ruthgasse erinnerte an das 1875 errichtete israelitische Waisenhaus. Die Benennung des Hauses und der Gasse bezog sich auf die biblische Ruth.",
+          "sources": [
+            {
+              "title": "Ruthgasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Ruthgasse"
+            }
+          ]
+        }
       }
     },
     {
@@ -11721,6 +14180,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 7",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ],
         "earlier": [
@@ -11764,6 +14227,12 @@
                 "url": "https://www.parlament.gv.at/WWER/PAD_01728/index.shtml"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "second-list",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ]
       }
@@ -11817,6 +14286,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 441",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
           }
         ],
         "people": [
@@ -11844,6 +14321,16 @@
               "url": "https://commons.wikimedia.org/wiki/File:Ferdinand_L%C3%B6we.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
           }
         ]
       }
@@ -11897,6 +14384,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -11914,6 +14409,16 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Bernhard_Herschmann"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ]
       }
@@ -11963,6 +14468,10 @@
           {
             "title": "Demuthgasse",
             "url": "https://www.geschichtewiki.wien.gv.at/Demuthgasse"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "people": [
@@ -11980,6 +14489,12 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Leopold_Demuth"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ]
       }
@@ -12029,6 +14544,10 @@
           {
             "title": "Bertégasse",
             "url": "https://www.geschichtewiki.wien.gv.at/Bert%C3%A9gasse"
+          },
+          {
+            "title": "Rathaus-Nachrichten · 16.5.1942, S. 1",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3317845"
           }
         ],
         "people": [
@@ -12046,6 +14565,12 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/Heinrich_Bert%C3%A9"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "may-1942",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3317845"
           }
         ]
       }
@@ -12160,6 +14685,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1940 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/256406"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ],
         "people": [
@@ -12183,6 +14716,20 @@
               "url": "https://commons.wikimedia.org/wiki/File:Vinzent_Neuling.jpg",
               "license": "Public domain"
             }
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Neulingbr%C3%BCcke"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ]
       }
@@ -12239,6 +14786,10 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ],
         "former": true,
@@ -12271,7 +14822,23 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          }
+        ],
+        "heritage": {
+          "en": "The pacifist and Nobel Peace Prize recipient Alfred Hermann Fried was born in Vienna into a Jewish family.",
+          "de": "Der Pazifist und Friedensnobelpreisträger Alfred Hermann Fried wurde in Wien in eine jüdische Familie geboren.",
+          "sources": [
+            {
+              "title": "Alfred Hermann Fried",
+              "url": "https://www.geschichtewiki.wien.gv.at/Alfred_Hermann_Fried"
+            }
+          ]
+        }
       }
     },
     {
@@ -12332,9 +14899,31 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+            "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
           }
         ],
-        "former": true
+        "former": true,
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "id": "july-coup",
+            "source": "https://www.geschichtewiki.wien.gv.at/Leebplatz_(4,_5)"
+          },
+          {
+            "id": "april-1945",
+            "source": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
+          }
+        ]
       }
     },
     {
@@ -12390,6 +14979,18 @@
           {
             "title": "Wienbibliothek · Lehmann 1940 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/256406"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ],
         "people": [
@@ -12411,6 +15012,20 @@
                 "url": "https://www.geschichtewiki.wien.gv.at/P%C3%B6tzleinsdorfer_Schloss"
               }
             ]
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "antisemitic-1938",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
+          },
+          {
+            "id": "german-towns",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "id": "april-1947",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
           }
         ]
       }
@@ -12540,7 +15155,13 @@
             "url": "https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fennamen_von_Wien%2FLiesing"
           }
         ],
-        "incorporationUnclear": true
+        "incorporationUnclear": true,
+        "campaigns": [
+          {
+            "id": "wessel",
+            "source": "https://www.geschichtewiki.wien.gv.at/Rodauner_Stra%C3%9Fe"
+          }
+        ]
       }
     },
     {
@@ -12593,6 +15214,37 @@
             "title": "Wien Museum · Habsburgwarte",
             "url": "https://sammlung.wienmuseum.at/suche/?iconclasses=1087473"
           }
+        ],
+        "landmarks": [
+          {
+            "title": "Habsburgwarte",
+            "kind": "building",
+            "coordinates": [
+              16.293544,
+              48.270409
+            ],
+            "en": "The protected observation tower on the Hermannskogel bore the name Hermannskogelwarte during Nazi rule.",
+            "de": "Die denkmalgeschützte Aussichtswarte auf dem Hermannskogel hieß während der NS-Zeit Hermannskogelwarte.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/way/108383997"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 41927",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/D%C3%B6bling/Grinzing%E2%80%93Neustift%20am%20Wald#Q1567009"
+              },
+              {
+                "title": "Habsburgwarte",
+                "url": "https://www.geschichtewiki.wien.gv.at/Habsburgwarte"
+              },
+              {
+                "title": "Wikimedia Commons · Habsburgwarte",
+                "url": "https://commons.wikimedia.org/wiki/Category:Habsburgwarte"
+              }
+            ],
+            "bda": 41927
+          }
         ]
       }
     },
@@ -12625,8 +15277,8 @@
           }
         ],
         "note": {
-          "en": "The cultural office named the settlement after the locality of Hainbach on 14 January 1944. The city’s lexicon gives the predecessor as Guttmann Perlmuttersiedlung. It neither identifies the people behind that name nor explains the change. The 1944 entry gives Purkersdorf, while the city locates the settlement’s streets in Hadersdorf.",
-          "de": "Am 14. Jänner 1944 benannte die Kulturamtsleitung die Siedlung nach der Ortschaft Hainbach. Das Stadtlexikon nennt als Vorgängerin die Guttmann Perlmuttersiedlung. Es identifiziert weder die Namensgeber noch den Grund für die Änderung. Der Eintrag von 1944 nennt Purkersdorf, die Stadt verortet die Straßen der Siedlung in Hadersdorf."
+          "en": "In 1930 the local council approved 86 building plots on land known as the Perlmutter and Guttmann grounds in Hainbach. Reports in 1932 and 1933 call the subdivision Guttmann-Perlmutter. A 1928 court notice places Regine Perlmutter, by then married under the name Guttmann, in the locality. It does not establish ownership. On 14 January 1944 the cultural office chose the local place name for the settlement. A March report calls the previous name colloquial. Neither the notice nor the city lexicon gives the reason for the change.",
+          "de": "1930 genehmigte der Gemeinderat die Aufteilung der Perlmutter- und Guttmanngründe in Hainbach in 86 Baugründe. Berichte von 1932 und 1933 nennen die Parzellierung Guttmann-Perlmutter. Eine gerichtliche Nachricht von 1928 nennt Regine Perlmutter, nun verehelichte Guttmann, am Ort. Sie belegt kein Grundeigentum. Am 14. Jänner 1944 wählte die Kulturamtsleitung den Ortsnamen für die Siedlung. Laut Zeitungsbericht vom März war die frühere Bezeichnung im Volksmund üblich. Weder der Bericht noch das Stadtlexikon nennt einen Grund für die Änderung."
         },
         "sources": [
           {
@@ -12652,17 +15304,50 @@
           {
             "title": "Hadersdorf-Weidlingau",
             "url": "https://www.geschichtewiki.wien.gv.at/Hadersdorf-Weidlingau"
+          },
+          {
+            "title": "ANNO · Wiener Zeitung · 12.5.1928, S. 11",
+            "url": "https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=19280512&seite=11"
+          },
+          {
+            "title": "ANNO · Ostbahn-Bote · 23.2.1930, S. 10",
+            "url": "https://anno.onb.ac.at/cgi-content/anno?aid=otb&datum=19300223&seite=10"
+          },
+          {
+            "title": "ANNO · Ostbahn-Bote · 21.2.1932, S. 9",
+            "url": "https://anno.onb.ac.at/cgi-content/anno?aid=otb&datum=19320221&seite=9"
+          },
+          {
+            "title": "ANNO · Ostbahn-Bote · 19.11.1933, S. 9",
+            "url": "https://anno.onb.ac.at/cgi-content/anno?aid=otb&datum=19331119&seite=9"
+          },
+          {
+            "title": "ANNO · Ostbahn-Bote · 2.9.1934, S. 9",
+            "url": "https://anno.onb.ac.at/cgi-content/anno?aid=otb&datum=19340902&seite=9"
+          },
+          {
+            "title": "ANNO · Kleine Volks-Zeitung · 3.3.1944, S. 5",
+            "url": "https://anno.onb.ac.at/cgi-content/anno?aid=kvz&datum=19440303&seite=5"
           }
         ],
         "aliases": [
           "Hinterhainbach",
           "Siedlung Hinterhainbach",
-          "Guttmann-Perlmutter-Siedlung"
+          "Guttmann-Perlmutter-Siedlung",
+          "Guttman-Perlmutter-Siedlung",
+          "Perlmutter-Siedlung",
+          "Regine Perlmutter",
+          "Regine Guttmann",
+          "Anlage Hinter-Hainbach"
         ],
         "postwar": {
-          "en": "The entries for two streets named in 1970 use the shorter settlement name Hinterhainbach. The city also uses that form for a place where Adalbert Stifter stayed in 1835. No return to the previous dedication is recorded. The sources do not establish that the exact wording introduced in 1944 remains official.",
-          "de": "Die Einträge zu zwei 1970 benannten Straßen verwenden die kürzere Siedlungsbezeichnung Hinterhainbach. Die Stadt verwendet diese Form auch für einen Aufenthalt Adalbert Stifters im Jahr 1835. Eine Rückkehr zur früheren Widmung ist nicht belegt. Ob heute noch der genaue Wortlaut von 1944 amtlich gilt, bleibt offen.",
+          "en": "The Wiener Zeitung used the shorter name Siedlung Hinterhainbach in 1948. Two city entries for streets named in 1970 also place the settlement in Hadersdorf. The 1944 entry gives Purkersdorf. We found no evidence that the earlier dedication returned or that the exact 1944 wording remains official.",
+          "de": "Die Wiener Zeitung schrieb 1948 von der Siedlung Hinterhainbach. Auch zwei Stadteinträge zu 1970 benannten Gassen verorten die Siedlung in Hadersdorf. Der Eintrag von 1944 nennt Purkersdorf. Weder eine Rückkehr zum früheren Namen noch die heutige amtliche Geltung des genauen Wortlauts von 1944 ist belegt.",
           "sources": [
+            {
+              "title": "ANNO · Wiener Zeitung · 31.8.1948, S. 4",
+              "url": "https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=19480831&seite=4"
+            },
             {
               "title": "Hainbachgasse",
               "url": "https://www.geschichtewiki.wien.gv.at/Hainbachgasse"
@@ -12674,6 +15359,10 @@
             {
               "title": "Sofienalpenstraße",
               "url": "https://www.geschichtewiki.wien.gv.at/Sofienalpenstra%C3%9Fe"
+            },
+            {
+              "title": "OpenStreetMap · Siedlung",
+              "url": "https://www.openstreetmap.org/node/737201117"
             }
           ],
           "currentNameUnconfirmed": true
@@ -12901,6 +15590,33 @@
               }
             ]
           }
+        ],
+        "landmarks": [
+          {
+            "title": "Wilhelminenspital · Kinderspital",
+            "kind": "building",
+            "coordinates": [
+              16.300288,
+              48.210002
+            ],
+            "en": "The monument list covers the former children’s hospital pavilions. The map locates the wider hospital grounds.",
+            "de": "Die Denkmalliste erfasst die Pavillons des früheren Kinderspitals. Die Karte zeigt das gesamte Krankenhausareal.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/way/86111062"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 114091",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/Ottakring#Q64485740"
+              },
+              {
+                "title": "Wikimedia Commons · Wilhelminenspital · Kinderspital",
+                "url": "https://commons.wikimedia.org/wiki/Category:Pavilions_of_the_former_children%27s_hospital,_Klinik_Ottakring"
+              }
+            ],
+            "bda": 114091
+          }
         ]
       }
     },
@@ -12971,6 +15687,33 @@
             "year": 1863,
             "name": "K. k. Österreichisches Museum für Kunst und Industrie",
             "source": "https://www.geschichtewiki.wien.gv.at/MAK_%E2%80%93_%C3%96sterreichisches_Museum_f%C3%BCr_angewandte_Kunst"
+          }
+        ],
+        "landmarks": [
+          {
+            "title": "Museum für angewandte Kunst",
+            "kind": "building",
+            "coordinates": [
+              16.381792,
+              48.207455
+            ],
+            "en": "The protected building at Stubenring 5 housed the museum whose name changed in 1938.",
+            "de": "Im denkmalgeschützten Gebäude am Stubenring 5 befand sich das 1938 umbenannte Museum.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/way/328630899"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 40893",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/Innere%20Stadt/So%E2%80%93Z#Q478455"
+              },
+              {
+                "title": "Wikimedia Commons · Museum für angewandte Kunst",
+                "url": "https://commons.wikimedia.org/wiki/Category:%C3%96sterreichisches_Museum_f%C3%BCr_Angewandte_Kunst"
+              }
+            ],
+            "bda": 40893
           }
         ]
       }
@@ -13057,6 +15800,33 @@
             "year": 1919,
             "name": "Kunstgewerbeschule des Österreichischen Museums für Kunst und Industrie",
             "source": "https://www.geschichtewiki.wien.gv.at/Universit%C3%A4t_f%C3%BCr_angewandte_Kunst_Wien"
+          }
+        ],
+        "landmarks": [
+          {
+            "title": "Universität für angewandte Kunst",
+            "kind": "building",
+            "coordinates": [
+              16.382457,
+              48.208265
+            ],
+            "en": "The protected former arts school stands at Stubenring 3 beside the museum.",
+            "de": "Die denkmalgeschützte ehemalige Kunstgewerbeschule liegt am Stubenring 3 neben dem Museum.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/way/25427674"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 50381",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/Innere%20Stadt/So%E2%80%93Z#Q877686"
+              },
+              {
+                "title": "Wikimedia Commons · Universität für angewandte Kunst",
+                "url": "https://commons.wikimedia.org/wiki/Category:University_of_Applied_Arts_Vienna"
+              }
+            ],
+            "bda": 50381
           }
         ]
       }
@@ -13208,6 +15978,33 @@
           {
             "title": "Böhmische Hofkanzlei",
             "url": "https://www.geschichtewiki.wien.gv.at/B%C3%B6hmische_Hofkanzlei"
+          }
+        ],
+        "landmarks": [
+          {
+            "title": "Böhmische Hofkanzlei",
+            "kind": "building",
+            "coordinates": [
+              16.370097,
+              48.211714
+            ],
+            "en": "The former Bohemian Court Chancellery at Judenplatz 11 houses the Administrative Court.",
+            "de": "Die ehemalige Böhmische Hofkanzlei am Judenplatz 11 beherbergt den Verwaltungsgerichtshof.",
+            "sources": [
+              {
+                "title": "OpenStreetMap",
+                "url": "https://www.openstreetmap.org/relation/150983"
+              },
+              {
+                "title": "Wiki Loves Monuments · BDA 1206",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Wien/Innere%20Stadt/Hi%E2%80%93K#Q1019747"
+              },
+              {
+                "title": "Wikimedia Commons · Böhmische Hofkanzlei",
+                "url": "https://commons.wikimedia.org/wiki/Category:B%C3%B6hmische_Hofkanzlei"
+              }
+            ],
+            "bda": 1206
           }
         ]
       }
@@ -13401,7 +16198,13 @@
             }
           }
         ],
-        "yearUnknown": true
+        "yearUnknown": true,
+        "campaigns": [
+          {
+            "id": "wessel",
+            "source": "https://www.geschichtewiki.wien.gv.at/Kardinal-Piffl-Heim"
+          }
+        ]
       }
     },
     {
@@ -13482,6 +16285,208 @@
               }
             ]
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.31277,
+          48.190776
+        ]
+      },
+      "properties": {
+        "id": "max-reinhardt-gasse",
+        "municipality": "Wien",
+        "districts": [
+          14
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Josef-Reiter-Gasse",
+            "year": 1940,
+            "source": "https://www.geschichtewiki.wien.gv.at/Josef-Reiter-Gasse_(14)"
+          },
+          {
+            "name": "Max-Reinhardt-Gasse",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/Max-Reinhardt-Gasse"
+          }
+        ],
+        "note": {
+          "en": "The city opened this lane when part of the Zichy palace park was divided into plots. On 23 September 1940 it named the new street for composer Josef Reiter, a supporter of National Socialism since the 1920s. On 15 February 1949 the culture committee replaced his name with that of theatre director Max Reinhardt. The municipal bulletin presents the measures as part of denazification. It gives no separate reason for removing Reiter’s name.",
+          "de": "Bei der Parzellierung eines Teils des Parks des Palais Zichy entstand diese Gasse. Am 23. September 1940 wurde sie nach dem Komponisten Josef Reiter benannt, einem Anhänger des Nationalsozialismus seit den 1920er Jahren. Am 15. Februar 1949 ersetzte der Kulturausschuss diese Widmung durch eine an den Theaterregisseur Max Reinhardt. Die Stadt ordnete das Maßnahmenpaket der Entnazifizierung zu. Eine eigene Begründung zur Streichung Reiters fehlt."
+        },
+        "sources": [
+          {
+            "title": "Josef-Reiter-Gasse (14)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Josef-Reiter-Gasse_(14)"
+          },
+          {
+            "title": "Max-Reinhardt-Gasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Max-Reinhardt-Gasse"
+          },
+          {
+            "title": "Josef Reiter",
+            "url": "https://www.geschichtewiki.wien.gv.at/Josef_Reiter"
+          },
+          {
+            "title": "Österreichisches Musiklexikon · Reiter, Familie",
+            "url": "https://www.musiklexikon.ac.at/ml/musik_R/Reiter_Familie.xml"
+          },
+          {
+            "title": "ANNO · Neuigkeits-Welt-Blatt · 6.10.1940, S. 4",
+            "url": "https://anno.onb.ac.at/cgi-content/anno?aid=nws&datum=19401006&seite=4"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          },
+          {
+            "title": "Max Reinhardt",
+            "url": "https://www.geschichtewiki.wien.gv.at/Max_Reinhardt"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Josef-Reiter-Gasse_(14)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+          }
+        ],
+        "aliases": [
+          "Josef Reiter",
+          "Max Reinhardt",
+          "Max Goldmann"
+        ],
+        "people": [
+          {
+            "name": "Josef Reiter",
+            "years": "1862–1939",
+            "forName": "Josef-Reiter-Gasse",
+            "bio": {
+              "en": "Reiter conducted at the Burgtheater. The Nazi city administration gave him an honorary grave. In 2004 Vienna revoked this status after a review of honours granted under Nazi rule.",
+              "de": "Reiter war Kapellmeister am Burgtheater. Die nationalsozialistische Stadtverwaltung widmete ihm ein Ehrengrab. 2004 erklärte Wien diesen Status nach der Überprüfung der Grabwidmungen aus der NS-Zeit für ungültig."
+            },
+            "sources": [
+              {
+                "title": "Josef Reiter",
+                "url": "https://www.geschichtewiki.wien.gv.at/Josef_Reiter"
+              },
+              {
+                "title": "Österreichisches Musiklexikon · Reiter, Familie",
+                "url": "https://www.musiklexikon.ac.at/ml/musik_R/Reiter_Familie.xml"
+              }
+            ]
+          },
+          {
+            "name": "Max Reinhardt",
+            "years": "1873–1943",
+            "forName": "Max-Reinhardt-Gasse",
+            "bio": {
+              "en": "Born Max Goldmann, Reinhardt directed theatres in Berlin and Vienna. He left Austria in 1938 and died in New York. The municipal bulletin gives 1944 as his death year. His biography records 1943.",
+              "de": "Der als Max Goldmann geborene Regisseur leitete Theater in Berlin und Wien. 1938 verließ er Österreich. Er starb in New York. Die Rathaus-Korrespondenz nennt als Todesjahr 1944, die Biografie 1943."
+            },
+            "sources": [
+              {
+                "title": "Max Reinhardt",
+                "url": "https://www.geschichtewiki.wien.gv.at/Max_Reinhardt"
+              },
+              {
+                "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 150",
+                "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153430"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.30016,
+          48.232318
+        ]
+      },
+      "properties": {
+        "id": "himmelmutterweg",
+        "municipality": "Wien",
+        "districts": [
+          17
+        ],
+        "kind": "street",
+        "firstNaming": true,
+        "history": [
+          {
+            "name": "Karl-Penka-Gasse",
+            "year": 1942,
+            "source": "https://www.geschichtewiki.wien.gv.at/Karl-Penka-Gasse_(17)"
+          },
+          {
+            "name": "Himmelmutterweg",
+            "year": 1949,
+            "source": "https://www.geschichtewiki.wien.gv.at/Himmelmutterweg"
+          }
+        ],
+        "note": {
+          "en": "The city announced a new street name on 16 May 1942. The proposed sign credited Karl Penka with the racist theory that “Aryans” originated in northern Europe. On 15 February 1949 the city announced the change to Himmelmutterweg in its review of Nazi names. The bulletin calls this an old field name. The lexicon records earlier informal use and suggests an inn sign. No individual explanation for the removal is given.",
+          "de": "Am 16. Mai 1942 meldete die Stadt eine Neubenennung. Die vorgesehene Tafel würdigte Karl Penka als Begründer der rassistischen Theorie einer nordischen Herkunft der „Arier“. Am 15. Februar 1949 meldete die Stadt im Zuge der Entnazifizierung die Umbenennung in Himmelmutterweg. Laut Mitteilung war dies ein alter Riedname. Das Stadtlexikon nennt eine frühere inoffizielle Verwendung und vermutet ein Wirtshausschild als Ursprung. Eine Begründung für die Streichung im Einzelfall fehlt."
+        },
+        "sources": [
+          {
+            "title": "Karl-Penka-Gasse (17)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Karl-Penka-Gasse_(17)"
+          },
+          {
+            "title": "Himmelmutterweg",
+            "url": "https://www.geschichtewiki.wien.gv.at/Himmelmutterweg"
+          },
+          {
+            "title": "Rathaus-Nachrichten · 16.5.1942, S. 1",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3317845"
+          },
+          {
+            "title": "Rathaus-Nachrichten · 16.5.1942, S. 2",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3317846"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 147",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153427"
+          },
+          {
+            "title": "Rathaus-Korrespondenz · 15.2.1949, Bl. 152",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+          }
+        ],
+        "campaigns": [
+          {
+            "id": "first-names",
+            "source": "https://www.geschichtewiki.wien.gv.at/Karl-Penka-Gasse_(17)"
+          },
+          {
+            "id": "february-1949",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3153432"
+          },
+          {
+            "id": "may-1942",
+            "source": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3317845"
+          }
+        ],
+        "aliases": [
+          "Karl Penka"
         ]
       }
     }
