@@ -489,8 +489,8 @@
           }
         ],
         "note": {
-          "en": "This section of Augustinerstraße behind the State Opera was renamed for the centenary of the Vienna Philharmonic.",
-          "de": "Dieser Abschnitt der Augustinerstraße hinter der Staatsoper erhielt seinen Namen zum hundertjährigen Bestehen der Wiener Philharmoniker."
+          "en": "The section behind the State Opera took its name in April 1942 for the Vienna Philharmonic’s centenary. In 1842 Otto Nicolai had conducted the first concert with musicians from the Court Opera. In 1938 the Nazis forced Jewish musicians out. Members of the orchestra were murdered in the Holocaust.",
+          "de": "Der Abschnitt hinter der Staatsoper erhielt im April 1942 zum hundertjährigen Bestehen der Wiener Philharmoniker seinen Namen. 1842 hatte Otto Nicolai das erste Konzert mit Musikern der Hofoper geleitet. 1938 vertrieben die Nationalsozialisten jüdische Musiker aus dem Orchester. Mitglieder wurden im Holocaust ermordet."
         },
         "sources": [
           {
@@ -508,6 +508,14 @@
           {
             "title": "Wienbibliothek · Handbuch der Stadt Wien 1944, S. 116",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/1493366"
+          },
+          {
+            "title": "Wiener Philharmoniker",
+            "url": "https://www.geschichtewiki.wien.gv.at/Wiener_Philharmoniker"
+          },
+          {
+            "title": "Wiener Philharmoniker · 1938–1945",
+            "url": "https://www.wienerphilharmoniker.at/en/orchestra/history/nationalsozialismus"
           }
         ],
         "photo": {
@@ -521,7 +529,21 @@
             "name": "Augustinergasse",
             "source": "https://www.geschichtewiki.wien.gv.at/Augustinerstra%C3%9Fe"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "Historian Birgit Nemec lists this very section as Philharmonikerstraße both before and after liberation. The city restored Rathausplatz in the same district in April 1945. Its order gives no reason for leaving the orchestra’s name in place.",
+          "de": "Die Historikerin Birgit Nemec führt diesen Abschnitt vor und nach der Befreiung als Philharmonikerstraße. Im selben Bezirk erhielt der Rathausplatz im April 1945 seinen Namen zurück. Der Erlass erklärt nicht, warum die Widmung an das Orchester bestehen blieb.",
+          "sources": [
+            {
+              "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+              "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
+            },
+            {
+              "title": "Birgit Nemec · Tabelle 3 · 2013, S. 39",
+              "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=41"
+            }
+          ]
+        }
       }
     },
     {
@@ -2171,8 +2193,8 @@
           }
         ],
         "note": {
-          "en": "The new name commemorated Ludwig Bojanus.",
-          "de": "Die neue Bezeichnung erinnerte an Ludwig Bojanus."
+          "en": "On 27 August 1943 the cultural office in Vienna named this street in Essling after Ludwig Heinrich von Bojanus, a professor of veterinary medicine in Vilnius. The municipal entry for Heinrich-Kolben-Straße gives no biography of Kolben.",
+          "de": "Am 27. August 1943 benannte das Wiener Kulturamt diese Straße in Essling nach Ludwig Heinrich von Bojanus, Professor für Tierheilkunde in Wilna. Der städtische Eintrag zur Heinrich-Kolben-Straße enthält keine Angaben zur Person Kolbens."
         },
         "sources": [
           {
@@ -2190,7 +2212,48 @@
         ],
         "aliases": [
           "Heinrich-Kolben-Gasse"
-        ]
+        ],
+        "people": [
+          {
+            "name": "Ludwig Heinrich von Bojanus",
+            "years": "1776–1827",
+            "forName": "Bojanusgasse",
+            "bio": {
+              "en": "Bojanus studied animals through comparative anatomy. He illustrated the anatomy of the European pond turtle in his book Anatome Testudinis Europaeae and also studied the aurochs.",
+              "de": "Bojanus erforschte Tiere mit den Methoden der vergleichenden Anatomie. In seinem Werk Anatome Testudinis Europaeae stellte er den Körperbau der Europäischen Sumpfschildkröte dar. Auch den Auerochsen untersuchte er."
+            },
+            "sources": [
+              {
+                "title": "Bojanusgasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Bojanusgasse"
+              },
+              {
+                "title": "Wikipedia · Ludwig Heinrich von Bojanus",
+                "url": "https://de.wikipedia.org/wiki/Ludwig_Heinrich_von_Bojanus"
+              }
+            ],
+            "portrait": {
+              "file": "portraits/bojanusgasse.png",
+              "credit": "Mateusz Przybylski / Motiejus Psibilskis",
+              "url": "https://commons.wikimedia.org/wiki/File:Bojanus_Ludwig_Heinrich_1776-1827.png",
+              "license": "Public domain"
+            }
+          }
+        ],
+        "postwar": {
+          "en": "The April 1947 announcement covered districts 1–21. Essling belonged to district 22. Vienna’s history of street names mentions scientific dedications among those allowed to stand, but it does not identify a decision on Bojanus.",
+          "de": "Die Mitteilung vom April 1947 bezog sich auf die Bezirke 1 bis 21. Essling gehörte zum 22. Bezirk. Die Wiener Straßennamengeschichte nennt wissenschaftliche Widmungen als mögliche Ausnahmen, nennt aber keinen Beschluss zu Bojanus.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+            },
+            {
+              "title": "Straßennamen",
+              "url": "https://www.geschichtewiki.wien.gv.at/Stra%C3%9Fennamen"
+            }
+          ]
+        }
       }
     },
     {
@@ -2222,8 +2285,8 @@
           }
         ],
         "note": {
-          "en": "In 1942, several streets and paths in the Schwarzlackenau area received names drawn from local wildlife.",
-          "de": "1942 erhielten mehrere Gassen und Wege in der Schwarzlackenau Namen aus der heimischen Tierwelt."
+          "en": "On 2 February 1942, Traubengasse in Schwarzlackenau became Brachsengasse. The name refers to the freshwater bream, a fish in the carp family. The earlier name Traubengasse also occurs in Liesing.",
+          "de": "Am 2. Februar 1942 wurde aus dem Straßennamen Traubengasse in der Schwarzlackenau der Name Brachsengasse. Er verweist auf den Brachsen, einen Süßwasserfisch aus der Familie der Karpfen. Den früheren Namen Traubengasse gibt es auch in Liesing."
         },
         "sources": [
           {
@@ -2233,8 +2296,38 @@
           {
             "title": "Traubengasse (21)",
             "url": "https://www.geschichtewiki.wien.gv.at/Traubengasse_(21)"
+          },
+          {
+            "title": "Schwarzlackenau",
+            "url": "https://www.geschichtewiki.wien.gv.at/Schwarzlackenau"
+          },
+          {
+            "title": "Traubengasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Traubengasse"
+          },
+          {
+            "title": "Meyerbeergasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "The 1947 list of restorations in Floridsdorf omits Traubengasse. Reusing the name today would duplicate a street in Liesing. The records give no indication that officials cited duplication in this case.",
+          "de": "Die Floridsdorfer Liste von 1947 enthält keine Traubengasse. Heute würde eine Rückbenennung den Namen einer Gasse in Liesing verdoppeln. Ob diese Überlegung damals eine Rolle spielte, ist nicht belegt.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+            },
+            {
+              "title": "Traubengasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Traubengasse"
+            },
+            {
+              "title": "Birgit Nemec · Zweite Republik · 2013, S. 43",
+              "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=45"
+            }
+          ]
+        }
       }
     },
     {
@@ -2342,8 +2435,8 @@
           }
         ],
         "note": {
-          "en": "The name commemorates the brothers Alois and Karl Albert, who died in an accident. The archive gives 1938 as the probable year.",
-          "de": "Der Name erinnert an die bei einem Unfall verstorbenen Brüder Alois und Karl Albert. Das Archiv vermutet die Umbenennung im Jahr 1938."
+          "en": "The earlier Albertgasse became Brüder-Albert-Gasse, probably in 1938. The city identifies the brothers as Alois and Karl Albert, two local barrel makers who died while emptying a cesspit in 1936. The record leaves the exact naming date open.",
+          "de": "Aus der Albertgasse wurde vermutlich 1938 die Brüder-Albert-Gasse. Die Stadt nennt die Fassbinder Alois und Karl Albert als Namensgeber. Beide kamen 1936 bei der Räumung einer Senkgrube ums Leben. Der genaue Tag der Benennung ist offen."
         },
         "sources": [
           {
@@ -2360,7 +2453,61 @@
           }
         ],
         "incorporationUnclear": true,
-        "approximateYear": true
+        "approximateYear": true,
+        "people": [
+          {
+            "name": "Alois Albert",
+            "years": "1904–1936",
+            "forName": "Brüder-Albert-Gasse",
+            "bio": {
+              "en": "Alois was the elder of the two brothers. The street commemorates the brothers together. The earlier entry for Albertgasse in Erlaa does not specify whom that name honoured.",
+              "de": "Alois war der ältere der beiden Brüder. Die Gasse erinnert an beide gemeinsam. Der Eintrag zur früheren Albertgasse in Erlaa lässt offen, wem dieser Name galt."
+            },
+            "sources": [
+              {
+                "title": "Brüder-Albert-Gasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Br%C3%BCder-Albert-Gasse"
+              },
+              {
+                "title": "Albertgasse (23)",
+                "url": "https://www.geschichtewiki.wien.gv.at/Albertgasse_(23)"
+              }
+            ]
+          },
+          {
+            "name": "Karl Albert",
+            "years": "1909–1936",
+            "forName": "Brüder-Albert-Gasse",
+            "bio": {
+              "en": "Karl worked in the same trade as Alois. The brothers made wooden barrels. They died two years before Erlaa became part of Greater Vienna.",
+              "de": "Karl war wie sein Bruder Alois Fassbinder. Beide stellten Holzfässer her und starben zwei Jahre vor der Eingemeindung Erlaas in Groß-Wien."
+            },
+            "sources": [
+              {
+                "title": "Brüder-Albert-Gasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Br%C3%BCder-Albert-Gasse"
+              },
+              {
+                "title": "Groß-Wien",
+                "url": "https://www.geschichtewiki.wien.gv.at/Gro%C3%9F-Wien"
+              }
+            ]
+          }
+        ],
+        "postwar": {
+          "en": "A return to Albertgasse would have duplicated the name of a street in Josefstadt that honours Duke Albert of Saxony-Teschen. Vienna often avoided duplicate addresses. No record consulted ties that practice to a decision here.",
+          "de": "Mit der Rückkehr zur Albertgasse hätte es eine zweite gleichnamige Straße neben der Josefstädter Albertgasse gegeben. Diese ehrt Herzog Albert von Sachsen-Teschen. Die Stadt vermied oft doppelte Namen. Ein solcher Entscheidungsgrund ist hier nicht belegt.",
+          "sources": [
+            {
+              "title": "Albertgasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Albertgasse"
+            },
+            {
+              "title": "Birgit Nemec · Zweite Republik · 2013, S. 43",
+              "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=45"
+            }
+          ]
+        }
       }
     },
     {
@@ -2473,8 +2620,8 @@
           }
         ],
         "note": {
-          "en": "In 1942, several streets and paths in the Schwarzlackenau area received names drawn from local wildlife.",
-          "de": "1942 erhielten mehrere Gassen und Wege in der Schwarzlackenau Namen aus der heimischen Tierwelt."
+          "en": "On 2 February 1942, Hasenweg in Schwarzlackenau became Bussardgasse. The name refers to the buzzard, a bird of prey. Both names refer to animals. The earlier path took its name from the hare.",
+          "de": "Am 2. Februar 1942 wurde aus dem Straßennamen Hasenweg in der Schwarzlackenau der Name Bussardgasse. Er verweist auf den Bussard, einen Greifvogel. Beide Namen beziehen sich auf Tiere. Der frühere Weg trug den Hasen im Namen."
         },
         "sources": [
           {
@@ -2484,8 +2631,30 @@
           {
             "title": "Hasenweg (21)",
             "url": "https://www.geschichtewiki.wien.gv.at/Hasenweg_(21)"
+          },
+          {
+            "title": "Schwarzlackenau",
+            "url": "https://www.geschichtewiki.wien.gv.at/Schwarzlackenau"
+          },
+          {
+            "title": "Meyerbeergasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "On 15 April 1947 the city restored composer Giacomo Meyerbeer’s name in Schwarzlackenau, reversing the change to Silchergasse. Both animal names from 1942, Bussardgasse and nearby Sperbergasse, survived. The district list gives no reason for leaving Hasenweg out.",
+          "de": "Am 15. April 1947 kehrte in der Schwarzlackenau der Name des Komponisten Giacomo Meyerbeer anstelle der Silchergasse zurück. Die Tiernamen Bussardgasse und Sperbergasse aus dem Jahr 1942 blieben. Die Bezirksliste erklärt nicht, warum der Hasenweg fehlt.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+            },
+            {
+              "title": "Meyerbeergasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
+            }
+          ]
+        }
       }
     },
     {
@@ -2593,8 +2762,8 @@
           }
         ],
         "note": {
-          "en": "The name of actor Bogumil Dawison was replaced with that of Josef Anton Stranitzky.",
-          "de": "Der Name des Schauspielers Bogumil Dawison wurde durch jenen von Josef Anton Stranitzky ersetzt."
+          "en": "On 9 December 1938 one actor replaced another on this street sign. Bogumil Dawison, a Burgtheater actor born in Warsaw, had been honoured here since 1930. The city chose Josef Anton Stranitzky, famous for his comic stage character Hanswurst. The press office listed the street as “Davisongasse” among the names it targeted as Jewish.",
+          "de": "Am 9. Dezember 1938 ersetzte die Stadt einen Schauspieler durch einen anderen. Seit 1930 erinnerte die Gasse an den in Warschau geborenen Burgschauspieler Bogumil Dawison. Jetzt ehrte sie Josef Anton Stranitzky, berühmt für seine Bühnenfigur Hanswurst. Auf der Liste der von der Stadt als jüdisch eingestuften und deshalb entfernten Namen steht die Gasse als „Davisongasse“."
         },
         "sources": [
           {
@@ -2608,6 +2777,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ],
         "people": [
@@ -2635,7 +2812,49 @@
               "url": "https://commons.wikimedia.org/wiki/File:Bogumil_Dawison_as_Richard_III_by_Friedrich_von_Amerling.jpg",
               "license": "Public domain"
             }
+          },
+          {
+            "name": "Josef Anton Stranitzky",
+            "years": "1676–1726",
+            "forName": "Stranitzkygasse",
+            "bio": {
+              "en": "An actor, puppeteer and theatre director, Stranitzky won audiences in a wooden theatre on the Neuer Markt. His Hanswurst brought a popular comic voice to parodies of courtly drama.",
+              "de": "Der Schauspieler, Puppenspieler und Theaterleiter gewann sein Publikum in einem Holztheater am Neuen Markt. Als Hanswurst parodierte er mit derber Komik das höfische Theater."
+            },
+            "sources": [
+              {
+                "title": "Josef Anton Stranitzky",
+                "url": "https://www.geschichtewiki.wien.gv.at/Josef_Anton_Stranitzky"
+              },
+              {
+                "title": "Wikipedia · Joseph Anton Stranitzky",
+                "url": "https://de.wikipedia.org/wiki/Joseph_Anton_Stranitzky"
+              }
+            ],
+            "portrait": {
+              "file": "portraits/stranitzkygasse.jpg",
+              "credit": "Hanswurst, ca. 1720",
+              "url": "https://commons.wikimedia.org/wiki/File:Stranitzky.jpg",
+              "license": "Public domain"
+            }
           }
+        ],
+        "postwar": {
+          "en": "The 1947 list for Meidling restored Biedermanngasse and Weißenthurngasse. It omits Dawisongasse. The city’s account of exceptions for cultural figures could fit Stranitzky, but the list gives no reason for this omission.",
+          "de": "Für Meidling verzeichnet die Liste von 1947 die Rückkehr der Biedermanngasse und der Weißenthurngasse. Die Dawisongasse fehlt. Die von der Stadt beschriebenen Ausnahmen für kulturelle Widmungen könnten auf Stranitzky zutreffen. Die Liste begründet die Auslassung nicht.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+            },
+            {
+              "title": "Straßennamen",
+              "url": "https://www.geschichtewiki.wien.gv.at/Stra%C3%9Fennamen"
+            }
+          ]
+        },
+        "aliases": [
+          "Davisongasse"
         ]
       }
     },
@@ -2738,8 +2957,8 @@
           }
         ],
         "note": {
-          "en": "On 26 April 1938, Mauer reinstated the name Sillerplatz, replacing a dedication to the Austrian chancellor Engelbert Dollfuß from 1934.",
-          "de": "Am 26. April 1938 führte Mauer den Namen Sillerplatz wieder ein und hob die Benennung nach Bundeskanzler Engelbert Dollfuß von 1934 auf."
+          "en": "Mauer first chose the name Sillerplatz on 25 November 1927. The council replaced it with a dedication to Chancellor Engelbert Dollfuß on 7 March 1934. The municipal administration brought back the name of allotment organiser Franz Josef Siller on 26 April 1938.",
+          "de": "Der Gemeinderat von Mauer wählte am 25. November 1927 den Namen Sillerplatz. Am 7. März 1934 ersetzte er ihn durch eine Widmung an Bundeskanzler Engelbert Dollfuß. Am 26. April 1938 stellte die Gemeindeverwaltung den Namen des Kleingartenorganisators Franz Josef Siller wieder her."
         },
         "sources": [
           {
@@ -2777,8 +2996,52 @@
               "url": "https://commons.wikimedia.org/wiki/File:Engelbert_Dollfuss.png",
               "license": "Public domain"
             }
+          },
+          {
+            "name": "Franz Josef Siller",
+            "years": "1893–1924",
+            "forName": "Sillerplatz",
+            "bio": {
+              "en": "Siller headed Vienna’s allotment office during the First World War. He helped people use vacant land to grow vegetables when food was scarce. In 1925 gardening associations dedicated a memorial to him in Währing.",
+              "de": "Siller leitete im Ersten Weltkrieg die Wiener Kleingartenstelle. Als Lebensmittel knapp waren, half er, brachliegendes Land für den Gemüseanbau zu erschließen. 1925 widmeten ihm Gartenvereine in Währing einen Gedenkstein."
+            },
+            "sources": [
+              {
+                "title": "Franz Josef Siller",
+                "url": "https://www.geschichtewiki.wien.gv.at/Franz_Josef_Siller"
+              },
+              {
+                "title": "Franz-Siller-Denkmal",
+                "url": "https://www.geschichtewiki.wien.gv.at/Franz-Siller-Denkmal"
+              },
+              {
+                "title": "Wikipedia · Franz Siller",
+                "url": "https://de.wikipedia.org/wiki/Franz_Siller"
+              }
+            ]
           }
-        ]
+        ],
+        "earlier": [
+          {
+            "year": 1927,
+            "name": "Sillerplatz",
+            "source": "https://www.geschichtewiki.wien.gv.at/Sillerplatz"
+          }
+        ],
+        "postwar": {
+          "en": "Keeping Sillerplatz preserved a dedication from the First Republic. Even while the square bore Dollfuß’s name, Mauer had named Sillergasse in 1934 and Sillerpark in 1936. The sources record no postwar vote on reinstating the Dollfuß dedication.",
+          "de": "Erhalten blieb eine Widmung aus der Ersten Republik. Selbst als der Platz nach Dollfuß hieß, benannte Mauer die Sillergasse 1934 und den Sillerpark 1936. Ein Nachkriegsbeschluss über eine Rückkehr zum Namen Dollfuß ist in den Quellen nicht belegt.",
+          "sources": [
+            {
+              "title": "Sillergasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Sillergasse"
+            },
+            {
+              "title": "Sillerpark",
+              "url": "https://www.geschichtewiki.wien.gv.at/Sillerpark"
+            }
+          ]
+        }
       }
     },
     {
@@ -2860,8 +3123,8 @@
           }
         ],
         "note": {
-          "en": "On 9 December 1938, painter Johann Friedrich Overbeck replaced jurist and social reformer Julius Ofner as the street’s namesake.",
-          "de": "Am 9. Dezember 1938 trat der Maler Johann Friedrich Overbeck als Namensgeber an die Stelle des Juristen und Sozialpolitikers Julius Ofner."
+          "en": "Mauer had honoured Julius Ofner, a Jewish lawyer and social reformer, in 1927. On 9 December 1938 Vienna replaced his name with that of Johann Friedrich Overbeck. The press office included the Mauer street in its list of dedications removed on antisemitic grounds.",
+          "de": "Mauer ehrte 1927 den jüdischen Juristen und Sozialreformer Julius Ofner. Am 9. Dezember 1938 ersetzte Wien seinen Namen durch den des Malers Johann Friedrich Overbeck. Die Pressestelle führte die Gasse in Mauer auf ihrer Liste der aus antisemitischen Gründen ersetzten Widmungen."
         },
         "sources": [
           {
@@ -2871,6 +3134,14 @@
           {
             "title": "Overbeckgasse",
             "url": "https://www.geschichtewiki.wien.gv.at/Overbeckgasse"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 6",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313753"
           }
         ],
         "people": [
@@ -2902,8 +3173,47 @@
               "url": "https://commons.wikimedia.org/wiki/File:Ofner_Julius.png",
               "license": "Public domain"
             }
+          },
+          {
+            "name": "Johann Friedrich Overbeck",
+            "years": "1789–1869",
+            "forName": "Overbeckgasse",
+            "bio": {
+              "en": "Overbeck trained at the Academy of Fine Arts in Vienna. He helped found the Brotherhood of St Luke and moved to Rome, where he became a leading figure among the Nazarenes, painters who sought to renew religious art.",
+              "de": "Overbeck studierte an der Wiener Akademie der bildenden Künste. Er war Mitbegründer des Lukasbundes und übersiedelte nach Rom. Dort zählte er zu den führenden Nazarenern, die die religiöse Malerei erneuern wollten."
+            },
+            "sources": [
+              {
+                "title": "Overbeckgasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Overbeckgasse"
+              },
+              {
+                "title": "Wikipedia · Friedrich Overbeck",
+                "url": "https://de.wikipedia.org/wiki/Friedrich_Overbeck"
+              }
+            ],
+            "portrait": {
+              "file": "portraits/overbeckgasse.jpg",
+              "credit": "Johann Friedrich Overbeck, 1830",
+              "url": "https://commons.wikimedia.org/wiki/File:Johann_Friedrich_Overbeck_Selbstbildnis_1830.jpg",
+              "license": "Public domain"
+            }
           }
-        ]
+        ],
+        "postwar": {
+          "en": "Vienna restored Ofnergasse in Leopoldstadt on 15 February 1949. It also put Ofner’s monument back, provisionally in 1948 and permanently in 1954. The records do not say why the same honour was withheld in Mauer or whether the other street affected that choice.",
+          "de": "In der Leopoldstadt erhielt die Ofnergasse am 15. Februar 1949 ihren Namen zurück. Auch Ofners Denkmal kehrte zurück, 1948 provisorisch und 1954 endgültig. Warum die Widmung in Mauer ausblieb und ob die andere Gasse dabei eine Rolle spielte, geht aus den Quellen nicht hervor.",
+          "sources": [
+            {
+              "title": "Ofnergasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Ofnergasse"
+            },
+            {
+              "title": "Ofnerdenkmal",
+              "url": "https://www.geschichtewiki.wien.gv.at/Ofnerdenkmal"
+            }
+          ]
+        }
       }
     },
     {
@@ -3456,8 +3766,8 @@
           }
         ],
         "note": {
-          "en": "In 1942, several streets and paths in the Schwarzlackenau area received names drawn from local wildlife.",
-          "de": "1942 erhielten mehrere Gassen und Wege in der Schwarzlackenau Namen aus der heimischen Tierwelt."
+          "en": "On 2 February 1942, Jägersteig in Schwarzlackenau became Entensteig. The name refers to the ducks that the city’s lexicon describes as abundant here. The earlier name means hunters’ path.",
+          "de": "Am 2. Februar 1942 wurde aus dem Straßennamen Jägersteig in der Schwarzlackenau der Name Entensteig. Er verweist auf die laut Stadtlexikon hier zahlreichen Enten. Der frühere Name verwies auf Jäger."
         },
         "sources": [
           {
@@ -3467,8 +3777,30 @@
           {
             "title": "Jägersteig (21)",
             "url": "https://www.geschichtewiki.wien.gv.at/J%C3%A4gersteig_(21)"
+          },
+          {
+            "title": "Schwarzlackenau",
+            "url": "https://www.geschichtewiki.wien.gv.at/Schwarzlackenau"
+          },
+          {
+            "title": "Meyerbeergasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "The 1947 Floridsdorf list records four restorations. Jägersteig was absent. The district continued to draw on local geography. In 1986 the committee chose In der Schwarzlackenau to preserve the old field name. No comparable explanation for retaining Entensteig appears in these records.",
+          "de": "Die Floridsdorfer Liste von 1947 nennt vier Rückbenennungen. Der Jägersteig fehlt. Einen späteren Bezug zur Landschaft begründete der Gemeinderatsausschuss ausdrücklich. 1986 wählte er „In der Schwarzlackenau“, um den alten Flurnamen zu bewahren. Warum der Entensteig blieb, geht aus den Unterlagen nicht hervor.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+            },
+            {
+              "title": "In der Schwarzlackenau",
+              "url": "https://www.geschichtewiki.wien.gv.at/In_der_Schwarzlackenau"
+            }
+          ]
+        }
       }
     },
     {
@@ -3921,8 +4253,8 @@
           }
         ],
         "note": {
-          "en": "The street had been named after Heinrich Giese in October 1937. In April 1938 it regained its earlier name.",
-          "de": "Die Straße war im Oktober 1937 nach Heinrich Giese benannt worden. Im April 1938 erhielt sie ihren früheren Namen zurück."
+          "en": "The name Michaelerstraße dates to 1876. It recalls the Barnabite order at St Michael’s church in the inner city, which owned land here in Währing. The mayor reversed the October 1937 dedication to priest and educator Heinrich Giese on 24 April 1938.",
+          "de": "Der Name Michaelerstraße stammt von 1876. Er erinnert an die Barnabiten bei der Michaelerkirche in der Inneren Stadt, die hier in Währing Grund besaßen. Am 24. April 1938 nahm der Bürgermeister die Widmung vom Oktober 1937 an den Priester und Pädagogen Heinrich Giese zurück."
         },
         "sources": [
           {
@@ -3932,6 +4264,14 @@
           {
             "title": "Michaelerstraße",
             "url": "https://www.geschichtewiki.wien.gv.at/Michaelerstra%C3%9Fe"
+          },
+          {
+            "title": "Michaelerkirche",
+            "url": "https://www.geschichtewiki.wien.gv.at/Michaelerkirche"
+          },
+          {
+            "title": "Barnabitenkloster",
+            "url": "https://www.geschichtewiki.wien.gv.at/Barnabitenkloster"
           }
         ],
         "people": [
@@ -3950,7 +4290,24 @@
               }
             ]
           }
-        ]
+        ],
+        "earlier": [
+          {
+            "year": 1876,
+            "name": "Michaelerstraße",
+            "source": "https://www.geschichtewiki.wien.gv.at/Michaelerstra%C3%9Fe"
+          }
+        ],
+        "postwar": {
+          "en": "The name that survived was already six decades old when Giesestraße briefly replaced it. In 1947 the city listed four other reversals in Währing, including Karlweisgasse. It gave no explanation for leaving Michaelerstraße in place.",
+          "de": "Die Straße hatte bereits rund sechs Jahrzehnte Michaelerstraße geheißen, als sie kurz den Namen Giesestraße trug. 1947 verzeichnete die Stadt vier andere Rückbenennungen in Währing, darunter die Karlweisgasse. Für den Verbleib der Michaelerstraße nannte sie keinen Grund.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+            }
+          ]
+        }
       }
     },
     {
@@ -3982,8 +4339,8 @@
           }
         ],
         "note": {
-          "en": "The new name commemorated Ernst Rüdiger von Starhemberg.",
-          "de": "Die neue Bezeichnung erinnerte an Ernst Rüdiger von Starhemberg."
+          "en": "In December 1938 the city inserted Graf, meaning count. Both forms commemorated Ernst Rüdiger von Starhemberg, who commanded Vienna’s defence during the Ottoman siege of 1683. The dedication predates 1863. The municipal press office said the title would prevent confusion with the former leader of the Heimwehr, a paramilitary movement.",
+          "de": "Im Dezember 1938 fügte die Stadt den Titel „Graf“ ein. Beide Fassungen ehrten Ernst Rüdiger von Starhemberg, der 1683 die Verteidigung Wiens während der osmanischen Belagerung leitete. Die Widmung bestand schon vor 1863. Laut städtischer Pressestelle sollte der Titel eine Verwechslung mit dem ehemaligen Führer der paramilitärischen Heimwehr verhindern."
         },
         "sources": [
           {
@@ -3997,13 +4354,17 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 7",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313754"
           }
         ],
         "people": [
           {
             "name": "Ernst Rüdiger Starhemberg",
             "years": "1638–1701",
-            "forName": "Starhemberggasse",
+            "forName": "Starhemberggasse · Graf-Starhemberg-Gasse",
             "bio": {
               "en": "Starhemberg commanded the defence of Vienna during the Ottoman siege of 1683. In 1938 the street name was expanded to include his title.",
               "de": "Starhemberg leitete 1683 die Verteidigung Wiens während der osmanischen Belagerung. 1938 wurde sein Titel in den Straßennamen aufgenommen."
@@ -4019,7 +4380,17 @@
               }
             ]
           }
-        ]
+        ],
+        "postwar": {
+          "en": "Dropping Graf would have changed the wording while leaving the same commander on the sign. The April 1945 order restored three other names in Wieden. It records no discussion of the title here.",
+          "de": "Eine Streichung von „Graf“ hätte am Namensgeber nichts geändert. Die Anordnung vom April 1945 stellte auf der Wieden drei andere Namen wieder her. Eine Diskussion über den Titel ist darin nicht dokumentiert.",
+          "sources": [
+            {
+              "title": "WStLA · Beschluss 27.4.1945, Schreiben 8.6.1945 · Nemec 2013, S. 38",
+              "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=40"
+            }
+          ]
+        }
       }
     },
     {
@@ -4051,8 +4422,8 @@
           }
         ],
         "note": {
-          "en": "In 1942, several streets and paths in the Schwarzlackenau area received names drawn from local wildlife.",
-          "de": "1942 erhielten mehrere Gassen und Wege in der Schwarzlackenau Namen aus der heimischen Tierwelt."
+          "en": "On 2 January 1942, Gründergasse in Schwarzlackenau became Uhugasse. The name refers to the eagle-owl. The municipal lexicon dates this decision a month before the group of February changes.",
+          "de": "Am 2. Jänner 1942 wurde aus dem Straßennamen Gründergasse in der Schwarzlackenau der Name Uhugasse. Er verweist auf den Uhu. Das Stadtlexikon datiert diesen Beschluss einen Monat vor die Gruppe der Umbenennungen im Februar."
         },
         "sources": [
           {
@@ -4062,8 +4433,30 @@
           {
             "title": "Uhugasse",
             "url": "https://www.geschichtewiki.wien.gv.at/Uhugasse"
+          },
+          {
+            "title": "Schwarzlackenau",
+            "url": "https://www.geschichtewiki.wien.gv.at/Schwarzlackenau"
+          },
+          {
+            "title": "Meyerbeergasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "The 1947 decision in this neighbourhood restored Meyerbeergasse in place of Silchergasse. The city’s announcement records no proposal to bring back Gründergasse. Uhugasse and the seven animal names adopted nearby in February 1942 all survive in the city’s street register.",
+          "de": "1947 kehrte im selben Viertel die Meyerbeergasse anstelle der Silchergasse zurück. Einen Vorschlag zur Rückbenennung der Gründergasse erwähnt die Stadt nicht. Im Wiener Straßengraphen finden sich heute die Uhugasse und alle sieben Tiernamen, die im Februar 1942 in der Nachbarschaft vergeben wurden.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+            },
+            {
+              "title": "Meyerbeergasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
+            }
+          ]
+        }
       }
     },
     {
@@ -4594,15 +4987,60 @@
           }
         ],
         "note": {
-          "en": "Rampenstraße was an unofficial local name. The official dedication to Georg Hauger dates to July 1940.",
-          "de": "Rampenstraße war eine inoffizielle Bezeichnung. Die amtliche Benennung nach Georg Hauger erfolgte im Juli 1940."
+          "en": "On 27 July 1940 the cultural office named this street in Simmering after Georg Hauger, an officer who fought in the Tyrolean uprising of 1809. The name Rampenstraße had circulated locally without official status.",
+          "de": "Am 27. Juli 1940 benannte das Kulturamt die Straße in Simmering nach Georg Hauger, einem Offizier, der 1809 am Tiroler Aufstand teilgenommen hatte. Rampenstraße war eine ortsübliche, nicht amtliche Bezeichnung."
         },
         "sources": [
           {
             "title": "Haugerstraße",
             "url": "https://www.geschichtewiki.wien.gv.at/Haugerstra%C3%9Fe"
           }
-        ]
+        ],
+        "people": [
+          {
+            "name": "Georg Hauger",
+            "years": "1792–1859",
+            "forName": "Haugerstraße",
+            "bio": {
+              "en": "As a student Hauger joined the Tyrolean uprising against Bavaria. He later managed the prison in Leopoldstadt from 1838 to 1856. The Austrian Biographical Lexicon and the city’s biography give 1859 as his death year. The street entry gives 1858.",
+              "de": "Als Student schloss sich Hauger dem Tiroler Aufstand gegen Bayern an. Von 1838 bis 1856 leitete er das Strafhaus in der Leopoldstadt. Das Österreichische Biographische Lexikon und die städtische Biografie nennen 1859 als Todesjahr, der Straßeneintrag 1858."
+            },
+            "sources": [
+              {
+                "title": "Georg Hauger",
+                "url": "https://www.geschichtewiki.wien.gv.at/Georg_Hauger"
+              },
+              {
+                "title": "Haugerstraße",
+                "url": "https://www.geschichtewiki.wien.gv.at/Haugerstra%C3%9Fe"
+              },
+              {
+                "title": "Österreichisches Biographisches Lexikon 2, S. 213",
+                "url": "https://www.biographien.ac.at/oebl_2/213.pdf"
+              }
+            ],
+            "portrait": {
+              "file": "portraits/haugerstrasse.jpg",
+              "credit": "Georg Hauger, 19. Jh.",
+              "url": "https://commons.wikimedia.org/wiki/File:Georg-hauger.jpg",
+              "license": "Public domain"
+            }
+          }
+        ],
+        "postwar": {
+          "en": "There was no earlier official dedication to reinstate here. The April 1947 list for Simmering records a return to Paul-Heyse-Gasse elsewhere, with no reference to Rampenstraße. The sources give no decision on Hauger’s name.",
+          "de": "Hier gab es keine frühere amtliche Widmung, die man hätte wiederherstellen können. Die Liste vom April 1947 nennt für Simmering die Rückkehr zur Paul-Heyse-Gasse an anderer Stelle. Eine Entscheidung zu Hauger ist nicht belegt.",
+          "sources": [
+            {
+              "title": "Haugerstraße",
+              "url": "https://www.geschichtewiki.wien.gv.at/Haugerstra%C3%9Fe"
+            },
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 441",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
+            }
+          ]
+        }
       }
     },
     {
@@ -4634,8 +5072,8 @@
           }
         ],
         "note": {
-          "en": "In 1942, several streets and paths in the Schwarzlackenau area received names drawn from local wildlife.",
-          "de": "1942 erhielten mehrere Gassen und Wege in der Schwarzlackenau Namen aus der heimischen Tierwelt."
+          "en": "On 2 February 1942, Hausgasse in Schwarzlackenau became Sperbergasse. The name refers to the sparrowhawk, a bird of prey. The same day, the nearby Hasenweg became Bussardgasse.",
+          "de": "Am 2. Februar 1942 wurde aus dem Straßennamen Hausgasse in der Schwarzlackenau der Name Sperbergasse. Er verweist auf den Sperber, einen Greifvogel. Am selben Tag wurde der nahe Hasenweg zur Bussardgasse."
         },
         "sources": [
           {
@@ -4645,8 +5083,34 @@
           {
             "title": "Sperbergasse",
             "url": "https://www.geschichtewiki.wien.gv.at/Sperbergasse"
+          },
+          {
+            "title": "Schwarzlackenau",
+            "url": "https://www.geschichtewiki.wien.gv.at/Schwarzlackenau"
+          },
+          {
+            "title": "Bussardgasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Bussardgasse"
+          },
+          {
+            "title": "Meyerbeergasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "Neither Hausgasse nor nearby Hasenweg appears among the four Floridsdorf restorations announced in 1947. The names of the two birds of prey continued in use together. Nature names were also popular after the war, though the sources give no reason for this particular choice.",
+          "de": "Weder die Hausgasse noch der nahe Hasenweg steht unter den vier Floridsdorfer Rückbenennungen von 1947. Beide Greifvogelnamen blieben in Gebrauch. Naturbezeichnungen waren auch nach dem Krieg beliebt. Eine Begründung für den Einzelfall fehlt.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+            },
+            {
+              "title": "Birgit Nemec · Zweite Republik · 2013, S. 42",
+              "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=44"
+            }
+          ]
+        }
       }
     },
     {
@@ -4678,8 +5142,8 @@
           }
         ],
         "note": {
-          "en": "In 1942, several streets and paths in the Schwarzlackenau area received names drawn from local wildlife.",
-          "de": "1942 erhielten mehrere Gassen und Wege in der Schwarzlackenau Namen aus der heimischen Tierwelt."
+          "en": "On 2 February 1942, Heideweg in Schwarzlackenau became Dachsensteig. The name refers to the badger, a member of the weasel family. The lexicon links both Heideweg and Dirndlweg to the present path. It also spells the first name Haideweg.",
+          "de": "Am 2. Februar 1942 wurde aus dem Straßennamen Heideweg in der Schwarzlackenau der Name Dachsensteig. Er verweist auf den Dachs, einen Vertreter der Marderfamilie. Das Lexikon ordnet dem heutigen Steig sowohl den Heideweg als auch den Dirndlweg zu. Für den ersten Namen nennt es auch die Schreibweise Haideweg."
         },
         "sources": [
           {
@@ -4689,7 +5153,41 @@
           {
             "title": "Dachsensteig",
             "url": "https://www.geschichtewiki.wien.gv.at/Dachsensteig"
+          },
+          {
+            "title": "Schwarzlackenau",
+            "url": "https://www.geschichtewiki.wien.gv.at/Schwarzlackenau"
+          },
+          {
+            "title": "Dirndlweg (21)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Dirndlweg_(21)"
+          },
+          {
+            "title": "Meyerbeergasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
           }
+        ],
+        "postwar": {
+          "en": "The 1947 Floridsdorf list mentions neither earlier name. Both led to the same entry in 1942, so the record does not establish which stretch a restoration of either name would have covered.",
+          "de": "Die Floridsdorfer Liste von 1947 enthält keinen der beiden früheren Namen. Beide verweisen seit 1942 auf denselben Steig. Welcher Abschnitt bei einer Rückbenennung jeweils gemeint gewesen wäre, bleibt offen.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+            },
+            {
+              "title": "Dirndlweg (21)",
+              "url": "https://www.geschichtewiki.wien.gv.at/Dirndlweg_(21)"
+            },
+            {
+              "title": "Heideweg (21, Schwarzlackenau)",
+              "url": "https://www.geschichtewiki.wien.gv.at/Heideweg_(21,_Schwarzlackenau)"
+            }
+          ]
+        },
+        "aliases": [
+          "Haideweg",
+          "Dirndlweg"
         ]
       }
     },
@@ -4815,8 +5313,8 @@
           }
         ],
         "note": {
-          "en": "In 1942, several streets and paths in the Schwarzlackenau area received names drawn from local wildlife.",
-          "de": "1942 erhielten mehrere Gassen und Wege in der Schwarzlackenau Namen aus der heimischen Tierwelt."
+          "en": "On 2 February 1942, Heinemannweg in Schwarzlackenau became Fischottergasse. The name refers to the otter, which lives along the banks of rivers and lakes. The city indexes the predecessor as Heinemannweg but calls it Heinemanngasse in its entry for the new street.",
+          "de": "Am 2. Februar 1942 wurde aus dem Straßennamen Heinemannweg in der Schwarzlackenau der Name Fischottergasse. Er verweist auf den Fischotter, der an Fluss- und Seeufern lebt. Die Stadt führt den Vorgänger als Heinemannweg, nennt ihn im Eintrag zur heutigen Gasse aber Heinemanngasse."
         },
         "sources": [
           {
@@ -4826,7 +5324,36 @@
           {
             "title": "Fischottergasse",
             "url": "https://www.geschichtewiki.wien.gv.at/Fischottergasse"
+          },
+          {
+            "title": "Schwarzlackenau",
+            "url": "https://www.geschichtewiki.wien.gv.at/Schwarzlackenau"
+          },
+          {
+            "title": "Meyerbeergasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
           }
+        ],
+        "postwar": {
+          "en": "Neither spelling of the old name appears in the city’s 1947 list for Floridsdorf. The two entries do not identify Heinemann. The surname alone cannot establish whom it honoured or why it disappeared.",
+          "de": "Keine der beiden Namensformen steht in der Floridsdorfer Liste von 1947. Die beiden Einträge sagen nicht, wer Heinemann war. Aus dem Familiennamen allein lässt sich weder die Widmung noch der Grund für ihr Verschwinden ableiten.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+            },
+            {
+              "title": "Heinemannweg (21)",
+              "url": "https://www.geschichtewiki.wien.gv.at/Heinemannweg_(21)"
+            },
+            {
+              "title": "Fischottergasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Fischottergasse"
+            }
+          ]
+        },
+        "aliases": [
+          "Heinemanngasse"
         ]
       }
     },
@@ -5121,8 +5648,8 @@
           }
         ],
         "note": {
-          "en": "The city restored the earlier name Pfarrplatz on 27 June 1943. Hermaplatz had commemorated Herma von Schuschnigg.",
-          "de": "Die Stadt stellte am 27. Juni 1943 den früheren Namen Pfarrplatz wieder her. Hermaplatz hatte an Herma von Schuschnigg erinnert."
+          "en": "On 27 June 1943 the square regained its older name, referring to St James’s Church at Pfarrplatz 3. From 1935 it had commemorated Herma von Schuschnigg, wife of Chancellor Kurt Schuschnigg.",
+          "de": "Am 27. Juni 1943 erhielt der Platz seinen älteren Namen nach der Jakobskirche am Pfarrplatz 3 zurück. Ab 1935 hatte er an Herma von Schuschnigg erinnert, die Frau des Bundeskanzlers Kurt Schuschnigg."
         },
         "sources": [
           {
@@ -5132,6 +5659,10 @@
           {
             "title": "Pfarrplatz",
             "url": "https://www.geschichtewiki.wien.gv.at/Pfarrplatz"
+          },
+          {
+            "title": "Jakobskirche (Heiligenstädter Kirche)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Jakobskirche_(Heiligenst%C3%A4dter_Kirche)"
           }
         ],
         "earlier": [
@@ -5140,7 +5671,21 @@
             "name": "Pfarrplatz",
             "source": "https://www.geschichtewiki.wien.gv.at/Pfarrplatz"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "Reinstating Hermaplatz would have revived a dedication from Austria’s authoritarian regime. In April 1947 the city announced several other reversals in Döbling, including Peter-Altenberg-Gasse. It gave no reason for leaving the church name here.",
+          "de": "Mit Hermaplatz wäre eine Widmung aus dem österreichischen Ständestaat zurückgekehrt. Im April 1947 meldete die Stadt für Döbling mehrere andere Rückbenennungen, darunter die Peter-Altenberg-Gasse. Warum der Kirchenname blieb, erklärte sie nicht.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+            },
+            {
+              "title": "Hermaplatz (19)",
+              "url": "https://www.geschichtewiki.wien.gv.at/Hermaplatz_(19)"
+            }
+          ]
+        }
       }
     },
     {
@@ -5250,8 +5795,8 @@
           }
         ],
         "note": {
-          "en": "The new name commemorated Johann Eduard Hofmokl.",
-          "de": "Die neue Bezeichnung erinnerte an Johann Eduard Hofmokl."
+          "en": "The Nazis replaced Zappertgasse with Hofmoklgasse in 1938. The district museum traces the earlier name to textile manufacturer Carl (Karl) Zappert and his family. The family had converted to Catholicism, but the regime classified them as Jewish. The replacement honoured surgeon Johann Eduard Hofmokl.",
+          "de": "Die Nationalsozialisten ersetzten 1938 die Zappertgasse durch die Hofmoklgasse. Das Bezirksmuseum führt die frühere Widmung auf den Textilfabrikanten Carl (Karl) Zappert und seine Familie zurück. Trotz ihres Übertritts zum Katholizismus stufte das Regime die Familie als jüdisch ein. Die neue Widmung galt dem Chirurgen Johann Eduard Hofmokl."
         },
         "sources": [
           {
@@ -5269,6 +5814,18 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Bezirksmuseum 15 · Die Zapperts",
+            "url": "https://bm15blog.wordpress.com/2025/11/10/die-zapperts-fabrikantenfamilie-aus-sechshaus/"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
           }
         ],
         "earlier": [
@@ -5277,7 +5834,52 @@
             "name": "Sackgasse",
             "source": "https://www.geschichtewiki.wien.gv.at/Sackgasse_(15)"
           }
-        ]
+        ],
+        "aliases": [
+          "Carl Zappert",
+          "Karl Zappert"
+        ],
+        "people": [
+          {
+            "name": "Johann Eduard Hofmokl",
+            "years": "1840–1900",
+            "forName": "Hofmoklgasse",
+            "bio": {
+              "en": "Hofmokl led the surgical department of the children’s hospital in Leopoldstadt in 1873. He later worked at the General Polyclinic and from 1881 as a senior physician at the Rudolfstiftung.",
+              "de": "Hofmokl leitete 1873 die Chirurgie des Leopoldstädter Kinderspitals. Später arbeitete er an der Allgemeinen Poliklinik und ab 1881 als Primararzt an der Rudolfstiftung."
+            },
+            "sources": [
+              {
+                "title": "Johann Eduard Hofmokl",
+                "url": "https://www.geschichtewiki.wien.gv.at/Johann_Eduard_Hofmokl"
+              }
+            ],
+            "portrait": {
+              "file": "portraits/hofmoklgasse.png",
+              "credit": "Viktor Angerer",
+              "url": "https://commons.wikimedia.org/wiki/File:Hofrat_Johann_Hofmokl_(Sport_und_Salon_1900).png",
+              "license": "Public domain"
+            }
+          }
+        ],
+        "postwar": {
+          "en": "The district museum found a pattern in the six local changes it studied. The city removed the German dedications without Viennese ties. Hofmokl and Jurek both had careers in Vienna. The museum found no direct link between Hofmokl and this district, and no new street for the Zapperts. This is a local historian’s interpretation of the outcome.",
+          "de": "Das Bezirksmuseum sieht bei sechs untersuchten Änderungen ein Muster. Deutsche Widmungen ohne Wienbezug verschwanden. Hofmokl und Jurek hatten beide in Wien gewirkt. Für Hofmokl fand das Museum keinen direkten Bezug zum Bezirk, für die Zapperts keine neue Gasse. Das ist eine historische Deutung des Ergebnisses.",
+          "sources": [
+            {
+              "title": "Bezirksmuseum 15 · Rückwidmungen nach 1945",
+              "url": "https://bm15blog.wordpress.com/2025/03/03/als-aus-dem-henriettenplatz-der-scharnhorstplatz-wurde/"
+            },
+            {
+              "title": "Bezirksmuseum 15 · Die Zapperts",
+              "url": "https://bm15blog.wordpress.com/2025/11/10/die-zapperts-fabrikantenfamilie-aus-sechshaus/"
+            },
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+            }
+          ]
+        }
       }
     },
     {
@@ -6025,8 +6627,8 @@
           }
         ],
         "note": {
-          "en": "The new name commemorated Wilhelm August Jurek.",
-          "de": "Die neue Bezeichnung erinnerte an Wilhelm August Jurek."
+          "en": "On 9 December 1938 the city removed the name of Henriette von Pereira-Arnstein, a benefactor and salon host, from the map of Rudolfsheim. The district museum identifies this as part of the erasure of the Jewish history of the Arnstein family. The new name honours composer Wilhelm August Jurek.",
+          "de": "Am 9. Dezember 1938 verschwand der Name der Wohltäterin und Salonnière Henriette von Pereira-Arnstein vom Stadtplan Rudolfsheims. Das Bezirksmuseum ordnet die Umbenennung dem Versuch zu, die jüdische Geschichte der Familie Arnstein auszulöschen. Der neue Name ehrt den Komponisten Wilhelm August Jurek."
         },
         "sources": [
           {
@@ -6040,6 +6642,18 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Bezirksmuseum 15 · Pereiragasse",
+            "url": "https://bm15blog.wordpress.com/2024/08/19/mordversuch-und-selbstmord-in-der-pereiragasse/"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "people": [
@@ -6063,8 +6677,41 @@
               "url": "https://commons.wikimedia.org/wiki/File:Friedrich_von_Amerling_-_Henriette_Baronin_Pereira-Arnstein_mit_ihrer_Tochter_Flora_-_2593_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
               "license": "Public domain"
             }
+          },
+          {
+            "name": "Wilhelm August Jurek",
+            "years": "1870–1934",
+            "forName": "Jurekgasse",
+            "bio": {
+              "en": "Jurek grew up in the district and composed the Deutschmeister-Regimentsmarsch while serving in the regiment. The film Die Deutschmeister recalled him in 1955. The city’s biography distinguishes later political uses of his music from his own views, which remain unknown.",
+              "de": "Jurek wuchs im Bezirk auf und komponierte während seiner Militärzeit den Deutschmeister-Regimentsmarsch. Der Film Die Deutschmeister erinnerte 1955 an ihn. Die städtische Biografie unterscheidet die politische Vereinnahmung von Jureks Werk von seiner persönlichen Haltung, über die nichts bekannt ist."
+            },
+            "sources": [
+              {
+                "title": "Wilhelm August Jurek",
+                "url": "https://www.geschichtewiki.wien.gv.at/Wilhelm_August_Jurek"
+              },
+              {
+                "title": "W. A. Jurek · Grabrelief, Zentralfriedhof",
+                "url": "https://commons.wikimedia.org/wiki/File:August_jurek_relief.jpg"
+              }
+            ]
           }
-        ]
+        ],
+        "postwar": {
+          "en": "Vienna restored two other dedications to the Arnstein family, Arnsteingasse and Henriettenplatz. The district museum suggests that Jurek’s ties to Vienna helped his name survive. He spent his last years in the district. The German figures whose names the city removed had no such ties. We found no council statement explaining the choice.",
+          "de": "Mit Arnsteingasse und Henriettenplatz kehrten zwei andere Namen aus der Familie Arnstein zurück. Als Erklärung für den Fortbestand der Jurekgasse verweist das Bezirksmuseum auf Jureks Bezug zu Wien. Er verbrachte seine letzten Jahre im Bezirk. Den deutschen Persönlichkeiten, deren Namen verschwanden, fehlte dieser Bezug. Eine amtliche Begründung für die Auswahl haben wir nicht gefunden.",
+          "sources": [
+            {
+              "title": "Bezirksmuseum 15 · Rückwidmungen nach 1945",
+              "url": "https://bm15blog.wordpress.com/2025/03/03/als-aus-dem-henriettenplatz-der-scharnhorstplatz-wurde/"
+            },
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 27.4.1970",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3416030"
+            }
+          ]
+        }
       }
     },
     {
@@ -6180,8 +6827,8 @@
           }
         ],
         "note": {
-          "en": "The square’s 1912 name returned in April 1939. From 1934 it had commemorated chancellor Engelbert Dollfuß.",
-          "de": "Im April 1939 kehrte der Platzname von 1912 zurück. Seit 1934 hatte der Platz an Bundeskanzler Engelbert Dollfuß erinnert."
+          "en": "Kriemhild, Siegfried’s wife in the Nibelungen saga, gave the square its name in 1912. The surrounding streets also bear names from the story. In 1934 it became Kanzlerplatz in memory of Engelbert Dollfuß. The city restored Kriemhildplatz on 26 April 1939.",
+          "de": "Seit 1912 erinnerte der Platz an Kriemhild, Siegfrieds Frau in der Nibelungensage. Auch umliegende Straßen tragen Namen aus der Sage. 1934 wurde er zum Gedenken an Engelbert Dollfuß zum Kanzlerplatz. Am 26. April 1939 stellte die Stadt den Namen Kriemhildplatz wieder her."
         },
         "sources": [
           {
@@ -6191,11 +6838,15 @@
           {
             "title": "Kriemhildplatz",
             "url": "https://www.geschichtewiki.wien.gv.at/Kriemhildplatz"
+          },
+          {
+            "title": "Nibelungenviertel",
+            "url": "https://www.geschichtewiki.wien.gv.at/Nibelungenviertel"
           }
         ],
         "earlier": [
           {
-            "year": null,
+            "year": 1912,
             "name": "Kriemhildplatz",
             "source": "https://www.geschichtewiki.wien.gv.at/Kriemhildplatz"
           }
@@ -6226,7 +6877,21 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "postwar": {
+          "en": "The pre-1934 literary name survived. On 8 November 1984 the city named part of the square Burjanplatz after Hildegard Burjan. That decision documents a change of extent, with no explanation of why the rest kept its name.",
+          "de": "Der literarische Name aus der Zeit vor 1934 blieb erhalten. Am 8. November 1984 benannte die Stadt einen Teil des Platzes nach Hildegard Burjan in Burjanplatz um. Der Beschluss belegt die Verkleinerung des Platzes. Warum der übrige Teil seinen Namen behielt, bleibt offen.",
+          "sources": [
+            {
+              "title": "Burjanplatz",
+              "url": "https://www.geschichtewiki.wien.gv.at/Burjanplatz"
+            },
+            {
+              "title": "Kriemhildplatz",
+              "url": "https://www.geschichtewiki.wien.gv.at/Kriemhildplatz"
+            }
+          ]
+        }
       }
     },
     {
@@ -6258,8 +6923,8 @@
           }
         ],
         "note": {
-          "en": "The new name commemorated Carl Löwe.",
-          "de": "Die neue Bezeichnung erinnerte an Carl Löwe."
+          "en": "On 9 December 1938 Vienna replaced Neuwallgasse with the name of the German composer Carl Loewe. The official street sign uses the spelling Karl Löwe. The city’s entries disagree on when the earlier name first appeared, placing it in the 1860s or in 1894. The press office identified Neuwallgasse as a target of the antisemitic campaign. The history of Wilhelmsdorf records local brickworks owned by Ignaz Ritter von Neuwall. The street entries leave open which member of the family the name honoured.",
+          "de": "Am 9. Dezember 1938 ersetzte Wien die Neuwallgasse durch eine Widmung an den deutschen Komponisten Carl Loewe. Der Straßenname verwendet die Schreibweise Karl Löwe. Das Stadtlexikon datiert den früheren Namen je nach Eintrag in die 1860er Jahre oder auf 1894. Die Pressestelle führte die Neuwallgasse in der Liste der aus antisemitischen Gründen entfernten Namen. Die Ortsgeschichte von Wilhelmsdorf erwähnt die Ziegeleien des Ignaz Ritter von Neuwall. Welches Familienmitglied die Gasse ehrte, bleibt in den Straßeneinträgen offen."
         },
         "sources": [
           {
@@ -6273,8 +6938,69 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Robert-Franz-Gasse (12)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Robert-Franz-Gasse_(12)"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 4",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313751"
+          },
+          {
+            "title": "Wilhelmsdorf",
+            "url": "https://www.geschichtewiki.wien.gv.at/Wilhelmsdorf"
           }
-        ]
+        ],
+        "aliases": [
+          "Carl Loewe",
+          "Karl Loewe"
+        ],
+        "people": [
+          {
+            "name": "Carl Löwe",
+            "years": "1796–1869",
+            "forName": "Karl-Löwe-Gasse",
+            "bio": {
+              "en": "Johann Carl Gottfried Loewe was a cantor and organist in Stettin, now Szczecin. He performed his own settings of narrative poems for voice and piano, including Archibald Douglas and Tom der Reimer.",
+              "de": "Johann Carl Gottfried Loewe wirkte als Kantor und Organist in Stettin, heute Szczecin. Er trug eigene Balladen für Singstimme und Klavier vor, darunter Archibald Douglas und Tom der Reimer."
+            },
+            "sources": [
+              {
+                "title": "Carl Löwe",
+                "url": "https://www.geschichtewiki.wien.gv.at/Carl_L%C3%B6we"
+              },
+              {
+                "title": "Wikipedia · Carl Loewe",
+                "url": "https://de.wikipedia.org/wiki/Carl_Loewe"
+              }
+            ],
+            "portrait": {
+              "file": "portraits/karl-loewe-gasse.jpg",
+              "credit": "Carl Loewe",
+              "url": "https://commons.wikimedia.org/wiki/File:Carl_Loewe.jpg",
+              "license": "Public domain"
+            }
+          }
+        ],
+        "postwar": {
+          "en": "The 1947 list restored Weißenthurngasse in the same district, replacing another composer’s name, Robert-Franz-Gasse. That comparison shows the limits of explaining the survival of Löwe’s name by his musical career alone. The committee gives no reason for this street.",
+          "de": "Im selben Bezirk ersetzte die Stadt 1947 die Robert-Franz-Gasse, ebenfalls eine Komponistenwidmung, durch die Weißenthurngasse. Löwes Beruf allein erklärt den Fortbestand seines Namens also kaum. Eine Begründung für diese Gasse fehlt.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+            },
+            {
+              "title": "Straßennamen",
+              "url": "https://www.geschichtewiki.wien.gv.at/Stra%C3%9Fennamen"
+            }
+          ]
+        }
       }
     },
     {
@@ -6306,8 +7032,8 @@
           }
         ],
         "note": {
-          "en": "Cherry trees planted along the avenue in Essling gave it its new name in January 1943.",
-          "de": "Die entlang der Allee in Essling gepflanzten Kirschbäume gaben ihr im Jänner 1943 den neuen Namen."
+          "en": "On 27 January 1943 the cultural office named the avenue in Essling after the cherry trees planted along it. Lobaustraße had referred to the Lobau, the Danube floodplain on the river’s left bank.",
+          "de": "Am 27. Jänner 1943 benannte das Kulturamt die Allee in Essling nach den dort gepflanzten Kirschbäumen. Der frühere Name Lobaustraße verwies auf das Augebiet am linken Donauufer."
         },
         "sources": [
           {
@@ -6321,8 +7047,26 @@
           {
             "title": "Wienbibliothek · Handbuch der Stadt Wien 1941, S. 1548",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/1492523"
+          },
+          {
+            "title": "Lobau",
+            "url": "https://www.geschichtewiki.wien.gv.at/Lobau"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "The 1947 declaration about reversing street names stopped at district 21. Essling lay in district 22. The city’s later entry records the opening of a recreation area here in 1999, but no decision on the former name.",
+          "de": "Die Erklärung von 1947 über Rückbenennungen reichte nur bis zum 21. Bezirk. Essling lag im 22. Bezirk. Die spätere Stadtchronik verzeichnet hier 1999 die Eröffnung eines Erholungsgebiets, aber keine Entscheidung zur Lobaustraße.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+            },
+            {
+              "title": "Kirschenallee",
+              "url": "https://www.geschichtewiki.wien.gv.at/Kirschenallee"
+            }
+          ]
+        }
       }
     },
     {
@@ -6354,8 +7098,8 @@
           }
         ],
         "note": {
-          "en": "In 1942, several streets and paths in the Schwarzlackenau area received names drawn from local wildlife.",
-          "de": "1942 erhielten mehrere Gassen und Wege in der Schwarzlackenau Namen aus der heimischen Tierwelt."
+          "en": "On 2 February 1942, Hauptgasse in Schwarzlackenau became Kormorangasse. The name refers to the cormorant, a diving waterbird. The old name simply meant main lane.",
+          "de": "Am 2. Februar 1942 wurde aus dem Straßennamen Hauptgasse in der Schwarzlackenau der Name Kormorangasse. Er verweist auf den Kormoran, einen tauchenden Wasservogel. Der alte Name bezeichnete die Hauptgasse der Siedlung."
         },
         "sources": [
           {
@@ -6365,8 +7109,30 @@
           {
             "title": "Hauptgasse (21)",
             "url": "https://www.geschichtewiki.wien.gv.at/Hauptgasse_(21)"
+          },
+          {
+            "title": "Schwarzlackenau",
+            "url": "https://www.geschichtewiki.wien.gv.at/Schwarzlackenau"
+          },
+          {
+            "title": "Meyerbeergasse",
+            "url": "https://www.geschichtewiki.wien.gv.at/Meyerbeergasse"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "In April 1947 the city listed four restorations in Floridsdorf, including Meyerbeergasse. It did not list Hauptgasse. The later preference for nature names offers context, but no individual decision to retain Kormorangasse appears in the sources reviewed.",
+          "de": "Im April 1947 meldete die Stadt vier Rückbenennungen in Floridsdorf, darunter die Meyerbeergasse. Der Name Hauptgasse fehlt. Naturbezeichnungen waren auch in der Nachkriegszeit beliebt. Einen Beschluss zur Beibehaltung des Namens Kormorangasse nennen die geprüften Quellen nicht.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+            },
+            {
+              "title": "Birgit Nemec · Zweite Republik · 2013, S. 42",
+              "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=44"
+            }
+          ]
+        }
       }
     },
     {
@@ -6398,8 +7164,8 @@
           }
         ],
         "note": {
-          "en": "The street was extended and renamed on 20 May 1939. Its name recalls the actors Maximilian and Wilhelmine Korn.",
-          "de": "Am 20. Mai 1939 wurde die Straße verlängert und umbenannt. Ihr Name erinnert an das Schauspielerehepaar Maximilian und Wilhelmine Korn."
+          "en": "The name commemorates a married couple, the Burgtheater actors Wilhelmine and Maximilian Korn. On 20 May 1939 the mayor extended the street and changed the ending from Straße to Gasse. The city expressly records that its dedication stayed the same.",
+          "de": "Namensgeber waren das Burgschauspielerpaar Wilhelmine und Maximilian Korn. Der Bürgermeister verlängerte die Straße am 20. Mai 1939 und änderte die Endung von „Straße“ zu „Gasse“. Laut Stadtlexikon blieb der Grund der Benennung ausdrücklich gleich."
         },
         "sources": [
           {
@@ -6415,10 +7181,10 @@
           {
             "name": "Maximilian Korn",
             "years": "1782–1854",
-            "forName": "Kornstraße",
+            "forName": "Kornstraße · Korngasse",
             "bio": {
-              "en": "The actor appeared on the stage of the Burgtheater in Vienna.",
-              "de": "Der Schauspieler stand in Wien auf der Bühne des Burgtheaters."
+              "en": "Maximilian Korn married Wilhelmine Stephanie in 1806. His Burgtheater career spanned some 250 roles and more than 5,700 performances before he left the theatre in 1850.",
+              "de": "Maximilian Korn heiratete 1806 Wilhelmine Stephanie. Am Burgtheater spielte er bis zu seinem Abschied 1850 rund 250 Rollen in mehr als 5.700 Vorstellungen."
             },
             "sources": [
               {
@@ -6430,8 +7196,47 @@
                 "url": "https://sammlung.wienmuseum.at/suche/?iconclasses=1439642"
               }
             ]
+          },
+          {
+            "name": "Wilhelmine Korn",
+            "years": "1786–1843",
+            "forName": "Kornstraße · Korngasse",
+            "bio": {
+              "en": "Born Stephanie, she made her official Burgtheater debut in 1802. In 1819 she played Recha at the first Viennese performance of Lessing’s Nathan the Wise.",
+              "de": "Die geborene Stephanie debütierte 1802 offiziell am Burgtheater. Bei der Wiener Erstaufführung von Lessings Nathan der Weise 1819 spielte sie Recha."
+            },
+            "sources": [
+              {
+                "title": "Wilhelmine Korn",
+                "url": "https://www.geschichtewiki.wien.gv.at/Wilhelmine_Korn"
+              },
+              {
+                "title": "Korngasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Korngasse"
+              }
+            ],
+            "portrait": {
+              "file": "portraits/korngasse.jpg",
+              "credit": "Wilhelmine Korn",
+              "url": "https://commons.wikimedia.org/wiki/File:WilhelmineKorn.jpg",
+              "license": "Public domain"
+            }
           }
-        ]
+        ],
+        "postwar": {
+          "en": "Restoring the 1912 spelling would not have brought back a displaced honouree. For Hernals, the 1947 bulletin records the return of Goldscheidgasse. It is silent on the change of suffix here.",
+          "de": "Die Rückkehr zur Form von 1912 hätte keine verdrängte Widmung wiederhergestellt. Für Hernals meldete die Stadt 1947 die Rückkehr der Goldscheidgasse. Zur Endung der Korngasse äußerte sie sich nicht.",
+          "sources": [
+            {
+              "title": "Kornstraße (17)",
+              "url": "https://www.geschichtewiki.wien.gv.at/Kornstra%C3%9Fe_(17)"
+            },
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+            }
+          ]
+        }
       }
     },
     {
@@ -8671,12 +9476,12 @@
           {
             "year": 1944,
             "name": "An der Hölle",
-            "source": "https://www.geschichtewiki.wien.gv.at/Schlesingerstra%C3%9Fe_(10)"
+            "source": "https://www.geschichtewiki.wien.gv.at/An_der_H%C3%B6lle_(Verkehrsfl%C3%A4che)"
           }
         ],
         "note": {
-          "en": "The street in Oberlaa lay in the district of Schwechat under Greater Vienna. Today it is part of Favoriten.",
-          "de": "Die Straße in Oberlaa lag in Groß-Wien im Bezirk Schwechat. Heute gehört sie zu Favoriten."
+          "en": "The cultural office chose an old field name for this Oberlaa street on 5 July 1944. The municipal lexicon records An der Hölle on cadastral sheets from 1818. It suggests that Hölle here may derive from Höhle, meaning cave. The origin remains uncertain.",
+          "de": "Für die Straße in Oberlaa wählte das Kulturamt am 5. Juli 1944 einen alten Riednamen. Das Stadtlexikon belegt „An der Hölle“ auf Blättern des Franziszeischen Katasters von 1818. „Hölle“ könnte hier auf „Höhle“ zurückgehen. Die Herkunft ist ungeklärt."
         },
         "sources": [
           {
@@ -8686,8 +9491,30 @@
           {
             "title": "An der Hölle",
             "url": "https://www.geschichtewiki.wien.gv.at/An_der_H%C3%B6lle"
+          },
+          {
+            "title": "An der Hölle (Verkehrsfläche)",
+            "url": "https://www.geschichtewiki.wien.gv.at/An_der_H%C3%B6lle_(Verkehrsfl%C3%A4che)"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "Oberlaa belonged to the district of Schwechat in Greater Vienna, outside the 1947 announcement for districts 1–21. It is now in Favoriten. The entry for Schlesingerstraße identifies neither the earlier namesake nor a postwar ruling on the name.",
+          "de": "Oberlaa lag in Groß-Wien im Bezirk Schwechat, außerhalb der 1947 genannten Bezirke 1 bis 21. Heute gehört es zu Favoriten. Der Eintrag zur Schlesingerstraße nennt weder einen Namensgeber noch einen Beschluss zur Rückbenennung.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 443",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143540"
+            },
+            {
+              "title": "Schlesingerstraße (10)",
+              "url": "https://www.geschichtewiki.wien.gv.at/Schlesingerstra%C3%9Fe_(10)"
+            },
+            {
+              "title": "Groß-Wien",
+              "url": "https://www.geschichtewiki.wien.gv.at/Gro%C3%9F-Wien"
+            }
+          ]
+        }
       }
     },
     {
@@ -8719,8 +9546,8 @@
           }
         ],
         "note": {
-          "en": "The new name commemorated Julius von Schlosser.",
-          "de": "Die neue Bezeichnung erinnerte an Julius von Schlosser."
+          "en": "On 15 November 1941 the cultural office replaced Engerlinggasse in Schwarzlackenau with a dedication to Julius von Schlosser. An Engerling is a beetle larva. Schlosser had died three years earlier.",
+          "de": "Am 15. November 1941 ersetzte das Kulturamt die Engerlinggasse in der Schwarzlackenau durch eine Widmung an Julius von Schlosser. Ein Engerling ist eine Käferlarve. Schlosser war drei Jahre zuvor gestorben."
         },
         "sources": [
           {
@@ -8731,7 +9558,42 @@
             "title": "Engerlinggasse (21)",
             "url": "https://www.geschichtewiki.wien.gv.at/Engerlinggasse_(21)"
           }
-        ]
+        ],
+        "people": [
+          {
+            "name": "Julius von Schlosser",
+            "years": "1866–1938",
+            "forName": "Schlossergasse",
+            "bio": {
+              "en": "Schlosser directed the arms collection at Vienna’s Kunsthistorisches Museum and taught art history at the university. His work on the history of writing about art helped make artists’ and scholars’ texts central to the study of art.",
+              "de": "Schlosser leitete die Waffensammlung im Kunsthistorischen Museum und lehrte Kunstgeschichte an der Universität Wien. Er untersuchte die Geschichte der Kunstliteratur und erschloss die Schriften von Künstlern und Gelehrten für die Kunstgeschichte."
+            },
+            "sources": [
+              {
+                "title": "Julius von Schlosser",
+                "url": "https://www.geschichtewiki.wien.gv.at/Julius_von_Schlosser"
+              },
+              {
+                "title": "Josef Thorak · Büste im Arkadenhof der Universität Wien",
+                "url": "https://commons.wikimedia.org/wiki/File:Julius_von_Schlosser_(1866-1938),_Mr._94_bust_(bronze)_in_the_Arkadenhof_of_the_University_of_Vienna_2384-HDR.jpg"
+              }
+            ]
+          }
+        ],
+        "postwar": {
+          "en": "Vienna University unveiled a bust of Schlosser in 1955. In 2013 the city’s historical commission classified the street in Group C for unresolved biographical questions. Schlosser supported union with Germany in 1920. A photograph shows a Nazi Party badge, but searches in three archives did not establish membership. The review does not explain the street’s retention in 1945.",
+          "de": "1955 enthüllte die Universität Wien eine Büste Schlossers. Die Historikerkommission der Stadt stufte die Gasse 2013 wegen biografischer Lücken in Gruppe C ein. Schlosser befürwortete 1920 den Anschluss an Deutschland. Ein Foto zeigt ihn mit NSDAP-Abzeichen. Recherchen in drei Archiven konnten eine Mitgliedschaft nicht klären. Der Bericht erklärt nicht, warum der Name 1945 blieb.",
+          "sources": [
+            {
+              "title": "Peter Autengruber · Schlossergasse · 2013, S. 304",
+              "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=306"
+            },
+            {
+              "title": "Schlossergasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Schlossergasse"
+            }
+          ]
+        }
       }
     },
     {
@@ -8844,8 +9706,8 @@
           }
         ],
         "note": {
-          "en": "The city added the given name Matthias to distinguish this street from one named after Georg von Schönerer.",
-          "de": "Der Vorname Matthias wurde zur Unterscheidung von einer nach Georg von Schönerer benannten Gasse ergänzt."
+          "en": "In 1938 Vienna added the first name of railway engineer Matthias von Schönerer. Two sources give different reasons for distinguishing him from the antisemitic politician Georg von Schönerer. The press office linked the change to the renaming of Heinestraße as Schönererstraße in Leopoldstadt. It used the ending Straße for both roads. The city lexicon points instead to Georg-Ritter-von-Schönerer-Gasse in Mauer.",
+          "de": "1938 ergänzte Wien den Vornamen des Eisenbahntechnikers Matthias von Schönerer zur Unterscheidung vom antisemitischen Politiker Georg von Schönerer. Zum Anlass gibt es zwei Angaben. Die Pressestelle verwies auf die Umbenennung der Heinestraße in Schönererstraße in der Leopoldstadt und schrieb für beide Verkehrsflächen „Straße“. Das Stadtlexikon nennt die Georg-Ritter-von-Schönerer-Gasse in Mauer."
         },
         "sources": [
           {
@@ -8859,13 +9721,21 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Heinestraße",
+            "url": "https://www.geschichtewiki.wien.gv.at/Heinestra%C3%9Fe"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
           }
         ],
         "people": [
           {
             "name": "Matthias von Schönerer",
             "years": "1807–1881",
-            "forName": "Schönerergasse",
+            "forName": "Schönerergasse · Matthias-Schönerer-Gasse",
             "bio": {
               "en": "The railway engineer worked on Austria’s early railways. The addition of his first name in 1938 distinguished this street from a dedication to Georg von Schönerer.",
               "de": "Der Eisenbahningenieur arbeitete am Aufbau der österreichischen Eisenbahn. Durch den Vornamen unterschied sich die Gasse ab 1938 von einer Widmung an Georg von Schönerer."
@@ -8883,7 +9753,25 @@
               "license": "Public domain"
             }
           }
-        ]
+        ],
+        "postwar": {
+          "en": "The city renamed the street in Mauer Kardinal-Piffl-Gasse in May 1946. In Leopoldstadt, another dedication to Georg had already reverted to Heinestraße in 1945. The distinguishing first name survived both reversals. Neither decision explains why.",
+          "de": "Im Mai 1946 wurde die Gasse in Mauer zur Kardinal-Piffl-Gasse. Eine weitere Widmung an Georg in der Leopoldstadt war schon 1945 der Heinestraße gewichen. Der unterscheidende Vorname blieb über beide Änderungen hinaus erhalten. Warum, geht aus den Beschlüssen nicht hervor.",
+          "sources": [
+            {
+              "title": "Kardinal-Piffl-Gasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Kardinal-Piffl-Gasse"
+            },
+            {
+              "title": "Heinestraße",
+              "url": "https://www.geschichtewiki.wien.gv.at/Heinestra%C3%9Fe"
+            },
+            {
+              "title": "Schönerergasse (14)",
+              "url": "https://www.geschichtewiki.wien.gv.at/Sch%C3%B6nerergasse_(14)"
+            }
+          ]
+        }
       }
     },
     {
@@ -9210,8 +10098,8 @@
           }
         ],
         "note": {
-          "en": "The name moved to this road in Stammersdorf in 1941. In 1956 the former Hauptstraße was added to it.",
-          "de": "1941 erhielt diese Straße in Stammersdorf den Namen. 1956 kam die frühere Hauptstraße hinzu."
+          "en": "In 1941 this stretch of Gerasdorfer Straße took the name of the former municipality of Stammersdorf. The name Stammersdorfer Straße had previously belonged to a different road in Großjedlersdorf, now part of Jedlersdorfer Straße. Gerasdorfer Straße still exists on another alignment.",
+          "de": "Dieser Abschnitt der Gerasdorfer Straße erhielt 1941 den Namen der früheren Gemeinde Stammersdorf. Stammersdorfer Straße hieß zuvor ein anderer Straßenzug in Großjedlersdorf, der heute zur Jedlersdorfer Straße gehört. Die Gerasdorfer Straße besteht auf anderer Strecke fort."
         },
         "sources": [
           {
@@ -9225,8 +10113,34 @@
           {
             "title": "Gerasdorf",
             "url": "https://www.geschichtewiki.wien.gv.at/Gerasdorf"
+          },
+          {
+            "title": "Stammersdorfer Straße (21, Großjedlersdorf)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Stammersdorfer_Stra%C3%9Fe_(21,_Gro%C3%9Fjedlersdorf)"
+          },
+          {
+            "title": "Jedlersdorfer Straße",
+            "url": "https://www.geschichtewiki.wien.gv.at/Jedlersdorfer_Stra%C3%9Fe"
+          },
+          {
+            "title": "Stammersdorf (Vorort)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Stammersdorf_(Vorort)"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "There is direct evidence of postwar use. On 17 October 1956 a council committee extended the name to the former Hauptstraße in Stammersdorf. The entry records the extension without giving a reason for keeping the 1941 arrangement.",
+          "de": "Die Verwendung nach dem Krieg ist durch einen Beschluss belegt. Am 17. Oktober 1956 dehnte ein Gemeinderatsausschuss den Namen auf die bisherige Hauptstraße in Stammersdorf aus. Der Eintrag nennt keinen Grund für die Beibehaltung der Zuordnung von 1941.",
+          "sources": [
+            {
+              "title": "Stammersdorfer Straße",
+              "url": "https://www.geschichtewiki.wien.gv.at/Stammersdorfer_Stra%C3%9Fe"
+            },
+            {
+              "title": "Gerasdorfer Straße",
+              "url": "https://www.geschichtewiki.wien.gv.at/Gerasdorfer_Stra%C3%9Fe"
+            }
+          ]
+        }
       }
     },
     {
@@ -9258,8 +10172,8 @@
           }
         ],
         "note": {
-          "en": "In 1941 the former Stammersdorfer Straße became Jedlersdorfer Straße. The name Stammersdorfer Straße moved to a different road.",
-          "de": "1941 wurde die bisherige Stammersdorfer Straße zur Jedlersdorfer Straße. Den Namen Stammersdorfer Straße erhielt eine andere Straße."
+          "en": "The street name Jedlersdorfer Straße dates to 1901 and preserves the place name Großjedlersdorf. On 28 September 1941 it was extended to include Scheunenstraße and the former Stammersdorfer Straße. The pin marks the latter section.",
+          "de": "Der Straßenname Jedlersdorfer Straße bewahrt seit 1901 den Ortsnamen Großjedlersdorf. Am 28. September 1941 wurde er auf die Scheunenstraße und die bisherige Stammersdorfer Straße ausgedehnt. Die Markierung bezeichnet den zuletzt genannten Abschnitt."
         },
         "sources": [
           {
@@ -9269,8 +10183,26 @@
           {
             "title": "Jedlersdorfer Straße",
             "url": "https://www.geschichtewiki.wien.gv.at/Jedlersdorfer_Stra%C3%9Fe"
+          },
+          {
+            "title": "Großjedlersdorf",
+            "url": "https://www.geschichtewiki.wien.gv.at/Gro%C3%9Fjedlersdorf"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "In 1956 the city extended the name Stammersdorfer Straße on the other road. On 12 September 1977 the council committee adjusted the extent of Jedlersdorfer Straße again, transferring part to Koloniestraße and extending it to Trillergasse. Neither entry records a proposal to reverse the 1941 transfer.",
+          "de": "1956 dehnte die Stadt den Namen Stammersdorfer Straße auf dem anderen Straßenzug aus. Am 12. September 1977 änderte der Gemeinderatsausschuss den Verlauf der Jedlersdorfer Straße erneut. Ein Teil kam zur Koloniestraße, am anderen Ende reichte sie nun bis zur Trillergasse. Einen Vorschlag zur Rücknahme der Zuordnung von 1941 verzeichnen die Einträge nicht.",
+          "sources": [
+            {
+              "title": "Stammersdorfer Straße",
+              "url": "https://www.geschichtewiki.wien.gv.at/Stammersdorfer_Stra%C3%9Fe"
+            },
+            {
+              "title": "Jedlersdorfer Straße",
+              "url": "https://www.geschichtewiki.wien.gv.at/Jedlersdorfer_Stra%C3%9Fe"
+            }
+          ]
+        }
       }
     },
     {
@@ -9302,8 +10234,8 @@
           }
         ],
         "note": {
-          "en": "The new name commemorated Stephan Fadinger.",
-          "de": "Die neue Bezeichnung erinnerte an Stephan Fadinger."
+          "en": "In 1930 the city honoured the Upper Austrian peasants’ leader as Fadingerplatz. That became Liebfrauenplatz in 1935, by the Carmelite church of Our Lady of Mount Carmel. On 11 July 1938 the mayor brought back the earlier dedication, adding the first name Stefan.",
+          "de": "1930 ehrte die Stadt den oberösterreichischen Bauernführer mit dem Fadingerplatz. 1935 wurde daraus der Liebfrauenplatz bei der Karmeliterkirche „Unsere liebe Frau vom Berge Karmel“. Am 11. Juli 1938 griff der Bürgermeister die ältere Widmung auf und ergänzte den Vornamen Stefan."
         },
         "sources": [
           {
@@ -9313,8 +10245,58 @@
           {
             "title": "Liebfrauenplatz (10)",
             "url": "https://www.geschichtewiki.wien.gv.at/Liebfrauenplatz_(10)"
+          },
+          {
+            "title": "Fadingerplatz (10)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Fadingerplatz_(10)"
+          },
+          {
+            "title": "Karmeliterkirche (10, Stefan-Fadinger-Platz)",
+            "url": "https://www.geschichtewiki.wien.gv.at/Karmeliterkirche_(10,_Stefan-Fadinger-Platz)"
           }
-        ]
+        ],
+        "earlier": [
+          {
+            "year": 1930,
+            "name": "Fadingerplatz",
+            "source": "https://www.geschichtewiki.wien.gv.at/Fadingerplatz_(10)"
+          }
+        ],
+        "people": [
+          {
+            "name": "Stephan Fadinger",
+            "years": "ca. 1585–1626",
+            "forName": "Stefan-Fadinger-Platz",
+            "bio": {
+              "en": "Fadinger led insurgent farmers in the Upper Austrian Peasants’ War against Bavarian rule. He died in 1626 after being wounded during the siege of Linz. The city biography spells his first name Stephan, the square Stefan.",
+              "de": "Fadinger führte im oberösterreichischen Bauernkrieg Aufständische gegen die bayerische Pfandherrschaft. Er starb 1626 an den Folgen einer Verwundung bei der Belagerung von Linz. Die städtische Biografie schreibt seinen Vornamen Stephan, der Platz Stefan."
+            },
+            "sources": [
+              {
+                "title": "Stephan Fadinger",
+                "url": "https://www.geschichtewiki.wien.gv.at/Stephan_Fadinger"
+              },
+              {
+                "title": "Wikipedia · Stefan Fadinger",
+                "url": "https://de.wikipedia.org/wiki/Stefan_Fadinger"
+              }
+            ]
+          }
+        ],
+        "postwar": {
+          "en": "The 1947 announcement for Favoriten lists the return of Ferdinand-Löwe-Straße alone. The present square keeps the honouree chosen in 1930 with the wording adopted in 1938. The announcement gives no reason for leaving it unchanged.",
+          "de": "Die Mitteilung von 1947 nennt für Favoriten nur die Rückkehr der Ferdinand-Löwe-Straße. Am Platz blieb der Namensgeber von 1930 in der Form von 1938 erhalten. Der Mitteilung ist kein Grund dafür zu entnehmen.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 441",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
+            },
+            {
+              "title": "Fadingerplatz (10)",
+              "url": "https://www.geschichtewiki.wien.gv.at/Fadingerplatz_(10)"
+            }
+          ]
+        }
       }
     },
     {
@@ -9346,8 +10328,8 @@
           }
         ],
         "note": {
-          "en": "The new name commemorated Eduard Jakob Steinle.",
-          "de": "Die neue Bezeichnung erinnerte an Eduard Jakob Steinle."
+          "en": "On 9 December 1938 Vienna substituted painter Eduard Jakob von Steinle for dermatologist Eduard Lang. Lang, honoured here since 1918, founded Vienna’s treatment centre for lupus vulgaris, a form of skin tuberculosis. The municipal press office listed the dedication to Lang among those removed on antisemitic grounds.",
+          "de": "Am 9. Dezember 1938 ersetzte Wien die Widmung an den Hautarzt Eduard Lang durch eine an den Maler Eduard Jakob von Steinle. Lang hatte die Wiener Lupusheilstätte zur Behandlung von Hauttuberkulose gegründet. Die Gasse hatte seit 1918 seinen Namen getragen. Die städtische Pressestelle führte die Widmung an Lang unter den aus antisemitischen Gründen beseitigten Namen an."
         },
         "sources": [
           {
@@ -9361,6 +10343,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "people": [
@@ -9384,8 +10374,50 @@
               "url": "https://commons.wikimedia.org/wiki/File:Eduard_Lang_(cropped).jpg",
               "license": "Public domain"
             }
+          },
+          {
+            "name": "Eduard Jakob von Steinle",
+            "years": "1810–1886",
+            "forName": "Steinlegasse",
+            "bio": {
+              "en": "Steinle studied painting in Vienna, joined the religious art movement known as the Nazarenes and settled in Frankfurt. His designs for stained glass in Vienna’s Votivkirche link him to his native city.",
+              "de": "Steinle studierte in Wien Malerei, gehörte zur religiös geprägten Künstlergruppe der Nazarener und ließ sich in Frankfurt nieder. Für die Wiener Votivkirche entwarf er Glasfenster."
+            },
+            "sources": [
+              {
+                "title": "Edward von Steinle",
+                "url": "https://www.geschichtewiki.wien.gv.at/Edward_von_Steinle"
+              },
+              {
+                "title": "Steinlegasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Steinlegasse"
+              }
+            ],
+            "portrait": {
+              "file": "portraits/steinlegasse.jpg",
+              "credit": "V. Schertle, 1846",
+              "url": "https://commons.wikimedia.org/wiki/File:Eduard_Steinle.jpg",
+              "license": "Public domain"
+            }
           }
-        ]
+        ],
+        "aliases": [
+          "Edward von Steinle"
+        ],
+        "postwar": {
+          "en": "The city listed three restorations in Ottakring in April 1947, including Spinozagasse, but gave no reason for omitting Eduard-Lang-Gasse. The Eduard-Lang-Weg named in 1997 honours a different person, a Prater showman.",
+          "de": "Im April 1947 meldete die Stadt drei Rückbenennungen in Ottakring, darunter die Spinozagasse. Sie erklärte nicht, warum die Eduard-Lang-Gasse fehlte. Der 1997 benannte Eduard-Lang-Weg ehrt einen anderen Menschen, einen Praterschausteller.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+            },
+            {
+              "title": "Eduard-Lang-Weg",
+              "url": "https://www.geschichtewiki.wien.gv.at/Eduard-Lang-Weg"
+            }
+          ]
+        }
       }
     },
     {
@@ -9493,8 +10525,8 @@
           }
         ],
         "note": {
-          "en": "The city named the lane in 1866. The municipal lexicon discusses several possible origins for the name Emiliengasse and leaves the dedication unresolved. In 1938 the street took the name of the physician Emil Stoffella.",
-          "de": "Die Gasse erhielt 1866 ihren Namen. Das städtische Lexikon nennt mehrere mögliche Erklärungen für Emiliengasse und lässt die Widmung offen. 1938 erhielt die Gasse den Namen des Arztes Emil Stoffella."
+          "en": "The city named the lane after physician Emil Stoffella on 9 December 1938. The earlier name Emiliengasse dates to 1866. The municipal lexicon suggests either Emilie Theresia von Löwenthal or a member of a women’s association supporting children in poverty. The Nazi press office listed Emiliengasse among the names it targeted as Jewish, printing the replacement as Stoffellastraße. The list documents the regime’s motive but cannot settle Emilie’s identity.",
+          "de": "Am 9. Dezember 1938 benannte die Stadt die Gasse nach dem Arzt Emil Stoffella. Die Emiliengasse stammte von 1866. Das Stadtlexikon erwägt zwei mögliche Namensgeberinnen, Emilie Theresia von Löwenthal oder ein Mitglied eines Frauenbunds zur Unterstützung bedürftiger Kinder. Die NS-Pressestelle führte die Emiliengasse in der Liste der als jüdisch eingestuften Namen an und schrieb „Stoffellastraße“. Die Liste belegt das antisemitische Motiv der Umbenennung. Wer Emilie war, bleibt offen."
         },
         "sources": [
           {
@@ -9508,12 +10540,51 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
           }
         ],
         "aliases": [
           "Emiliegasse",
           "Stoffellastraße"
-        ]
+        ],
+        "people": [
+          {
+            "name": "Emil von Stoffella",
+            "years": "1835–1912",
+            "forName": "Stoffellagasse",
+            "bio": {
+              "en": "Stoffella studied medicine in Vienna. From 1879 he headed internal medicine at the Vienna Polyclinic and also worked as the physician of the Court Opera.",
+              "de": "Stoffella studierte Medizin in Wien. Ab 1879 leitete er die interne Abteilung der Wiener Poliklinik. Außerdem war er Theaterarzt der Hofoper."
+            },
+            "sources": [
+              {
+                "title": "Emil von Stoffella",
+                "url": "https://www.geschichtewiki.wien.gv.at/Emil_von_Stoffella"
+              },
+              {
+                "title": "Stoffellagasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Stoffellagasse"
+              }
+            ]
+          }
+        ],
+        "postwar": {
+          "en": "The 1947 Leopoldstadt list restored Offenbachgasse and Elderschplatz. It does not discuss Emiliengasse. The city’s general willingness to keep scientific dedications is one possible context. Neither that policy nor the uncertainty over Emilie establishes a reason for this street.",
+          "de": "Für die Leopoldstadt nennt die Liste von 1947 Offenbachgasse und Elderschplatz. Zur Emiliengasse schweigt sie. Die Stadt ließ manche wissenschaftlichen Widmungen bestehen. Ob dies oder die ungeklärte Identität Emilies hier eine Rolle spielte, ist nicht belegt.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 441",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143538"
+            },
+            {
+              "title": "Straßennamen",
+              "url": "https://www.geschichtewiki.wien.gv.at/Stra%C3%9Fennamen"
+            }
+          ]
+        }
       }
     },
     {
@@ -10101,15 +11172,60 @@
           }
         ],
         "note": {
-          "en": "The new name commemorated Richard Wettstein.",
-          "de": "Die neue Bezeichnung erinnerte an Richard Wettstein."
+          "en": "On 22 October 1942 the cultural office named this street in Schwarzlackenau after botanist Richard Wettstein. The city had already named Wettsteinpark in Leopoldstadt for him in 1931. Its street entry calls the predecessor Wegscheidergasse.",
+          "de": "Am 22. Oktober 1942 benannte das Kulturamt diese Gasse in der Schwarzlackenau nach dem Botaniker Richard Wettstein. Schon 1931 hatte die Stadt ihm den Wettsteinpark in der Leopoldstadt gewidmet. Der Straßeneintrag nennt als Vorgänger die Wegscheidergasse."
         },
         "sources": [
           {
             "title": "Wettsteingasse",
             "url": "https://www.geschichtewiki.wien.gv.at/Wettsteingasse"
+          },
+          {
+            "title": "Wettsteinpark",
+            "url": "https://www.geschichtewiki.wien.gv.at/Wettsteinpark"
           }
-        ]
+        ],
+        "people": [
+          {
+            "name": "Richard Wettstein",
+            "years": "1863–1931",
+            "forName": "Wettsteingasse",
+            "bio": {
+              "en": "Wettstein directed the University of Vienna’s Botanical Garden from 1899. He established an institute building with a museum there in 1905 and published a major handbook on plant classification.",
+              "de": "Wettstein leitete ab 1899 den Botanischen Garten der Universität Wien. Dort errichtete er 1905 ein Institutsgebäude mit Museum. Sein Handbuch der systematischen Botanik behandelte die Einteilung der Pflanzen."
+            },
+            "sources": [
+              {
+                "title": "Richard Wettstein",
+                "url": "https://www.geschichtewiki.wien.gv.at/Richard_Wettstein"
+              },
+              {
+                "title": "Wettsteinpark",
+                "url": "https://www.geschichtewiki.wien.gv.at/Wettsteinpark"
+              }
+            ],
+            "portrait": {
+              "file": "portraits/wettsteingasse.jpg",
+              "credit": "Georg Fayer, 1927",
+              "url": "https://commons.wikimedia.org/wiki/File:Richard_Wettstein_(1927).jpg",
+              "license": "Public domain"
+            }
+          }
+        ],
+        "postwar": {
+          "en": "A separate entry places a Wegscheidergasse in Großjedlersdorf from 1942 until its removal from the register in 1977. The two locations should be distinguished. The records do not explain whether the other use of the name affected this street.",
+          "de": "Ein eigener Eintrag führt von 1942 bis zur Streichung aus dem Verzeichnis 1977 eine Wegscheidergasse in Großjedlersdorf. Die beiden Standorte sind zu unterscheiden. Ob die anderweitige Verwendung des Namens hier eine Rolle spielte, bleibt offen.",
+          "sources": [
+            {
+              "title": "Wegscheidergasse (21)",
+              "url": "https://www.geschichtewiki.wien.gv.at/Wegscheidergasse_(21)"
+            },
+            {
+              "title": "Wettsteingasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Wettsteingasse"
+            }
+          ]
+        }
       }
     },
     {
@@ -10341,15 +11457,33 @@
           }
         ],
         "note": {
-          "en": "This street in Weidlingau took its name from the Wurzbach valley in August 1943.",
-          "de": "Diese Gasse in Weidlingau erhielt im August 1943 ihren Namen nach dem Wurzbachtal."
+          "en": "On 18 August 1943 the cultural office changed Wurzbachgasse in Weidlingau to Wurzbachtalgasse. The valley runs northwest from Weidlingau and forms part of the border with Lower Austria.",
+          "de": "Am 18. August 1943 änderte das Kulturamt die Wurzbachgasse in Weidlingau in Wurzbachtalgasse. Das Tal zieht von Weidlingau nach Nordwesten und bildet zum Teil die Grenze zu Niederösterreich."
         },
         "sources": [
           {
             "title": "Wurzbachtalgasse",
             "url": "https://www.geschichtewiki.wien.gv.at/Wurzbachtalgasse"
+          },
+          {
+            "title": "Wurzbachtal",
+            "url": "https://www.geschichtewiki.wien.gv.at/Wurzbachtal"
           }
-        ]
+        ],
+        "postwar": {
+          "en": "Restoring Wurzbachgasse would have duplicated a name used in Fünfhaus since 1894 for the biographer Constantin von Wurzbach. Avoiding such duplication was a documented Viennese practice. A ruling that applied it here has not been found.",
+          "de": "Bei einer Rückbenennung hätte es zwei Wurzbachgassen gegeben. In Fünfhaus erinnert seit 1894 eine Gasse an den Biografen Constantin von Wurzbach. Die Vermeidung doppelter Namen ist als Wiener Praxis belegt. Ein entsprechender Beschluss für diese Gasse fehlt.",
+          "sources": [
+            {
+              "title": "Wurzbachgasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Wurzbachgasse"
+            },
+            {
+              "title": "Birgit Nemec · Zweite Republik · 2013, S. 43",
+              "url": "https://www.wien.gv.at/kultur/abteilung/pdf/strassennamenbericht.pdf#page=45"
+            }
+          ]
+        }
       }
     },
     {
@@ -10381,8 +11515,8 @@
           }
         ],
         "note": {
-          "en": "The dedication to Carl Zewy from 1930 was replaced by one to Carl Spitzweg.",
-          "de": "Die Benennung nach Carl Zewy von 1930 wurde durch eine Widmung an Carl Spitzweg ersetzt."
+          "en": "The change on 9 December 1938 replaced one painter with another. Carl Zewy, honoured here in 1930, had exhibited regularly at Vienna’s Künstlerhaus. The new name commemorates the Munich painter Carl Spitzweg. The municipal press office explicitly listed Zewygasse among the names the regime removed on antisemitic grounds.",
+          "de": "Am 9. Dezember 1938 ersetzte ein Maler den anderen. Carl Zewy, dem die Gasse 1930 gewidmet worden war, hatte regelmäßig im Wiener Künstlerhaus ausgestellt. Der neue Name erinnert an den Münchner Maler Carl Spitzweg. Die städtische Pressestelle führte die Zewygasse ausdrücklich unter den aus antisemitischen Gründen beseitigten Namen an."
         },
         "sources": [
           {
@@ -10396,6 +11530,14 @@
           {
             "title": "Wienbibliothek · Lehmann 1939 · Straßen-Umbenennungen",
             "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/262801"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 3",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750"
+          },
+          {
+            "title": "Pressestelle der Stadt Wien · 10.12.1938, S. 5",
+            "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313752"
           }
         ],
         "people": [
@@ -10419,8 +11561,51 @@
               "url": "https://commons.wikimedia.org/wiki/File:Carl_Zewy_-_Selbstportrait.jpg",
               "license": "Public domain"
             }
+          },
+          {
+            "name": "Carl Spitzweg",
+            "years": "1808–1885",
+            "forName": "Spitzweggasse",
+            "bio": {
+              "en": "Trained as a pharmacist, Spitzweg became a painter of everyday scenes. In The Poor Poet and The Bookworm he gently satirised figures absorbed in their private worlds.",
+              "de": "Der ausgebildete Apotheker Spitzweg malte Szenen des Alltags. In Der arme Poet und Der Bücherwurm schilderte er mit leiser Ironie Menschen, die ganz in ihre eigene Welt versunken sind."
+            },
+            "sources": [
+              {
+                "title": "Spitzweggasse",
+                "url": "https://www.geschichtewiki.wien.gv.at/Spitzweggasse"
+              },
+              {
+                "title": "Wikipedia · Carl Spitzweg",
+                "url": "https://de.wikipedia.org/wiki/Carl_Spitzweg"
+              }
+            ],
+            "portrait": {
+              "file": "portraits/spitzweggasse.jpg",
+              "credit": "Carl Spitzweg, ca. 1842",
+              "url": "https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_Selbstbildnis_(ca._1842).jpg",
+              "license": "Public domain"
+            }
           }
-        ]
+        ],
+        "postwar": {
+          "en": "In April 1947 the city listed seven reversals in Hietzing. It restored Fleschgasse in place of Burgkmairgasse, another painter’s name. Zewygasse was absent. The list therefore cannot support a blanket rule that artists’ names were kept, and gives no reason for this choice.",
+          "de": "Im April 1947 verzeichnete die Stadt sieben Rückbenennungen in Hietzing. Die Fleschgasse kehrte anstelle der Burgkmairgasse zurück, ebenfalls einer Malerwidmung. Die Zewygasse fehlte. Die Liste zeigt damit, dass Künstlernamen keine pauschale Ausnahme waren. Den Grund für diese Auswahl nennt sie nicht.",
+          "sources": [
+            {
+              "title": "Wienbibliothek · Rathaus-Korrespondenz · 17.4.1947, Bl. 442",
+              "url": "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3143539"
+            },
+            {
+              "title": "Burgkmairgasse (13)",
+              "url": "https://www.geschichtewiki.wien.gv.at/Burgkmairgasse_(13)"
+            },
+            {
+              "title": "Straßennamen",
+              "url": "https://www.geschichtewiki.wien.gv.at/Stra%C3%9Fennamen"
+            }
+          ]
+        }
       }
     },
     {
@@ -11440,8 +12625,8 @@
           }
         ],
         "note": {
-          "en": "The municipal lexicon records that the cultural office changed the name on 14 January 1944. The earlier spelling follows the lexicon. It does not identify the people behind it or give a reason for the change. The city also uses Hinterhainbach for the settlement. Its entries for two local streets place it in Hadersdorf, while the 1944 entry gives Purkersdorf.",
-          "de": "Das städtische Lexikon verzeichnet die Umbenennung durch die Kulturamtsleitung am 14. Jänner 1944. Die frühere Schreibweise folgt dem Lexikon. Es nennt weder Personen hinter dem Namen noch ein Motiv. Die Stadt verwendet für die Siedlung auch Hinterhainbach. Zwei örtliche Straßeneinträge ordnen sie Hadersdorf zu, der Eintrag zur Benennung von 1944 nennt Purkersdorf."
+          "en": "The cultural office named the settlement after the locality of Hainbach on 14 January 1944. The city’s lexicon gives the predecessor as Guttmann Perlmuttersiedlung. It neither identifies the people behind that name nor explains the change. The 1944 entry gives Purkersdorf, while the city locates the settlement’s streets in Hadersdorf.",
+          "de": "Am 14. Jänner 1944 benannte die Kulturamtsleitung die Siedlung nach der Ortschaft Hainbach. Das Stadtlexikon nennt als Vorgängerin die Guttmann Perlmuttersiedlung. Es identifiziert weder die Namensgeber noch den Grund für die Änderung. Der Eintrag von 1944 nennt Purkersdorf, die Stadt verortet die Straßen der Siedlung in Hadersdorf."
         },
         "sources": [
           {
@@ -11473,7 +12658,26 @@
           "Hinterhainbach",
           "Siedlung Hinterhainbach",
           "Guttmann-Perlmutter-Siedlung"
-        ]
+        ],
+        "postwar": {
+          "en": "The entries for two streets named in 1970 use the shorter settlement name Hinterhainbach. The city also uses that form for a place where Adalbert Stifter stayed in 1835. No return to the previous dedication is recorded. The sources do not establish that the exact wording introduced in 1944 remains official.",
+          "de": "Die Einträge zu zwei 1970 benannten Straßen verwenden die kürzere Siedlungsbezeichnung Hinterhainbach. Die Stadt verwendet diese Form auch für einen Aufenthalt Adalbert Stifters im Jahr 1835. Eine Rückkehr zur früheren Widmung ist nicht belegt. Ob heute noch der genaue Wortlaut von 1944 amtlich gilt, bleibt offen.",
+          "sources": [
+            {
+              "title": "Hainbachgasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Hainbachgasse"
+            },
+            {
+              "title": "Laskywiesengasse",
+              "url": "https://www.geschichtewiki.wien.gv.at/Laskywiesengasse"
+            },
+            {
+              "title": "Sofienalpenstraße",
+              "url": "https://www.geschichtewiki.wien.gv.at/Sofienalpenstra%C3%9Fe"
+            }
+          ],
+          "currentNameUnconfirmed": true
+        }
       }
     },
     {
