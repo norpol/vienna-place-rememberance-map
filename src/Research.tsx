@@ -147,6 +147,75 @@ export function TopicGuide({
 
 const notes = [
   {
+    title: "Holzknechtgasse · Puschmanngasse",
+    terms: [
+      "Holzknechtgasse",
+      "Holzknechtstraße",
+      "Holzknechtstrasse",
+      "Puschmanngasse",
+    ],
+    en: "The municipal bulletin of 10 December 1938 announced Puschmanngasse in place of Holzknechtgasse. The 1941 city handbook (p. 1462) lists Holzknechtgasse in the 10th district with a note dating Puschmanngasse to 1938. Yet Lehmann’s 1942 address book lists the houses under Holzknechtstraße (p. 385). These contemporary sources conflict; they do not establish which name was actually in use or whether a sign was installed. The later Puschmanngasse in Floridsdorf is a different street.",
+    de: "Die Rathaus-Nachrichten vom 10. Dezember 1938 kündigten Puschmanngasse anstelle der Holzknechtgasse an. Das Handbuch der Stadt Wien 1941 (S. 1462) führt die Holzknechtgasse im 10. Bezirk mit einem Hinweis auf Puschmanngasse seit 1938. Lehmanns Adressbuch 1942 verzeichnet die Häuser jedoch unter Holzknechtstraße (S. 385). Die zeitgenössischen Quellen widersprechen einander. Welcher Name tatsächlich in Gebrauch war und ob ein Schild angebracht wurde, bleibt offen. Die spätere Puschmanngasse in Floridsdorf ist eine andere Gasse.",
+    links: [
+      [
+        "Rathaus-Nachrichten · 10.12.1938",
+        "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750",
+      ],
+      [
+        "Handbuch der Stadt Wien 1941, S. 1462",
+        "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/1492437",
+      ],
+      [
+        "Lehmann 1942 · Häuserverzeichnis, S. 385",
+        "https://www.digital.wienbibliothek.at/periodical/pageview/267153",
+      ],
+      [
+        "Lehmann 1942 · Straßenregister, S. VI",
+        "https://www.digital.wienbibliothek.at/periodical/pageview/266760",
+      ],
+    ],
+  },
+  {
+    title: "Heinrich-Heine-Gasse · Matthias-Claudius-Gasse",
+    terms: [
+      "Heinrich-Heine-Gasse",
+      "Heinrich Heine Gasse",
+      "Matthias-Claudius-Gasse",
+      "Matthias Claudius Gasse",
+      "Dr.-Julius-Angerer-Gasse",
+      "Julius Angerer",
+      "Brammergasse",
+    ],
+    en: "The municipal bulletin of 10 December 1938 announced Matthias-Claudius-Gasse in place of Heinrich-Heine-Gasse in Mauer. The 1941 city handbook (p. 1551) instead lists Dr.-Julius-Angerer-Gasse in Mauer. The 1942 Greater Vienna street directory also records that name; the 1950 directory locates it between Waldmüllergasse and Berta-Suttner-Platz (today Aschergasse and Weinbergerplatz), on the street now called Brammergasse. No contemporary use of Matthias-Claudius-Gasse has been established. The 1941 handbook warns that coverage of newly annexed areas is incomplete; absence from its list is not proof that the announced name was never used.",
+    de: "Die Rathaus-Nachrichten vom 10. Dezember 1938 kündigten Matthias-Claudius-Gasse anstelle der Heinrich-Heine-Gasse in Mauer an. Das Handbuch der Stadt Wien 1941 (S. 1551) führt dort stattdessen die Dr.-Julius-Angerer-Gasse. Auch das Groß-Wiener Straßenverzeichnis 1942 verzeichnet diesen Namen; das Verzeichnis von 1950 lokalisiert die Gasse zwischen Waldmüllergasse und Berta-Suttner-Platz (heute Aschergasse und Weinbergerplatz), also an der heutigen Brammergasse. Ein zeitgenössischer Gebrauch des Namens Matthias-Claudius-Gasse ist bislang nicht belegt. Das Handbuch 1941 weist auf Lücken bei den eingemeindeten Gebieten hin; das Fehlen eines Eintrags beweist nicht, dass der angekündigte Name nie verwendet wurde.",
+    links: [
+      [
+        "Rathaus-Nachrichten · 10.12.1938",
+        "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750",
+      ],
+      [
+        "Handbuch der Stadt Wien 1941, S. 1551",
+        "https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/1492526",
+      ],
+      [
+        "Straßenverzeichnis Groß-Wien 1942 · Findbuch",
+        "https://www.findbuch.at/files/content/adressbuecher/1942_dr_om_ksk/22__Wien_Strassen%2C_Gassen_und_Plaetze_Gross-Wiens_A-L.pdf#page=19",
+      ],
+      [
+        "Straßenverzeichnis Wien 1950 · Findbuch",
+        "https://www.findbuch.at/files/content/adressbuecher/1950_repoe_ksk/12__Strassen%2C_Gassen_und_Plaetze_von_Wien.pdf#page=19",
+      ],
+      [
+        "Historische Gassennamen Mauer, S. 2",
+        "https://mauer.at/images/2023/Gassennamen-Mauer-bis%201938.pdf#page=2",
+      ],
+      [
+        "Hietzing · Brammergasse",
+        "https://hietzing.at/kunst-kultur/page-geschichte.php?id=195",
+      ],
+    ],
+  },
+  {
     title: "Schweizer Haus Hadersdorf",
     terms: [
       "Schweizerhaus",

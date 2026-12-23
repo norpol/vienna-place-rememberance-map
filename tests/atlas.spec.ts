@@ -574,6 +574,8 @@ test("unresolved names are searchable in both languages and excluded from map co
   const note = page.locator(".results .research-note");
   for (const [term, title, source] of [
     ["Inzersdorf Kirchenplatz", "Adolf-Hitler-Platz", "mai-1947"],
+    ["Puschmanngasse", "Holzknechtgasse", "1492437"],
+    ["Matthias-Claudius-Gasse", "Heinrich-Heine-Gasse", "1492526"],
     ["Lindenheimweg", "Igelsteig", "findbuch.at"],
     ["Adolf-Hitler-Kaserne", "Maria-Theresien-Kaserne", "denkmal-heer.at"],
   ]) {
