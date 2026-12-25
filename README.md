@@ -4,17 +4,25 @@
 
 Explore public places named or renamed during Nazi rule from March 1938 to April 1945. Search for a person, a historic name or a current name. Filter by year and switch between modern streets and the City of Vienna’s 1938 aerial survey. Each name in a place history links to evidence. Press / to search and Escape to leave the current view.
 
+## Hinterhainbach
+
+[Hinterhainbach und die Familie Guttmann](https://norpol.github.io/vienna-place-rememberance-map/geschichten/hinterhainbach/) · [English article](https://norpol.github.io/vienna-place-rememberance-map/geschichten/hinterhainbach/en/) · [Quellenarchiv · Source archive](archiv/hinterhainbach/)
+
+The article follows Regine Perlmutter, Josef Hersch Guttmann and their sons Leon and Charli through Vienna court notices, Lemberg registers and migration records. The inset compares the present-day settlement with aerial photography from 1938. The outline shows today's residential area. The boundaries of the 86 building plots approved in 1930 remain unknown.
+
+Die Texte wurden mit KI erstellt und können Fehler enthalten. [Quellen, Erinnerungen und Korrekturen sind auf GitHub willkommen.](https://github.com/norpol/vienna-place-rememberance-map/issues) Please send corrections and additional sources through GitHub. These texts were generated with AI and may contain errors.
+
 ## Reading the map
 
 Select a street or area to see the full mapped section and its name history. The colour key also filters the map. Teal shows places whose earlier name returned, including those renamed again later. Rust shows places with no documented restoration. Purple shows first official names. A hollow circle marks an approximate location. Zoom in on solid dots to see smaller features.
 
-The [map outlines](public/footprints.geojson) cover 144 street and square routes and 35 areas. Seven places use their [reference points](public/places.geojson). Both map layers use present-day geography. Streets may have changed length or alignment, and a square may be represented by its central space or the streets bearing its name. Where only a section is shown, its endpoints are approximate.
+The [map outlines](public/footprints.geojson) cover 144 street and square routes and 36 areas. Six places use their [reference points](public/places.geojson). Both map layers use present-day geography. Streets may have changed length or alignment, and a square may be represented by its central space or the streets bearing its name. Where only a section is shown, its endpoints are approximate.
 
 ## Campaigns and Jewish heritage
 
 The [municipal bulletin of 10 December 1938](https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750) announced 86 removals on antisemitic grounds. We matched [84 places on the first list](https://norpol.github.io/vienna-place-rememberance-map/?campaign=antisemitic-1938). The announced changes from Holzknechtgasse to Puschmanngasse and from Heinrich-Heine-Gasse to Matthias-Claudius-Gasse remain unresolved; contemporary directory evidence is documented in the [searchable research notes](#searchable-research-notes). The [second list](https://norpol.github.io/vienna-place-rememberance-map/?campaign=second-list) covers 14 other political changes. The press office described its own intentions. Its announcements sometimes differ from the final names or dates.
 
-[Jewish heritage](https://norpol.github.io/vienna-place-rememberance-map/?heritage=jewish) covers 50 places with independent evidence linking the earlier name to Jewish life, family history or institutions. We describe each connection in its own terms. Neither an official Nazi classification nor a surname establishes a person’s identity. [49 places appear in both selections](https://norpol.github.io/vienna-place-rememberance-map/?campaign=antisemitic-1938&heritage=jewish). The city removed Max Büdinger’s name [in 1942](https://norpol.github.io/vienna-place-rememberance-map/?place=buedingergasse).
+[Jewish heritage](https://norpol.github.io/vienna-place-rememberance-map/?heritage=jewish) covers 51 places with independent evidence linking the earlier name to Jewish life, family history or institutions. We describe each connection in its own terms. Neither an official Nazi classification nor a surname establishes a person’s identity. [49 places appear in both selections](https://norpol.github.io/vienna-place-rememberance-map/?campaign=antisemitic-1938&heritage=jewish). The city removed Max Büdinger’s name [in 1942](https://norpol.github.io/vienna-place-rememberance-map/?place=buedingergasse).
 
 Campaigns and themes overlap. The atlas groups some dedications by shared subject, such as the failed Nazi coup of July 1934. Others correspond to particular decisions or announcements. For example, we matched [40 places](https://norpol.github.io/vienna-place-rememberance-map/?campaign=april-1947) in the April 1947 list of 42. Vienna’s own histories date the removal of [Elderschplatz](https://www.geschichtewiki.wien.gv.at/Elderschplatz) to 1937 and [Rosa-Luxemburg-Gasse](https://www.geschichtewiki.wien.gv.at/Rosa-Luxemburg-Gasse) to 1934.
 
@@ -60,7 +68,7 @@ Choose **Restored** for the [117 places where the previous name returned](https:
 
 ## Why did these names stay?
 
-The **Origin of the name** and **After 1945** sections cover all 36 places in English and German. The current [Vienna street network (GeoJSON, 22 MB)](https://data.wien.gv.at/daten/geo?service=WFS&request=GetFeature&version=1.1.0&typeName=ogdwien:STRASSENGRAPHOGD&srsName=EPSG:4326&outputFormat=json) includes the exact wording of 35 streets and squares. We checked the `FEATURENAME` field and the location of each street against its map point. Later city records use a shorter name for one settlement, so its current wording remains unverified.
+The **Origin of the name** and **After 1945** sections cover all 36 places in English and German. The current [Vienna street network (GeoJSON, 22 MB)](https://data.wien.gv.at/daten/geo?service=WFS&request=GetFeature&version=1.1.0&typeName=ogdwien:STRASSENGRAPHOGD&srsName=EPSG:4326&outputFormat=json) includes the exact wording of 35 streets and squares. We checked the `FEATURENAME` field and the location of each street against its map point.
 
 - **Eight earlier names** appear on the [city press office’s antisemitic list of 10 December 1938](https://www.digital.wienbibliothek.at/wbrobv/periodical/pageview/3313750). For [Emiliengasse](https://norpol.github.io/vienna-place-rememberance-map/?place=stoffellagasse), the document establishes the authorities’ motive even though the original namesake remains uncertain.
 - **Earlier dedications also returned during Nazi rule.** [Kriemhildplatz](https://norpol.github.io/vienna-place-rememberance-map/?place=kriemhildplatz) had borne its literary name in 1912. Other changes concerned spelling, titles or road boundaries. The map shows eight animal names given in Schwarzlackenau in 1942. The research notes document a ninth, Igelsteig.
@@ -149,6 +157,14 @@ Edit the reviewed GeoJSON directly. Coordinates use WGS84 longitude then latitud
 - `aliases` are additional search terms and spelling variants. Use `relatedPlaces` to link distinct histories by permanent ID. Each entry in `people` gives the relevant name in `forName`, life dates, English and German biographies and citations. A portrait needs a local file, source page, credit and licence. Link to the holding institution’s image page where redistribution rights are unclear.
 
 Add a matching feature to `public/footprints.geojson` for each street and other places with a known outline. Join on `properties.id`. Use `source` to identify the Vienna street network (`street`), municipal square data (`square`) or OpenStreetMap (`osm`). For OSM features, record the way or relation IDs in `objects` with a `w` or `r` prefix. Mark partial streets with `section: true`.
+
+## Adding a local history article
+
+1. Set a place's `story` field in [places.geojson](public/places.geojson) to an object with a permanent lowercase `slug` and two link labels, `de` and `en`. Use `keywords` for alternative search strings. Keep the existing place ID so bookmarks still work.
+2. Follow [the bilingual example](stories/hinterhainbach.mjs). Register the new module in [the static page generator](scripts/stories.mjs). Use unique section IDs for the contents and citations. Provide the article metadata, local map caption and both language versions. Only use trusted, reviewed HTML in the source files.
+3. Put the illustrations and two 1024 × 1024 Web Mercator mosaics in `public/quellen/<slug>/`. The top left tile coordinates, zoom and SVG crop are set in `map`. The renderer uses the atlas geometry or the reference point. Check the caption, credits and historical coverage for each new place.
+4. For Hinterhainbach the 4 × 4 tiles at zoom 16 span x 35718–35721 and y 22712–22715. Assemble them in ascending rows from `https://maps.wien.gv.at/basemap/bmapgrau/normal/google3857/16/{y}/{x}.png` for `heute.webp` and `https://maps.wien.gv.at/wmts/lb1938/grau/google3857/16/{y}/{x}.jpeg` for `1938.webp`. The [OSM way](https://www.openstreetmap.org/way/98787750) supplies the present-day outline on both layers.
+5. Link a source register in `archiv/<slug>/` and retain the evidence separately from the deployed site. Never commit a private archive key. Rebuild and test with `npm run build && npm test`. The Vite configuration generates static German and English HTML, alternate links, Article metadata and a sitemap. Update the no-script entry links in `index.html` for the featured story. Publish only the contents of `dist` on GitHub Pages.
 
 ## Map and image credits
 

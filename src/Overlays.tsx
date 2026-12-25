@@ -1,3 +1,4 @@
+import { EditorialNote, StoryLink } from "./Editorial";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   Check,
@@ -167,8 +168,8 @@ export function PostwarGuide({ de }: { de: boolean }) {
       </div>
       <p>
         {de
-          ? "Für 36 Orte ist im Atlas keine spätere Umbenennung belegt. Bei 35 Straßen und Plätzen stimmt der Name mit dem heutigen Wiener Straßengraphen überein. Bei einer Siedlung ist der heutige Wortlaut offen."
-          : "The atlas records 36 places with no later name change. For 35 streets and squares the wording matches Vienna’s current street data. The exact current name of one settlement remains unverified."}
+          ? "Für 36 Orte ist im Atlas keine spätere Umbenennung belegt. Bei 35 Straßen und Plätzen stimmt der Name mit dem heutigen Wiener Straßengraphen überein."
+          : "The atlas records 36 places with no later name change. For 35 streets and squares the wording matches Vienna’s current street data."}
       </p>
       <div>
         <Link href="https://data.wien.gv.at/daten/geo?service=WFS&request=GetFeature&version=1.1.0&typeName=ogdwien:STRASSENGRAPHOGD&srsName=EPSG:4326&outputFormat=json">
@@ -197,6 +198,7 @@ export function About({ de, sources }: { de: boolean; sources: () => void }) {
           ? "Die Heinestraße etwa trug den Namen des Dichters Heinrich Heine. 1938 ersetzte die Stadt ihn durch den des Antisemiten Georg von Schönerer. Nach der Befreiung Wiens im April 1945 erhielt die Straße ihren Namen zurück. Andernorts dauerte es Jahre, manche Namen kehrten nie zurück."
           : "Heinestraße, for example, was named for the poet Heinrich Heine. In 1938 the city replaced his name with that of the antisemite Georg von Schönerer. The street regained its name in April 1945, after Vienna’s liberation. Elsewhere, restorations took years. Some names never returned."}
       </p>
+      <EditorialNote de={de} />
       <h3>{de ? "Die Karte lesen" : "Reading the map"}</h3>
       <p>
         {de
@@ -307,6 +309,8 @@ export function Sources({
             all.length +
             " places named or renamed between March 1938 and April 1945. Coverage is incomplete, especially in former outer municipalities. A gap on the map does not establish that no renamings took place."}
       </p>
+      <EditorialNote de={de} />
+      {all.filter((p) => p.story).map((p) => <StoryLink key={p.id} p={p} de={de} />)}
       <details className="leads">
         <summary>
           {de

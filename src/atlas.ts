@@ -120,6 +120,8 @@ export type Place = {
   history: NameEntry[];
   former?: boolean;
   aliases?: string[];
+  keywords?: string[];
+  story?: Record<Lang, string> & { slug: string };
   relatedPlaces?: string[];
   people?: Person[];
   note: Record<Lang, string>;
@@ -231,6 +233,8 @@ export async function getPlaces(): Promise<Place[]> {
         outcome: outcome(p),
         year: p.history[eventIndex(p)].year,
         search: [
+          name,
+          ...(p.keywords ?? []),
           ...p.history.map((h) => h.name),
           ...(p.earlier ?? []).map((h) => h.name),
           ...(p.people ?? []).map((b) => b.name),

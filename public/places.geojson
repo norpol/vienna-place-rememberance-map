@@ -15282,22 +15282,22 @@
         "history": [
           {
             "year": null,
-            "name": "Guttmann Perlmuttersiedlung",
+            "name": "Guttmann-Perlmutter-Siedlung",
             "source": "https://www.geschichtewiki.wien.gv.at/Anlage_hinter_Hainbach"
           },
           {
             "year": 1944,
-            "name": "Anlage hinter Hainbach",
+            "name": "Hinterhainbach",
             "source": "https://www.geschichtewiki.wien.gv.at/Anlage_hinter_Hainbach"
           }
         ],
         "note": {
-          "en": "In 1930 the local council approved 86 building plots on land known as the Perlmutter and Guttmann grounds in Hainbach. Reports in 1932 and 1933 call the subdivision Guttmann-Perlmutter. A 1928 court notice places Regine Perlmutter, by then married under the name Guttmann, in the locality. It does not establish ownership. On 14 January 1944 the cultural office chose the local place name for the settlement. A March report calls the previous name colloquial. Neither the notice nor the city lexicon gives the reason for the change.",
-          "de": "1930 genehmigte der Gemeinderat die Aufteilung der Perlmutter- und Guttmanngründe in Hainbach in 86 Baugründe. Berichte von 1932 und 1933 nennen die Parzellierung Guttmann-Perlmutter. Eine gerichtliche Nachricht von 1928 nennt Regine Perlmutter, nun verehelichte Guttmann, am Ort. Sie belegt kein Grundeigentum. Am 14. Jänner 1944 wählte die Kulturamtsleitung den Ortsnamen für die Siedlung. Laut Zeitungsbericht vom März war die frühere Bezeichnung im Volksmund üblich. Weder der Bericht noch das Stadtlexikon nennt einen Grund für die Änderung."
+          "de": "1930 genehmigte der Gemeinderat die Aufteilung der Perlmutter- und Guttmanngründe in Hainbach in 86 Baugründe. Schon 1928 hatte das Wiener Exekutionsgericht hier Regine Perlmutter, verheiratete Guttmann, verortet. Am 14. Jänner 1944 gab die Kulturamtsleitung der Siedlung den Ortsnamen. Warum sie die beiden Familiennamen ersetzte, geht aus der Bekanntmachung nicht hervor.",
+          "en": "In 1930 the council approved 86 building plots on the Perlmutter and Guttmann grounds in Hainbach. A 1928 court notice had already placed Regine Perlmutter, married name Guttmann, here. On 14 January 1944 the cultural office adopted the local place name for the settlement. The announcement gives no reason for replacing the two family names."
         },
         "sources": [
           {
-            "title": "Anlage hinter Hainbach",
+            "title": "Wien Geschichte Wiki · Kulturamtsleitung, 14.1.1944",
             "url": "https://www.geschichtewiki.wien.gv.at/Anlage_hinter_Hainbach"
           },
           {
@@ -15346,18 +15346,16 @@
           }
         ],
         "aliases": [
-          "Hinterhainbach",
-          "Siedlung Hinterhainbach",
-          "Guttmann-Perlmutter-Siedlung",
-          "Guttman-Perlmutter-Siedlung",
-          "Perlmutter-Siedlung",
+          "Guttmann Perlmuttersiedlung",
           "Regine Perlmutter",
-          "Regine Guttmann",
-          "Anlage Hinter-Hainbach"
+          "Regina Guttmann",
+          "Josef Hersch Guttmann",
+          "Leon Guttmann",
+          "Charli Guttmann"
         ],
         "postwar": {
-          "en": "The Wiener Zeitung used the shorter name Siedlung Hinterhainbach in 1948. Two city entries for streets named in 1970 also place the settlement in Hadersdorf. The 1944 entry gives Purkersdorf. We found no evidence that the earlier dedication returned or that the exact 1944 wording remains official.",
-          "de": "Die Wiener Zeitung schrieb 1948 von der Siedlung Hinterhainbach. Auch zwei Stadteinträge zu 1970 benannten Gassen verorten die Siedlung in Hadersdorf. Der Eintrag von 1944 nennt Purkersdorf. Weder eine Rückkehr zum früheren Namen noch die heutige amtliche Geltung des genauen Wortlauts von 1944 ist belegt.",
+          "en": "The Wiener Zeitung referred to the settlement of Hinterhainbach in 1948. Josef Guttmann returned to Vienna in 1945. In 1950 he reported owning five Joch of fields in Hainbach and leasing out his farm. The individual plots remain unidentified.",
+          "de": "Die Wiener Zeitung berichtete 1948 von der Siedlung Hinterhainbach. Josef Guttmann war 1945 nach Wien zurückgekehrt. 1950 gab er an, fünf Joch Feld in Hainbach zu besitzen und seine Landwirtschaft verpachtet zu haben. Welche Grundstücke ihm gehörten, bleibt offen.",
           "sources": [
             {
               "title": "ANNO · Wiener Zeitung · 31.8.1948, S. 4",
@@ -15378,9 +15376,65 @@
             {
               "title": "OpenStreetMap · Siedlung",
               "url": "https://www.openstreetmap.org/node/737201117"
+            },
+            {
+              "title": "Arolsen Archives · CM/1, 80643343 · 14, 17",
+              "url": "https://collections-server.arolsen-archives.org/H/SIMS5/03020103/0074/162010367/002.jpg"
             }
-          ],
-          "currentNameUnconfirmed": true
+          ]
+        },
+        "story": {
+          "slug": "hinterhainbach",
+          "de": "Die Familien Perlmutter und Guttmann",
+          "en": "The Perlmutter and Guttmann families"
+        },
+        "keywords": [
+          "Siedlung Hinterhainbach",
+          "Guttman-Perlmutter-Siedlung",
+          "Perlmutter-Siedlung",
+          "Josef Hersch Gutmann",
+          "Regina Perlmutter",
+          "Regine Guttmann",
+          "Gutman",
+          "Leo Guttmann",
+          "Scharly Guttmann",
+          "Scharli Gutman",
+          "Feige Messing",
+          "Dawid Perlmutter",
+          "Karl Perlmutter",
+          "Hainbachgasse",
+          "Laskywiesengasse",
+          "Parzelle 900"
+        ],
+        "heritage": {
+          "de": "Regine und Josef Hersch Guttmann hatten zwei Söhne, Leon und Charli. Zwei Auswanderungsanträge der Israelitischen Kultusgemeinde Wien dokumentieren den Versuch der Mutter, mit den Kindern zu entkommen. Alle drei wurden in der Shoah ermordet. Josef überlebte.",
+          "en": "Regine and Josef Hersch Guttmann had two sons, Leon and Charli. Two applications held by the Jewish Community of Vienna document the mother’s efforts to escape with her children. All three were murdered in the Holocaust. Josef survived.",
+          "sources": [
+            {
+              "title": "IKG Wien · QU34620",
+              "url": "https://www.nli.org.il/he/archives/NNL_CAHJP997011249961705171/NLI"
+            },
+            {
+              "title": "IKG Wien · QU21636, QU47870",
+              "url": "https://www.nli.org.il/he/archives/NNL_CAHJP990047870860205171/NLI"
+            },
+            {
+              "title": "DÖW · Regine",
+              "url": "https://www.doew.at/result?id=372525&lang=de"
+            },
+            {
+              "title": "DÖW · Leo Leon",
+              "url": "https://www.doew.at/result?id=76832&lang=de"
+            },
+            {
+              "title": "DÖW · Charli",
+              "url": "https://www.doew.at/result?id=88012&lang=de"
+            },
+            {
+              "title": "Arolsen Archives · CM/1, 80643343 · 24",
+              "url": "https://collections-server.arolsen-archives.org/H/SIMS5/03020103/0074/162010367/004.jpg"
+            }
+          ]
         }
       }
     },

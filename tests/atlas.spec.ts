@@ -188,7 +188,7 @@ test("settlement records, former sites and research leads", async ({
   expect(box!.width).toBeGreaterThan(150);
   expect(box!.height).toBeLessThan(80);
   await expect(page.locator(".outline-info")).toContainText(
-    "Approximate location",
+    "Present-day site outline",
   );
   await expect(page.locator(".detail")).toContainText("14 January 1944");
   await expect(page.locator(".detail ol a")).toHaveCount(2);
@@ -358,11 +358,11 @@ test("retained names distinguish current usage, the 1938 list and postwar interp
   await expect(page.locator(".result")).toHaveCount(36);
   const status = page.locator(".outcome-note");
   await expect(status.filter({ hasText: "Still in use today" })).toHaveCount(
-    35,
+    36,
   );
   await expect(
     status.filter({ hasText: "Current wording unverified" }),
-  ).toHaveCount(1);
+  ).toHaveCount(0);
   const guide = page.locator(".results .postwar-guide");
   await guide.locator("summary").click();
   await expect(guide).toContainText("absolutely necessary");
@@ -424,7 +424,7 @@ test("Jewish heritage has independent evidence and intersects the campaign list"
   await expect(campaign).toHaveValue("antisemitic-1938");
   await expect(heritage).toHaveAttribute("aria-pressed", "true");
   await campaign.selectOption("");
-  await expect(results).toHaveCount(50);
+  await expect(results).toHaveCount(51);
   await page.locator('[data-id="buedingergasse"]').click();
   await expect(page.locator(".heritage-block .ref").first()).toBeVisible();
   await page.getByText("DE", { exact: true }).click();
@@ -650,7 +650,9 @@ test("research leads stay outside the map and settlement sources are accessible"
   await expect(page.locator('.detail a[href*="anno.onb.ac.at"]')).toHaveCount(
     7,
   );
-  await expect(page.locator(".heritage-block")).toHaveCount(0);
+  await expect(page.locator(".heritage-block")).toContainText(
+    "Leon and Charli",
+  );
 });
 
 test("map legend filters the network and keyboard selection fits the entire street", async ({

@@ -1856,3 +1856,50 @@ article li {
     font-size: 10px;
   }
 }
+
+.story-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0;
+  padding: 14px;
+  border: 1px solid #d5ccc0;
+  text-decoration: none;
+  background: #f5efe5;
+  color: var(--ink);
+  font: 560 19px/1.17 var(--serif);
+}
+.story-link small {
+  display: block;
+  font: 700 12px/1.4 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--rust);
+  margin-bottom: 4px;
+}
+.story-link svg { color: var(--rust); }
+.story-link svg:last-child { margin-left: auto; }
+.story-link:is(:hover, :focus-visible) { border-color: var(--rust); }
+.detail .editorial-note, .results .editorial-note, article .editorial-note {
+  padding: 14px 0;
+  margin: 20px 0 0;
+  border-top: 1px solid var(--rule);
+  font: 400 14px/1.45 var(--sans);
+  color: var(--muted);
+}
+.results .editorial-note {
+  margin: 12px 20px;
+}
+.editorial-note a {
+  color: var(--rust);
+  text-decoration: underline;
+}
+
+.featured-story {
+  display: block;
+  margin-top: 6px;
+  color: var(--rust);
+  font-size: 15px;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}

@@ -1,3 +1,4 @@
+import { EditorialNote, StoryLink } from "./Editorial";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -294,6 +295,7 @@ function Detail({
         {area(p)}
       </p>
       <ShapeInfo p={p} de={de} />
+      <StoryLink p={p} de={de} />
       {(p.people || p.landmarks) && (
         <div className="bio-links">
           {p.landmarks && (
@@ -489,6 +491,7 @@ function Detail({
         )}
         de={de}
       />
+      <EditorialNote de={de} />
     </section>
   );
 }
@@ -514,6 +517,7 @@ function App({ all }: { all: Place[] }) {
     sort,
   } = state;
   const de = lang === "de";
+  const featured = all.find((place) => place.story);
   const [expanded, setExpanded] = useState(false);
   const [dialog, setDialog] = useState("");
   const [mobileList, setMobileList] = useState(
@@ -733,6 +737,15 @@ function App({ all }: { all: Place[] }) {
                   {de
                     ? "Welche Orte benannte das NS-Regime in Groß-Wien um? Die Farben zeigen, welche Namen nach 1945 zurückkehrten."
                     : "Explore places renamed under Nazi rule in Greater Vienna. Colors show which names returned after the war."}
+                  {featured?.story && (
+                    <a
+                      className="featured-story"
+                      href={`./geschichten/${featured.story.slug}/${de ? "" : "en/"}`}
+                    >
+                      {de ? "Ortsgeschichte" : "Local history"} ·{" "}
+                      {featured.name} →
+                    </a>
+                  )}
                 </p>
               </div>
               <div className="search-bar">
@@ -845,6 +858,7 @@ function App({ all }: { all: Place[] }) {
                   ) &&
                   [
                     ...p.history.map((h) => h.name),
+                    ...(p.keywords ?? []),
                     ...(p.earlier ?? []).map((h) => h.name),
                     ...(p.people ?? []).map((b) => b.name),
                     ...(p.aliases ?? []),
@@ -919,6 +933,7 @@ function App({ all }: { all: Place[] }) {
                   </button>
                 );
               })}
+              <EditorialNote de={de} />
               {!found.length && (
                 <div className="empty">
                   <h3>{de ? "Keine Orte gefunden" : "No matching places"}</h3>
