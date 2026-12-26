@@ -8,7 +8,9 @@ Explore public places named or renamed during Nazi rule from March 1938 to April
 
 [Hinterhainbach und die Familie Guttmann](https://norpol.github.io/vienna-place-rememberance-map/geschichten/hinterhainbach/) · [English article](https://norpol.github.io/vienna-place-rememberance-map/geschichten/hinterhainbach/en/) · [Quellenarchiv · Source archive](archiv/hinterhainbach/)
 
-The article follows Regine Perlmutter, Josef Hersch Guttmann and their sons Leon and Charli through Vienna court notices, Lemberg registers and migration records. The inset compares the present-day settlement with aerial photography from 1938. The outline shows today's residential area. The boundaries of the 86 building plots approved in 1930 remain unknown.
+[Die 86 Baugründe](https://norpol.github.io/vienna-place-rememberance-map/geschichten/hinterhainbach-kataster/) · [The 86 building plots](https://norpol.github.io/vienna-place-rememberance-map/geschichten/hinterhainbach-kataster/en/) · [Sources and method](archiv/hinterhainbach/kataster.md)
+
+The companion to the local history compares parcel 900 on aerial views from 1938 and 1956 and a map of today. Seven sale adverts and the cadastral files help distinguish evidence of sales activity from proof of ownership. The original boundaries of the 86 plots remain open.
 
 Die Texte wurden mit KI erstellt und können Fehler enthalten. [Quellen, Erinnerungen und Korrekturen sind auf GitHub willkommen.](https://github.com/norpol/vienna-place-rememberance-map/issues) Please send corrections and additional sources through GitHub. These texts were generated with AI and may contain errors.
 

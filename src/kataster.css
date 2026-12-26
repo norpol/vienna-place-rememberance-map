@@ -1,0 +1,55 @@
+/* The survey uses native controls so the comparison works without JavaScript. */
+#rekonstruktion fieldset {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  background: #f0eee6;
+}
+#rekonstruktion label {
+  grid-column: span 2;
+  display: grid;
+  align-items: center;
+  font-size: 0.89rem;
+}
+#rekonstruktion input[type="checkbox"] + label {
+  grid-column: span 3;
+  border-top: 1px solid var(--rule);
+}
+#case-layer:checked + label {
+  background: #126060;
+}
+#rekonstruktion svg {
+  grid-column: 1/-1;
+  width: 100%;
+  display: block;
+  background: var(--ink);
+}
+#rekonstruktion figcaption a {
+  display: inline;
+  background: transparent;
+}
+.layer-1956,
+.layer-heute,
+.close-up,
+.linked,
+#detail-900:checked ~ svg .overview,
+#survey-1956:checked ~ svg .layer-1938,
+#survey-heute:checked ~ svg .layer-1938 {
+  display: none;
+}
+#survey-1956:checked ~ svg .layer-1956,
+#survey-heute:checked ~ svg .layer-heute,
+#case-layer:checked ~ svg .linked,
+#detail-900:checked ~ svg .close-up {
+  display: inline;
+}
+/* Centred on the five adjoining modern parcel numbers. */
+#detail-900:checked ~ svg .survey-view {
+  transform: matrix(5, 0, 0, 5, -2125.5, -2413);
+}
+#rekonstruktion path[stroke-dasharray] {
+  filter: drop-shadow(0 0 1px #172722);
+}
+@media print {
+  #rekonstruktion label {
+    display: none;
+  }
+}

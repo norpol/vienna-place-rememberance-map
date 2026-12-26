@@ -3,7 +3,9 @@ import { resolve } from "node:path";
 import assert from "node:assert/strict";
 import hinterhainbach from "../stories/hinterhainbach.mjs";
 
+import kataster from "../stories/kataster.mjs";
 const stories = { hinterhainbach };
+const companions = { hinterhainbach: { "hinterhainbach-kataster": kataster } };
 const site = "https://norpol.github.io/vienna-place-rememberance-map/";
 const repo = "https://github.com/norpol/vienna-place-rememberance-map";
 const read = (file) => JSON.parse(readFileSync(file, "utf8"));
@@ -13,10 +15,10 @@ const url = (slug, lang) =>
   site + "geschichten/" + slug + "/" + (lang === "de" ? "" : "en/");
 
 // Project the same WGS84 contour as the atlas onto a fixed Web Mercator tile mosaic.
-function mapSvg(feature, map, folder) {
-  const { z, left, top, view, caption } = map;
+function projection(map) {
+  const { z, left, top, view } = map;
   const size = 256 * 2 ** z;
-  const project = ([lon, lat]) => {
+  return ([lon, lat]) => {
     const x = ((lon + 180) / 360) * size - 256 * left;
     const y =
       ((1 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / Math.PI) / 2) * size -
@@ -30,6 +32,10 @@ function mapSvg(feature, map, folder) {
     );
     return x.toFixed(2) + "," + y.toFixed(2);
   };
+}
+function mapSvg(feature, map, folder) {
+  const { view, caption } = map;
+  const project = projection(map);
   const { type, coordinates } = feature.geometry;
   const area = type.includes("Polygon");
   const line = type.includes("LineString");
@@ -61,20 +67,20 @@ function mapSvg(feature, map, folder) {
  <${shape} fill="none" stroke="#b53a21" stroke-width="3.1" stroke-linejoin="round"/>
  </svg>`;
 }
-function page(place, feature, story, lang) {
+function page(place, feature, story, lang, slug) {
   const {
     id,
-    story: { slug },
+    story: { slug: parent },
   } = place.properties;
   const de = lang === "de",
     alt = de ? "en" : "de";
   const t = (a, b) => (de ? a : b);
   const base = de ? "../../" : "../../../",
-    folder = base + "quellen/" + slug + "/";
+    folder = base + "quellen/" + parent + "/";
   const home = base + (de ? "?lang=de" : "");
   const atlas = home + (de ? "&amp;" : "?") + "place=" + id;
   const brand = t("Wien umbenannt", "Vienna Renamed");
-  const archive = repo + "/tree/main/archiv/" + slug;
+  const archive = repo + "/tree/main/archiv/" + parent;
   const {
     headline,
     subtitle,
@@ -82,8 +88,9 @@ function page(place, feature, story, lang) {
     sections,
     sourceGroups,
     updated,
+    published = updated,
     map,
-  } = story({ t, folder, archive });
+  } = story({ t, folder, archive, project: projection });
   const canonical = url(slug, lang);
   const title = escape(headline + " · " + brand);
   const schema = {
@@ -92,7 +99,7 @@ function page(place, feature, story, lang) {
     headline,
     description,
     inLanguage: lang,
-    datePublished: updated,
+    datePublished: published,
     dateModified: updated,
     mainEntityOfPage: canonical,
     author: { "@type": "Organization", name: brand, url: site },
@@ -120,7 +127,7 @@ ${["de", "en", "x-default"].map((l) => `<link rel="alternate" hreflang="${l}" hr
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/mark.svg" type="image/svg+xml">
 <script type="application/ld+json">${JSON.stringify(schema).replaceAll("<", "\\u003c")}</script>
-<link rel="stylesheet" href="/src/story.css">
+<link rel="stylesheet" href="/src/story.css">${slug === parent ? "" : '<link rel="stylesheet" href="/src/kataster.css">'}
 </head><body>
 <header><div class="mast"><a class="brand" href="${home}"><img width="35" height="34" src="/mark.svg" alt="">${brand}</a>
 <nav><a href="${atlas}">← ${t("Zur Karte", "Back to map")}</a><a href="${de ? "en/" : "../"}" hreflang="${alt}" lang="${alt}">${alt.toUpperCase()}</a></nav></div></header>
@@ -148,7 +155,7 @@ ${feature.properties.source === "osm" ? `<a href="https://www.openstreetmap.org/
 ${sections.map(({ id, title, html }) => `<section id="${id}"><h2>${title}</h2>${html}</section>`).join("")}
 <div class="notice" id="hinweise"><strong>${t("Hinweise willkommen", "Help improve this article")}</strong><p>${t("Dieser Text wurde mit KI erstellt und kann Fehler enthalten. Kennen Sie weitere Quellen oder möchten Sie etwas berichtigen?", "This article was generated with AI and may contain errors. Do you have a correction, a photograph or a source?")} <a href="${repo}/issues">${t("Hinweis auf GitHub geben", "Contribute on GitHub")} ↗</a></p></div>
 <section id="quellen"><h2>${t("Quellen und Belege", "Sources and records")}</h2>
-<p>${t("Die Links führen zu den Sammlungen. Kopien, Signaturen und Prüfsummen finden Sie im", "Links lead to the collections. Copies, identifiers and checksums are in the")} <a href="${archive}">${t("Quellenarchiv auf GitHub", "GitHub source archive")}</a>.</p>
+<p>${t("Die Links führen zu den Sammlungen. Kopien, Signaturen und Prüfsummen finden Sie im", "Links lead to the collections. Copies, identifiers and checksums are in the")} <a href="${slug === parent ? archive : archive.replace("/tree/", "/blob/") + "/kataster.md"}">${t("Quellenarchiv auf GitHub", "GitHub source archive")}</a>.</p>
 ${sourceGroups.map(({ id, title, entries }) => `<section class="source" id="${id}"><h3>${title}</h3><ul>${entries.map(([label, link]) => `<li><a href="${escape(link)}">${label} ↗</a></li>`).join("")}</ul></section>`).join("")}
 </section></div></article>
 <footer><a href="${atlas}">← ${t("Zur Karte", "Back to map")}</a><a href="${repo}/issues">${t("Hinweise und Korrekturen", "Feedback and corrections")} ↗</a></footer>
@@ -178,14 +185,19 @@ export function generateStories() {
       /^[a-z0-9-]+$/.test(slug) && stories[slug],
       "Missing story for " + id,
     );
-    for (const lang of ["de", "en"]) {
-      const dir = "geschichten/" + slug + "/" + (lang === "en" ? "en/" : "");
-      const dest = dir + "index.html";
-      assert(!input.includes(dest));
-      mkdirSync(dir, { recursive: true });
-      writeFileSync(dest, page(p, feature, stories[slug], lang));
-      input.push(dest);
-      urls.push(url(slug, lang));
+    for (const [route, render] of Object.entries({
+      [slug]: stories[slug],
+      ...companions[slug],
+    })) {
+      for (const lang of ["de", "en"]) {
+        const dir = "geschichten/" + route + "/" + (lang === "en" ? "en/" : "");
+        const dest = dir + "index.html";
+        assert(!input.includes(dest));
+        mkdirSync(dir, { recursive: true });
+        writeFileSync(dest, page(p, feature, render, lang, route));
+        input.push(dest);
+        urls.push(url(route, lang));
+      }
     }
   }
   writeFileSync(

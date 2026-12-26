@@ -20,16 +20,28 @@ export function EditorialNote({ de }: { de: boolean }) {
 export function StoryLink({ p, de }: { p: Place; de: boolean }) {
   if (!p.story) return null;
   return (
-    <a
-      className="story-link"
-      href={`./geschichten/${p.story.slug}/${de ? "" : "en/"}`}
-    >
-      <BookOpen />
-      <span>
-        <small>{de ? "Ortsgeschichte lesen" : "Read the full story"}</small>
-        {p.story[de ? "de" : "en"]}
-      </span>
-      <ArrowRight />
-    </a>
+    <>
+      <a
+        className="story-link"
+        href={`./geschichten/${p.story.slug}/${de ? "" : "en/"}`}
+      >
+        <BookOpen />
+        <span>
+          <small>{de ? "Ortsgeschichte lesen" : "Read the full story"}</small>
+          {p.story[de ? "de" : "en"]}
+        </span>
+        <ArrowRight />
+      </a>
+      {p.story.slug === "hinterhainbach" && (
+        <a
+          className="cadastral-link"
+          href={`./geschichten/hinterhainbach-kataster/${de ? "" : "en/"}`}
+        >
+          {de
+            ? "Die 86 Baugründe · Parzelle 900 auf der Karte →"
+            : "The 86 building plots · Map of parcel 900 →"}
+        </a>
+      )}
+    </>
   );
 }
